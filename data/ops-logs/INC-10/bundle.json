@@ -1,0 +1,38 @@
+{
+ "id": "INC-10",
+ "reported": "Customers report being debited twice for one transfer",
+ "day": "2026-11-20",
+ "window": {
+  "start": "2026-11-20T20:18:00",
+  "end": "2026-11-20T21:00:00"
+ },
+ "sources": [
+  "netbanking.log",
+  "mobile.jsonl",
+  "ingress.log",
+  "k8s-events.log",
+  "nat-gateway.log",
+  "postgres.log",
+  "redis.log"
+ ],
+ "featured_refs": [
+  {
+   "ref": "TXN-MB-KCLY22",
+   "channel": "mobile",
+   "journey": "IMPS",
+   "time": "20:43:52"
+  },
+  {
+   "ref": "TXN-MB-DQY2ZX",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "20:38:28"
+  },
+  {
+   "ref": "TXN-MB-DG96YC",
+   "channel": "mobile",
+   "journey": "IMPS",
+   "time": "20:18:05"
+  }
+ ]
+}

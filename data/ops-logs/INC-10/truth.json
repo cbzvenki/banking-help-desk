@@ -1,0 +1,45 @@
+{
+ "root_service": "mobile",
+ "category": "duplicate_debit_retry",
+ "origin": "mobile",
+ "summary": "Slow payment responses made the Mobile Banking BFF retry transfers after its 10 s timeout without an idempotency key, posting a second debit; reconciliation reversed the duplicates.",
+ "id": "INC-10",
+ "start": "2026-11-20T20:30:00",
+ "end": "2026-11-20T20:50:00",
+ "channels": [
+  "mobile"
+ ],
+ "journeys": [
+  "IMPS",
+  "UPI"
+ ],
+ "refs": {
+  "TXN-MB-KCLY22": {
+   "channel": "mobile",
+   "journey": "IMPS",
+   "time": "20:43:52",
+   "status": 200,
+   "debits": 2,
+   "pending": false,
+   "amount": 32738.28
+  },
+  "TXN-MB-DQY2ZX": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "20:38:28",
+   "status": 200,
+   "debits": 2,
+   "pending": false,
+   "amount": 33961.33
+  },
+  "TXN-MB-DG96YC": {
+   "channel": "mobile",
+   "journey": "IMPS",
+   "time": "20:18:05",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 12288.17
+  }
+ }
+}

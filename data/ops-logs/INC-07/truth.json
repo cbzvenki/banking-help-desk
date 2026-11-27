@@ -1,0 +1,31 @@
+{
+ "root_service": "ingress",
+ "category": "ingress_rate_limit",
+ "origin": "ingress",
+ "summary": "An ingress configuration change cut the per-client rate limit from 50 to 5 requests per second, so the gateway rejected traffic with 429/503 before it reached either app.",
+ "id": "INC-07",
+ "start": "2026-11-20T16:45:00",
+ "end": "2026-11-20T17:00:00",
+ "channels": [
+  "mobile",
+  "netbanking"
+ ],
+ "journeys": [
+  "Login",
+  "UPI",
+  "IMPS",
+  "NEFT",
+  "Bill payment"
+ ],
+ "refs": {
+  "TXN-MB-JV5ANB": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "16:33:39",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 32179.11
+  }
+ }
+}

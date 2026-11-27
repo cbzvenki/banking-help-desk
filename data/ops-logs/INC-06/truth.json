@@ -1,0 +1,46 @@
+{
+ "root_service": "nat-gateway",
+ "category": "nat_port_exhaustion",
+ "origin": "nat-gateway",
+ "summary": "The NAT gateway ran out of SNAT ports for connections to the UPI and IMPS switches, so outbound payment calls timed out after the debit was posted.",
+ "id": "INC-06",
+ "start": "2026-11-20T15:30:00",
+ "end": "2026-11-20T15:55:00",
+ "channels": [
+  "mobile",
+  "netbanking"
+ ],
+ "journeys": [
+  "UPI",
+  "IMPS"
+ ],
+ "refs": {
+  "TXN-NB-7ZAM8F": {
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "15:42:34",
+   "status": 202,
+   "debits": 1,
+   "pending": true,
+   "amount": 38244.47
+  },
+  "TXN-MB-8FTR4C": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "15:36:19",
+   "status": 202,
+   "debits": 1,
+   "pending": true,
+   "amount": 21182.22
+  },
+  "TXN-MB-AUW737": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "15:18:30",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 15146.97
+  }
+ }
+}

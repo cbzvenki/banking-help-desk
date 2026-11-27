@@ -1,0 +1,38 @@
+{
+ "id": "INC-03",
+ "reported": "Mobile app errors and log-outs; Netbanking pages very slow",
+ "day": "2026-11-20",
+ "window": {
+  "start": "2026-11-20T11:28:00",
+  "end": "2026-11-20T12:18:00"
+ },
+ "sources": [
+  "netbanking.log",
+  "mobile.jsonl",
+  "ingress.log",
+  "k8s-events.log",
+  "nat-gateway.log",
+  "postgres.log",
+  "redis.log"
+ ],
+ "featured_refs": [
+  {
+   "ref": "TXN-NB-CHJSPQ",
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "11:40:56"
+  },
+  {
+   "ref": "TXN-NB-AX6DU5",
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "11:55:50"
+  },
+  {
+   "ref": "TXN-MB-Z7TCSQ",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "11:28:31"
+  }
+ ]
+}

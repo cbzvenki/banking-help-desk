@@ -1,0 +1,29 @@
+{
+ "root_service": "mobile",
+ "category": "pod_crashloop",
+ "origin": "mobile",
+ "summary": "Mobile Banking release 4.13.0 exceeded the Node.js heap limit at start-up; pods were OOMKilled and stuck in CrashLoopBackOff until rolled back.",
+ "id": "INC-04",
+ "start": "2026-11-20T13:00:00",
+ "end": "2026-11-20T13:18:00",
+ "channels": [
+  "mobile"
+ ],
+ "journeys": [
+  "Login",
+  "UPI",
+  "IMPS",
+  "Card payment"
+ ],
+ "refs": {
+  "TXN-MB-5UN7BM": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "12:48:14",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 22917.56
+  }
+ }
+}

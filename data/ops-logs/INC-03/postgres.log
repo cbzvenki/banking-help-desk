@@ -1,0 +1,41 @@
+2026-11-20 11:28:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:28:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3536 buffers (3.9%); write=27.931 s
+2026-11-20 11:31:34.246 IST [58000] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1072.006 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:33:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:33:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1806 buffers (1.9%); write=21.002 s
+2026-11-20 11:34:28.345 IST [43099] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1561.354 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:35:27.831 IST [43226] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1275.573 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:37:45.125 IST [55259] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1538.950 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:38:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:38:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3610 buffers (2.1%); write=26.229 s
+2026-11-20 11:38:53.653 IST [54826] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1268.098 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:42:16.702 IST [40213] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 11:42:16.702 IST [40213] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 52261 waits for ShareLock on transaction 985057.
+2026-11-20 11:42:16.702 IST [40213] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 11:43:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:43:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1271 buffers (1.8%); write=28.551 s
+2026-11-20 11:46:46.279 IST [40606] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1237.739 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:47:09.620 IST [56518] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1385.498 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:48:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:48:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2785 buffers (1.6%); write=21.946 s
+2026-11-20 11:50:10.973 IST [58546] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2242.616 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:53:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:53:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 965 buffers (2.7%); write=25.332 s
+2026-11-20 11:54:17.514 IST [54566] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1997.835 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:56:03.962 IST [41812] user=nb_app,db=corebank,app=netbanking LOG:  duration: 12385.458 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 11:56:46.475 IST [51668] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1709.348 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 11:58:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 11:58:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2953 buffers (3.8%); write=21.032 s
+2026-11-20 12:01:17.756 IST [52483] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2277.672 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 12:03:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 12:03:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2120 buffers (3.9%); write=25.876 s
+2026-11-20 12:03:52.427 IST [45029] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1475.544 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 12:04:55.047 IST [55314] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1248.505 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 12:08:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 12:08:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3582 buffers (1.8%); write=21.606 s
+2026-11-20 12:12:31.422 IST [47820] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1122.416 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 12:13:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 12:13:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2781 buffers (3.4%); write=22.062 s
+2026-11-20 12:14:24.446 IST [59816] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1121.432 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 12:15:39.030 IST [47231] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1085.506 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 12:17:29.470 IST [58005] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2036.549 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1

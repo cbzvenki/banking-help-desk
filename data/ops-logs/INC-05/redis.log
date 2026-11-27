@@ -1,0 +1,85 @@
+1:M 20 Nov 2026 14:03:03.000 * MEMORY used_memory_human=2.12G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=207
+1:M 20 Nov 2026 14:04:03.000 * MEMORY used_memory_human=2.25G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=196
+1:M 20 Nov 2026 14:04:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:04:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:05:03.000 * MEMORY used_memory_human=2.20G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=219
+1:M 20 Nov 2026 14:06:03.000 * MEMORY used_memory_human=2.39G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=228
+1:M 20 Nov 2026 14:07:03.000 * MEMORY used_memory_human=2.58G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=219
+1:M 20 Nov 2026 14:08:03.000 * MEMORY used_memory_human=2.77G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=231
+1:M 20 Nov 2026 14:08:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:08:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:09:03.000 * MEMORY used_memory_human=2.96G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=219
+1:M 20 Nov 2026 14:10:03.000 * MEMORY used_memory_human=3.15G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=240
+1:M 20 Nov 2026 14:11:03.000 * MEMORY used_memory_human=3.34G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=214
+1:M 20 Nov 2026 14:12:03.000 * MEMORY used_memory_human=3.53G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=195
+1:M 20 Nov 2026 14:12:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:12:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:13:03.000 * MEMORY used_memory_human=3.72G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=210
+1:M 20 Nov 2026 14:14:03.000 * MEMORY used_memory_human=3.91G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=231
+1:M 20 Nov 2026 14:15:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=582 connected_clients=240
+1:M 20 Nov 2026 14:15:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1809 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:16:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1317 connected_clients=232
+1:M 20 Nov 2026 14:16:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2006 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:16:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:16:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:17:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1540 connected_clients=233
+1:M 20 Nov 2026 14:17:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1172 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:18:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1363 connected_clients=240
+1:M 20 Nov 2026 14:18:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1085 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:19:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1885 connected_clients=229
+1:M 20 Nov 2026 14:19:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1406 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:20:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1214 connected_clients=216
+1:M 20 Nov 2026 14:20:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1543 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:20:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:20:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:21:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=2453 connected_clients=208
+1:M 20 Nov 2026 14:21:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1513 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:22:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1583 connected_clients=191
+1:M 20 Nov 2026 14:22:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2249 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:23:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=2168 connected_clients=213
+1:M 20 Nov 2026 14:23:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1343 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:24:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1384 connected_clients=195
+1:M 20 Nov 2026 14:24:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2184 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:24:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:24:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:25:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=2398 connected_clients=199
+1:M 20 Nov 2026 14:25:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1819 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:26:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1330 connected_clients=190
+1:M 20 Nov 2026 14:26:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1419 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:27:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=2081 connected_clients=194
+1:M 20 Nov 2026 14:27:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2052 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:28:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1989 connected_clients=240
+1:M 20 Nov 2026 14:28:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1847 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:28:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:28:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:29:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=2456 connected_clients=230
+1:M 20 Nov 2026 14:29:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1419 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:30:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=2254 connected_clients=230
+1:M 20 Nov 2026 14:30:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2003 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:31:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1595 connected_clients=212
+1:M 20 Nov 2026 14:31:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1717 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:32:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1940 connected_clients=220
+1:M 20 Nov 2026 14:32:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 1069 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:32:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:32:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:33:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1732 connected_clients=229
+1:M 20 Nov 2026 14:33:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2382 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:34:03.000 * MEMORY used_memory_human=4.00G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=1915 connected_clients=221
+1:M 20 Nov 2026 14:34:15.000 # WARNING maxmemory reached (4.00G), evicting keys with policy allkeys-lru: evicted 2009 keys in last 60s (sess:*, otp:*, stmtcache:*)
+1:M 20 Nov 2026 14:34:40.000 * DEL pattern stmtcache:* removed 2104 keys; CONFIG SET maxmemory 6gb by ops
+1:M 20 Nov 2026 14:35:03.000 * MEMORY used_memory_human=2.30G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=233
+1:M 20 Nov 2026 14:36:03.000 * MEMORY used_memory_human=2.22G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=193
+1:M 20 Nov 2026 14:36:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:36:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:37:03.000 * MEMORY used_memory_human=2.01G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=238
+1:M 20 Nov 2026 14:38:03.000 * MEMORY used_memory_human=2.13G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=199
+1:M 20 Nov 2026 14:39:03.000 * MEMORY used_memory_human=2.30G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=208
+1:M 20 Nov 2026 14:40:03.000 * MEMORY used_memory_human=2.02G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=208
+1:M 20 Nov 2026 14:40:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:40:21.000 * Background saving terminated with success
+1:M 20 Nov 2026 14:41:03.000 * MEMORY used_memory_human=2.11G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=235
+1:M 20 Nov 2026 14:42:03.000 * MEMORY used_memory_human=2.26G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=211
+1:M 20 Nov 2026 14:43:03.000 * MEMORY used_memory_human=2.05G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=193
+1:M 20 Nov 2026 14:44:03.000 * MEMORY used_memory_human=2.09G maxmemory_human=4.00G maxmemory_policy=allkeys-lru evicted_keys_delta=0 connected_clients=199
+1:M 20 Nov 2026 14:44:20.000 * 100 changes in 300 seconds. Saving...
+1:M 20 Nov 2026 14:44:21.000 * Background saving terminated with success

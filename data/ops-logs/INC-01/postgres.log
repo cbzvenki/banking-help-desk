@@ -1,0 +1,752 @@
+2026-11-20 08:58:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 08:58:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2613 buffers (1.0%); write=24.177 s
+2026-11-20 08:59:45.681 IST [44701] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1607.571 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:00:08.496 IST [44621] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1305.935 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:01:45.116 IST [59537] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1833.494 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:03:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:03:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3397 buffers (2.5%); write=26.121 s
+2026-11-20 09:07:35.789 IST [49424] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1643.866 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:08:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:08:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3031 buffers (2.9%); write=23.691 s
+2026-11-20 09:10:09.253 IST [46468] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56671 still waiting for RowExclusiveLock on relation accounts after 1700.619 ms
+2026-11-20 09:10:29.841 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35044.108 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:10:29.841 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.65", size 1730150400
+2026-11-20 09:10:38.930 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 40099.856 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:10:38.930 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.93", size 1793064960
+2026-11-20 09:10:46.283 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 41954.858 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:10:46.283 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.81", size 2174746624
+2026-11-20 09:11:13.242 IST [41283] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1860.815 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:11:13.748 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 32682.021 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:11:13.748 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.22", size 2187329536
+2026-11-20 09:11:25.105 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 33461.711 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:11:25.105 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.22", size 1509949440
+2026-11-20 09:11:44.885 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 37936.008 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:11:44.885 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.58", size 873463808
+2026-11-20 09:12:00.500 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 43915.644 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:12:00.500 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.95", size 1810890752
+2026-11-20 09:12:37.089 IST [53342] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:12:37.089 IST [53342] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:12:43.422 IST [45466] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:12:43.422 IST [45466] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:12:47.470 IST [59365] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:12:47.470 IST [59365] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:12:54.940 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38201.305 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:12:54.940 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.24", size 1639972864
+2026-11-20 09:12:56.632 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 39880.642 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:12:56.632 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.64", size 1035993088
+2026-11-20 09:13:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:13:09.094 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38917.811 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:13:09.094 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.2", size 1573912576
+2026-11-20 09:13:18.381 IST [51445] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:13:18.381 IST [51445] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:13:22.659 IST [53503] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:13:22.659 IST [53503] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:13:23.572 IST [57492] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:13:23.572 IST [57492] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:13:23.948 IST [40937] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:13:23.948 IST [40937] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:13:33.654 IST [50767] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:13:33.654 IST [50767] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:13:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1921 buffers (3.4%); write=22.757 s
+2026-11-20 09:13:39.996 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 43419.617 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:13:39.996 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.28", size 1682964480
+2026-11-20 09:13:43.267 IST [42024] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:13:43.267 IST [42024] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:13:50.086 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38923.219 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:13:50.086 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.71", size 1691353088
+2026-11-20 09:14:03.982 IST [49428] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1507.734 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:14:05.561 IST [51349] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:05.561 IST [51349] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:07.997 IST [57532] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:07.997 IST [57532] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:20.798 IST [53040] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:20.798 IST [53040] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:21.887 IST [41742] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:21.887 IST [41742] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:27.710 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36921.986 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:14:27.710 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.44", size 1614807040
+2026-11-20 09:14:29.606 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35918.138 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:14:29.606 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.47", size 1368391680
+2026-11-20 09:14:38.225 IST [58040] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:38.225 IST [58040] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:38.777 IST [58532] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:38.777 IST [58532] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:39.680 IST [56820] user=mb_app,db=corebank,app=mobile-bff LOG:  process 44245 still waiting for RowExclusiveLock on relation accounts after 2062.238 ms
+2026-11-20 09:14:42.523 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38163.417 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:14:42.523 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.47", size 1905262592
+2026-11-20 09:14:46.269 IST [43860] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:46.269 IST [43860] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:49.867 IST [44992] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:49.867 IST [44992] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:50.139 IST [45338] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:50.139 IST [45338] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:14:54.809 IST [48510] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:14:54.809 IST [48510] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:14.931 IST [46803] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:14.931 IST [46803] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:20.867 IST [57752] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:20.867 IST [57752] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:21.714 IST [58798] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:21.714 IST [58798] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:23.061 IST [44724] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:23.061 IST [44724] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:32.429 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 31161.129 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:15:32.429 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.5", size 1383071744
+2026-11-20 09:15:36.095 IST [54859] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:36.095 IST [54859] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:39.656 IST [40402] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:39.656 IST [40402] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:41.140 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 33105.568 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:15:41.140 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.65", size 1456472064
+2026-11-20 09:15:47.041 IST [41156] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:47.041 IST [41156] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:48.326 IST [52844] user=mb_app,db=corebank,app=mobile-bff LOG:  process 50383 still waiting for RowExclusiveLock on relation accounts after 2102.063 ms
+2026-11-20 09:15:52.560 IST [47164] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:15:52.560 IST [47164] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:15:52.695 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38234.369 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:15:52.695 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.47", size 1810890752
+2026-11-20 09:16:04.010 IST [55277] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:04.010 IST [55277] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:07.748 IST [55356] user=mb_app,db=corebank,app=mobile-bff LOG:  process 44520 still waiting for RowExclusiveLock on relation accounts after 2037.437 ms
+2026-11-20 09:16:12.443 IST [57685] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:12.443 IST [57685] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:14.243 IST [50763] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:14.243 IST [50763] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:17.914 IST [50931] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:17.914 IST [50931] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:18.105 IST [41176] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:18.105 IST [41176] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:22.948 IST [49292] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:22.948 IST [49292] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:24.018 IST [42624] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:24.018 IST [42624] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:25.809 IST [51949] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:25.809 IST [51949] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:33.443 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 42700.991 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:16:33.443 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.42", size 1386217472
+2026-11-20 09:16:33.798 IST [58894] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:33.798 IST [58894] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:38.363 IST [40205] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:38.363 IST [40205] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:38.606 IST [51429] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:38.606 IST [51429] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:39.999 IST [55022] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:39.999 IST [55022] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:43.227 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 32748.910 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:16:43.227 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.95", size 1293942784
+2026-11-20 09:16:49.622 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 45905.556 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:16:49.622 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.60", size 1691353088
+2026-11-20 09:16:56.183 IST [50780] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:56.183 IST [50780] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:16:57.392 IST [44245] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:16:57.392 IST [44245] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:23.803 IST [45751] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:23.803 IST [45751] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:25.888 IST [41809] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:25.888 IST [41809] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:34.599 IST [59989] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:34.599 IST [59989] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:36.338 IST [49111] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:36.338 IST [49111] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:36.469 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 47568.089 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:17:36.469 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.76", size 1611661312
+2026-11-20 09:17:38.641 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 42375.288 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:17:38.641 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.98", size 1053818880
+2026-11-20 09:17:41.008 IST [55032] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:41.008 IST [55032] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:41.198 IST [54955] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:41.198 IST [54955] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:41.536 IST [47217] user=mb_app,db=corebank,app=mobile-bff LOG:  process 48075 still waiting for RowExclusiveLock on relation accounts after 2066.740 ms
+2026-11-20 09:17:41.972 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35850.328 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:17:41.972 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.97", size 1790967808
+2026-11-20 09:17:51.337 IST [44820] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:51.337 IST [44820] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:17:53.383 IST [52328] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:17:53.383 IST [52328] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:02.223 IST [46758] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:02.223 IST [46758] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:18:05.541 IST [45309] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1748.912 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:18:06.688 IST [53847] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:06.688 IST [53847] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:13.945 IST [50240] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:13.945 IST [50240] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:17.031 IST [56677] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:17.031 IST [56677] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:23.330 IST [52827] user=nb_app,db=corebank,app=netbanking LOG:  duration: 10366.424 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 09:18:26.013 IST [48355] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:26.013 IST [48355] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:27.180 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38452.014 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:18:27.180 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.36", size 1284505600
+2026-11-20 09:18:28.550 IST [50524] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:28.550 IST [50524] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:34.137 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 37563.930 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:18:34.137 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.76", size 1938817024
+2026-11-20 09:18:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3587 buffers (3.6%); write=23.248 s
+2026-11-20 09:18:35.227 IST [53802] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:35.227 IST [53802] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:37.857 IST [55558] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:37.857 IST [55558] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:39.227 IST [44059] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:39.227 IST [44059] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:40.512 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 44050.704 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:18:40.512 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.9", size 1620049920
+2026-11-20 09:18:44.071 IST [42400] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:44.071 IST [42400] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:18:52.308 IST [55272] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:18:52.308 IST [55272] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:01.239 IST [55948] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:01.239 IST [55948] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:02.002 IST [57446] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:02.002 IST [57446] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:02.497 IST [46733] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:02.497 IST [46733] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:06.418 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38195.617 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:19:06.418 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.61", size 1419771904
+2026-11-20 09:19:06.832 IST [54105] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:06.832 IST [54105] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:09.137 IST [43900] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:09.137 IST [43900] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:11.709 IST [45628] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:11.709 IST [45628] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:16.438 IST [53596] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:16.438 IST [53596] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:27.604 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 34089.272 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:19:27.604 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.80", size 1064304640
+2026-11-20 09:19:31.533 IST [44730] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:31.533 IST [44730] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:38.290 IST [44153] user=mb_app,db=corebank,app=mobile-bff LOG:  process 51610 still waiting for RowExclusiveLock on relation accounts after 1987.741 ms
+2026-11-20 09:19:45.711 IST [49602] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:45.711 IST [49602] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:47.121 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35495.510 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:19:47.121 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.20", size 1422917632
+2026-11-20 09:19:48.856 IST [42549] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:48.856 IST [42549] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:52.189 IST [50297] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:19:52.189 IST [50297] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:19:57.031 IST [48950] user=nb_app,db=corebank,app=netbanking LOG:  duration: 10915.402 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 09:20:04.543 IST [57069] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:04.543 IST [57069] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:08.949 IST [47464] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:08.949 IST [47464] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:17.281 IST [42666] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:17.281 IST [42666] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:18.123 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35683.464 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:20:18.123 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.59", size 1120927744
+2026-11-20 09:20:20.882 IST [57105] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:20.882 IST [57105] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:23.680 IST [56376] user=mb_app,db=corebank,app=mobile-bff LOG:  process 48236 still waiting for RowExclusiveLock on relation accounts after 1666.457 ms
+2026-11-20 09:20:28.263 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 42493.785 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:20:28.263 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.79", size 1078984704
+2026-11-20 09:20:42.899 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 46177.145 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:20:42.899 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.28", size 1197473792
+2026-11-20 09:20:44.798 IST [48840] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:44.798 IST [48840] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:47.223 IST [40198] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:47.223 IST [40198] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:47.287 IST [48263] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:47.287 IST [48263] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:52.875 IST [42634] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:52.875 IST [42634] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:20:53.429 IST [48768] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:20:53.429 IST [48768] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:21:06.568 IST [51184] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:21:06.568 IST [51184] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:21:11.630 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35962.482 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:21:11.630 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.29", size 1704984576
+2026-11-20 09:21:13.145 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38821.608 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:21:13.145 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.60", size 1604321280
+2026-11-20 09:21:19.187 IST [56781] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:21:19.187 IST [56781] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:21:35.479 IST [56480] user=mb_app,db=corebank,app=mobile-bff LOG:  process 49405 still waiting for RowExclusiveLock on relation accounts after 2053.901 ms
+2026-11-20 09:21:36.030 IST [49286] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:21:36.030 IST [49286] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:21:47.554 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 47377.515 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:21:47.554 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.68", size 1605369856
+2026-11-20 09:21:52.552 IST [46680] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:21:52.552 IST [46680] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:21:55.325 IST [47294] user=nb_app,db=corebank,app=netbanking LOG:  duration: 12469.993 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 09:22:09.563 IST [42875] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:09.563 IST [42875] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:12.440 IST [59775] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:12.440 IST [59775] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:15.700 IST [56877] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:15.700 IST [56877] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:21.282 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 45998.609 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:22:21.282 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.75", size 2003828736
+2026-11-20 09:22:22.482 IST [45281] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:22.482 IST [45281] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:23.905 IST [45230] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:23.905 IST [45230] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:24.357 IST [59557] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:24.357 IST [59557] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:26.313 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 34841.482 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:22:26.313 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.53", size 1984954368
+2026-11-20 09:22:27.148 IST [59711] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:27.148 IST [59711] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:37.988 IST [48108] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:37.988 IST [48108] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:39.112 IST [55165] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:39.112 IST [55165] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:40.036 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36907.820 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:22:40.036 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.81", size 1189085184
+2026-11-20 09:22:44.775 IST [58650] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:44.775 IST [58650] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:52.829 IST [55502] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:52.829 IST [55502] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:22:53.383 IST [55166] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:22:53.383 IST [55166] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:01.699 IST [41579] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:01.699 IST [41579] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:02.068 IST [40413] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:02.068 IST [40413] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:23:08.230 IST [52412] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:08.230 IST [52412] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:17.577 IST [43747] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:17.577 IST [43747] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:19.218 IST [46897] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:19.218 IST [46897] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:27.068 IST [51319] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:27.068 IST [51319] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:28.027 IST [52254] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:28.027 IST [52254] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:30.145 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 37255.790 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:23:30.145 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.31", size 2120220672
+2026-11-20 09:23:30.267 IST [56851] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:30.267 IST [56851] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:31.783 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 33520.080 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:23:31.783 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.98", size 1679818752
+2026-11-20 09:23:34.466 IST [46558] user=mb_app,db=corebank,app=mobile-bff LOG:  process 54069 still waiting for RowExclusiveLock on relation accounts after 1493.067 ms
+2026-11-20 09:23:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1207 buffers (1.9%); write=23.209 s
+2026-11-20 09:23:44.069 IST [47193] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:44.069 IST [47193] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:45.198 IST [53593] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:45.198 IST [53593] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:49.151 IST [50496] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:49.151 IST [50496] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:50.136 IST [49505] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:50.136 IST [49505] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:51.129 IST [43894] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:23:51.129 IST [43894] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:23:55.475 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 39205.408 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:23:55.475 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.47", size 1074790400
+2026-11-20 09:24:03.859 IST [43832] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:03.859 IST [43832] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:04.173 IST [49131] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:04.173 IST [49131] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:15.851 IST [46935] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:15.851 IST [46935] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:17.611 IST [51625] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:17.611 IST [51625] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:20.358 IST [44715] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:20.358 IST [44715] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:21.709 IST [45537] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:21.709 IST [45537] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:36.213 IST [54966] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:36.213 IST [54966] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:36.486 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 43402.642 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:24:36.486 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.24", size 2159017984
+2026-11-20 09:24:38.415 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 46247.571 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:24:38.415 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.54", size 2165309440
+2026-11-20 09:24:45.581 IST [51380] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:45.581 IST [51380] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:46.082 IST [45713] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:46.082 IST [45713] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:48.744 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 31897.715 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:24:48.744 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.38", size 1624244224
+2026-11-20 09:24:52.595 IST [40121] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:52.595 IST [40121] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:53.830 IST [52873] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:53.830 IST [52873] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:54.456 IST [45099] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:54.456 IST [45099] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:24:58.501 IST [44097] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:24:58.501 IST [44097] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:03.214 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36758.122 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:25:03.214 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.17", size 2051014656
+2026-11-20 09:25:03.800 IST [52846] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:03.800 IST [52846] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:03.921 IST [45459] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:03.921 IST [45459] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:06.564 IST [49611] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:06.564 IST [49611] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:06.730 IST [52952] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57846 still waiting for RowExclusiveLock on relation accounts after 2178.052 ms
+2026-11-20 09:25:08.900 IST [49257] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:08.900 IST [49257] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:09.599 IST [55454] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:09.599 IST [55454] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:10.285 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 37303.670 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:25:10.285 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.3", size 1772093440
+2026-11-20 09:25:10.484 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 41543.864 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:25:10.484 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.58", size 1365245952
+2026-11-20 09:25:27.203 IST [50069] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:27.203 IST [50069] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:28.119 IST [54238] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:28.119 IST [54238] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:31.341 IST [57481] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:31.341 IST [57481] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:33.656 IST [45942] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:33.656 IST [45942] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:40.073 IST [51073] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:40.073 IST [51073] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:40.895 IST [46762] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:40.895 IST [46762] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:49.283 IST [40519] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:49.283 IST [40519] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:50.871 IST [56191] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:50.871 IST [56191] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:52.319 IST [40920] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:52.319 IST [40920] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:25:55.652 IST [57178] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:25:55.652 IST [57178] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:03.032 IST [41254] user=mb_app,db=corebank,app=mobile-bff LOG:  process 52832 still waiting for RowExclusiveLock on relation accounts after 2178.753 ms
+2026-11-20 09:26:06.498 IST [53943] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:06.498 IST [53943] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:08.828 IST [44482] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:08.828 IST [44482] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:18.884 IST [58224] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:18.884 IST [58224] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:19.995 IST [55033] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:19.995 IST [55033] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:20.110 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 37217.485 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:26:20.110 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.73", size 2051014656
+2026-11-20 09:26:23.901 IST [40427] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:23.901 IST [40427] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:27.647 IST [58031] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:27.647 IST [58031] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:27.734 IST [52406] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:27.734 IST [52406] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:32.855 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36942.661 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:26:32.855 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.55", size 1737490432
+2026-11-20 09:26:32.988 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 35518.883 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:26:32.988 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.52", size 1765801984
+2026-11-20 09:26:44.002 IST [57555] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:44.002 IST [57555] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:45.007 IST [57711] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:45.007 IST [57711] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:47.432 IST [47290] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:47.432 IST [47290] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:26:51.655 IST [43546] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:26:51.655 IST [43546] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:03.069 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 47983.960 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:27:03.069 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.66", size 1156579328
+2026-11-20 09:27:06.777 IST [57955] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:06.777 IST [57955] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:11.406 IST [59645] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:11.406 IST [59645] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:13.114 IST [49449] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:13.114 IST [49449] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:16.777 IST [50502] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:16.777 IST [50502] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:18.717 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 39553.232 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:27:18.717 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.63", size 1025507328
+2026-11-20 09:27:21.420 IST [55834] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:21.420 IST [55834] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:36.549 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36347.584 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:27:36.549 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.9", size 2016411648
+2026-11-20 09:27:38.305 IST [59075] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:38.305 IST [59075] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:40.166 IST [44668] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:40.166 IST [44668] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:43.365 IST [43741] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:43.365 IST [43741] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:55.607 IST [46488] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:55.607 IST [46488] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:27:59.338 IST [50439] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:27:59.338 IST [50439] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:28:05.504 IST [43530] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:05.504 IST [43530] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:19.229 IST [48243] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:19.229 IST [48243] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:21.262 IST [57891] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:21.262 IST [57891] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:22.937 IST [46197] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2183.130 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:28:28.142 IST [52725] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:28.142 IST [52725] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:30.788 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36560.600 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:28:30.788 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.94", size 1836056576
+2026-11-20 09:28:31.848 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38406.994 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:28:31.848 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.80", size 1333788672
+2026-11-20 09:28:32.538 IST [56915] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:32.538 IST [56915] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:32.616 IST [44519] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:32.616 IST [44519] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:33.081 IST [58759] user=mb_app,db=corebank,app=mobile-bff LOG:  process 45238 still waiting for RowExclusiveLock on relation accounts after 2442.722 ms
+2026-11-20 09:28:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3346 buffers (3.8%); write=23.744 s
+2026-11-20 09:28:35.461 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36448.564 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:28:35.461 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.9", size 1520435200
+2026-11-20 09:28:43.212 IST [54282] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:43.212 IST [54282] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:47.838 IST [50387] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:47.838 IST [50387] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:49.401 IST [49654] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:49.401 IST [49654] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:28:52.573 IST [54442] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:28:52.573 IST [54442] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:05.075 IST [43580] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:05.075 IST [43580] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:14.458 IST [56080] user=mb_app,db=corebank,app=mobile-bff LOG:  process 46093 still waiting for RowExclusiveLock on relation accounts after 2476.055 ms
+2026-11-20 09:29:20.993 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38259.584 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:29:20.993 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.17", size 984612864
+2026-11-20 09:29:23.492 IST [57009] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:23.492 IST [57009] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:23.683 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38189.042 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:29:23.683 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.31", size 1806696448
+2026-11-20 09:29:24.129 IST [45333] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:24.129 IST [45333] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:33.431 IST [49685] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:33.431 IST [49685] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:42.446 IST [51024] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:42.446 IST [51024] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:43.667 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 31234.631 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:29:43.667 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.82", size 1195376640
+2026-11-20 09:29:47.162 IST [46476] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:47.162 IST [46476] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:48.309 IST [53018] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:48.309 IST [53018] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:56.774 IST [46215] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:56.774 IST [46215] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:29:59.932 IST [41088] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:29:59.932 IST [41088] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:02.349 IST [41727] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:02.349 IST [41727] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:06.924 IST [57675] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:06.924 IST [57675] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:14.403 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 39290.257 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:30:14.403 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.53", size 852492288
+2026-11-20 09:30:17.423 IST [52468] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:17.423 IST [52468] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:23.931 IST [58319] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:23.931 IST [58319] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:24.534 IST [48661] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:24.534 IST [48661] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:33.802 IST [58730] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:33.802 IST [58730] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:37.967 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 37089.363 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:30:37.967 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.17", size 1736441856
+2026-11-20 09:30:39.271 IST [59999] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:39.271 IST [59999] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:40.187 IST [55942] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:40.187 IST [55942] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:42.756 IST [45477] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:30:42.756 IST [45477] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:30:46.575 IST [47936] user=mb_app,db=corebank,app=mobile-bff LOG:  process 51614 still waiting for RowExclusiveLock on relation accounts after 1518.357 ms
+2026-11-20 09:30:50.121 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 45033.751 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:30:50.121 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.66", size 1304428544
+2026-11-20 09:31:02.944 IST [42559] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1662.622 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:31:04.678 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 31089.414 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:31:04.678 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.48", size 1741684736
+2026-11-20 09:31:04.965 IST [53603] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:04.965 IST [53603] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:08.197 IST [54185] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:08.197 IST [54185] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:16.384 IST [42480] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:16.384 IST [42480] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:19.895 IST [44457] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:19.895 IST [44457] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:22.401 IST [42568] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:22.401 IST [42568] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:22.600 IST [56799] user=mb_app,db=corebank,app=mobile-bff LOG:  process 53294 still waiting for RowExclusiveLock on relation accounts after 1821.891 ms
+2026-11-20 09:31:28.240 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 41391.927 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:31:28.240 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.6", size 1185939456
+2026-11-20 09:31:29.035 IST [42411] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:29.035 IST [42411] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:29.684 IST [58507] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:29.684 IST [58507] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:45.063 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38305.627 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:31:45.063 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.69", size 1671430144
+2026-11-20 09:31:45.789 IST [55379] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:45.789 IST [55379] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:31:58.608 IST [59198] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:31:58.608 IST [59198] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:05.001 IST [45456] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:05.001 IST [45456] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:10.166 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 40680.744 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:32:10.166 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.67", size 1399848960
+2026-11-20 09:32:11.060 IST [50321] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:11.060 IST [50321] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:15.388 IST [55738] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:15.388 IST [55738] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:16.727 IST [46144] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:16.727 IST [46144] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:16.905 IST [44314] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:16.905 IST [44314] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:23.106 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 33574.600 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:32:23.106 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.9", size 2109734912
+2026-11-20 09:32:26.018 IST [47814] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:26.018 IST [47814] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:27.586 IST [53249] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1340.300 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:32:29.512 IST [42060] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:29.512 IST [42060] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:32.086 IST [50432] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:32.086 IST [50432] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:39.666 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 38494.151 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:32:39.666 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.54", size 1278214144
+2026-11-20 09:32:45.055 IST [58268] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:45.055 IST [58268] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:32:46.656 IST [49320] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56836 still waiting for RowExclusiveLock on relation accounts after 1661.990 ms
+2026-11-20 09:32:46.980 IST [46635] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:32:46.980 IST [46635] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:33:07.298 IST [43995] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:07.298 IST [43995] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:11.067 IST [56100] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:11.067 IST [56100] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:13.669 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 42141.081 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:33:13.669 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.23", size 2155872256
+2026-11-20 09:33:13.749 IST [40318] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:13.749 IST [40318] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:18.324 IST [46157] user=mb_app,db=corebank,app=mobile-bff LOG:  process 42633 still waiting for RowExclusiveLock on relation accounts after 2226.437 ms
+2026-11-20 09:33:20.089 IST [45311] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:20.089 IST [45311] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:23.252 IST [57297] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:23.252 IST [57297] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:24.916 IST [55430] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:24.916 IST [55430] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1262 buffers (2.5%); write=23.825 s
+2026-11-20 09:33:47.935 IST [56002] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:47.935 IST [56002] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:48.896 IST [51652] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:48.896 IST [51652] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:48.926 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 36052.000 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:33:48.926 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.86", size 1098907648
+2026-11-20 09:33:49.083 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 41881.394 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:33:49.083 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.45", size 849346560
+2026-11-20 09:33:50.853 IST [44679] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:50.853 IST [44679] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:52.988 IST [55484] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:52.988 IST [55484] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:33:53.093 IST [50492] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:33:53.093 IST [50492] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:02.683 IST [56366] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:02.683 IST [56366] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:11.231 IST [42122] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:11.231 IST [42122] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:15.374 IST [53637] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:15.374 IST [53637] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:15.611 IST [40423] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:15.611 IST [40423] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:22.157 IST [57496] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:22.157 IST [57496] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:23.025 IST [53138] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:23.025 IST [53138] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:23.257 IST [47625] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:23.257 IST [47625] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:32.612 IST [50208] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:32.612 IST [50208] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:40.828 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 43136.800 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:34:40.828 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.13", size 1520435200
+2026-11-20 09:34:45.562 IST [56931] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2343.277 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 09:34:52.408 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 46289.777 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:34:52.408 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.90", size 1439694848
+2026-11-20 09:34:53.421 IST [40155] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:34:53.421 IST [40155] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:34:54.252 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 42710.712 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:34:54.252 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.48", size 2185232384
+2026-11-20 09:35:05.493 IST [47466] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:05.493 IST [47466] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:08.300 IST [49801] user=mb_app,db=corebank,app=mobile-bff LOG:  process 58922 still waiting for RowExclusiveLock on relation accounts after 1848.778 ms
+2026-11-20 09:35:10.785 IST [51571] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:10.785 IST [51571] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:11.650 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 41909.467 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:35:11.650 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.23", size 1049624576
+2026-11-20 09:35:21.768 IST [53183] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:21.768 IST [53183] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:24.235 IST [56423] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:24.235 IST [56423] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:26.105 IST [47102] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:26.105 IST [47102] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:27.019 IST [44367] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:27.019 IST [44367] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:27.878 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 47933.801 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:35:27.878 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.9", size 1192230912
+2026-11-20 09:35:33.402 IST [45614] user=nb_app,db=corebank,app=netbanking LOG:  duration: 10728.405 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 09:35:33.543 IST [43552] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:33.543 IST [43552] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:40.000 IST [48211] user=nb_app,db=corebank,app=netbanking FATAL:  terminating connection due to administrator command
+2026-11-20 09:35:41.173 IST [57562] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:41.173 IST [57562] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:41.390 IST [59441] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:41.390 IST [59441] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:41.914 IST [52072] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:41.914 IST [52072] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:43.863 IST [53371] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:43.863 IST [53371] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:47.415 IST [46609] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:47.415 IST [46609] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:48.441 IST [43440] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:48.441 IST [43440] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:48.455 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  duration: 43805.720 ms  statement: SELECT t.* FROM txn_history t WHERE t.account_id = ANY($1) AND t.narration ILIKE $2 ORDER BY t.posted_at DESC
+2026-11-20 09:35:48.455 IST [48211] user=nb_app,db=corebank,app=netbanking LOG:  temporary file: path "base/pgsql_tmp/pgsql_tmp48211.78", size 1131413504
+2026-11-20 09:35:52.467 IST [43613] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:52.467 IST [43613] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:55.211 IST [50192] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:55.211 IST [50192] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:55.946 IST [47973] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:55.946 IST [47973] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:57.979 IST [58134] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:57.979 IST [58134] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:35:59.399 IST [42745] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:35:59.399 IST [42745] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:01.698 IST [49103] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:01.698 IST [49103] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:13.868 IST [43361] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:13.868 IST [43361] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:16.221 IST [54329] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:16.221 IST [54329] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:21.829 IST [46919] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:21.829 IST [46919] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:33.847 IST [44872] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:33.847 IST [44872] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:35.245 IST [59242] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:35.245 IST [59242] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:36.735 IST [43513] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:36.735 IST [43513] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:38.634 IST [54217] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:38.634 IST [54217] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:45.155 IST [53608] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:45.155 IST [53608] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:48.738 IST [56200] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:48.738 IST [56200] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:49.749 IST [50095] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:49.749 IST [50095] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:36:51.274 IST [49059] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:36:51.274 IST [49059] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:00.485 IST [45760] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:00.485 IST [45760] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:05.059 IST [43727] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:05.059 IST [43727] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:10.088 IST [54065] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:10.088 IST [54065] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:11.498 IST [56812] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:11.498 IST [56812] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:19.899 IST [58750] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:19.899 IST [58750] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:31.420 IST [51307] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:31.420 IST [51307] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:32.899 IST [54543] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:32.899 IST [54543] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:35.798 IST [55528] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:35.798 IST [55528] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:44.301 IST [53617] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:44.301 IST [53617] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:52.727 IST [50092] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:52.727 IST [50092] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:37:59.091 IST [41347] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:37:59.091 IST [41347] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:38:02.474 IST [56662] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:38:02.474 IST [56662] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:38:03.466 IST [55030] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:38:03.466 IST [55030] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:38:04.387 IST [51124] user=nb_app,db=corebank,app=netbanking ERROR:  canceling statement due to statement timeout
+2026-11-20 09:38:04.387 IST [51124] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:38:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:38:21.326 IST [45932] user=mb_app,db=corebank,app=mobile-bff ERROR:  canceling statement due to statement timeout
+2026-11-20 09:38:21.326 IST [45932] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 09:38:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1988 buffers (1.3%); write=24.971 s
+2026-11-20 09:41:14.469 IST [58171] user=nb_app,db=corebank,app=netbanking LOG:  duration: 10436.472 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 09:43:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 09:43:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3760 buffers (3.2%); write=25.711 s
+2026-11-20 09:43:54.448 IST [43282] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1614.277 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1

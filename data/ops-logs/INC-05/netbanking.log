@@ -1,0 +1,692 @@
+2026-11-20 14:03:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=826MiB heapMax=2048MiB gcPauseMax=29ms threads=215
+2026-11-20 14:03:20.899  INFO 7 --- [nio-8080-exec-32] c.b.nb.auth.OtpController                : traceId=4b45f8406b6e7300 POST /nb/otp/verify status=200 took=181ms
+2026-11-20 14:03:21.317  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=781c7a861502f5ca txnRef=TXN-NB-9B3PQ9 debit posted amount=17091.18 acct=XXXX4483
+2026-11-20 14:03:21.594  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=a25f5530242a0278 txnRef=TXN-NB-P9GTYZ debit posted amount=11321.56 acct=XXXX8082
+2026-11-20 14:03:21.627  INFO 7 --- [nio-8080-exec-18] c.b.nb.billpay.BillPayController         : traceId=781c7a861502f5ca txnRef=TXN-NB-9B3PQ9 POST /nb/billpay status=200 took=516ms
+2026-11-20 14:03:21.968  INFO 7 --- [nio-8080-exec-13] c.b.nb.cards.CardPaymentController       : traceId=a25f5530242a0278 txnRef=TXN-NB-P9GTYZ POST /nb/cards/pay status=200 took=623ms
+2026-11-20 14:03:38.663  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=2180cf9df902efe2 txnRef=TXN-NB-K7T33V debit posted amount=37016.37 acct=XXXX7529
+2026-11-20 14:03:39.203  INFO 7 --- [nio-8080-exec-25] c.b.nb.billpay.BillPayController         : traceId=2180cf9df902efe2 txnRef=TXN-NB-K7T33V POST /nb/billpay status=200 took=899ms
+2026-11-20 14:03:49.637  INFO 7 --- [nio-8080-exec-31] c.b.nb.auth.LoginController              : traceId=6c0ad754af081902 POST /nb/login status=200 took=281ms
+2026-11-20 14:03:56.012  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=4a427d5f098ef8a4 txnRef=TXN-NB-6FGMAQ debit posted amount=1057.71 acct=XXXX8443
+2026-11-20 14:03:56.443  INFO 7 --- [nio-8080-exec-31] c.b.nb.billpay.BillPayController         : traceId=4a427d5f098ef8a4 txnRef=TXN-NB-6FGMAQ POST /nb/billpay status=200 took=719ms
+2026-11-20 14:04:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=838MiB heapMax=2048MiB gcPauseMax=33ms threads=196
+2026-11-20 14:04:03.704  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=0873423b8ef93064 txnRef=TXN-NB-F9NHA3 debit posted amount=27549.07 acct=XXXX2086
+2026-11-20 14:04:04.171  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=0873423b8ef93064 txnRef=TXN-NB-F9NHA3 POST /nb/transfer/imps status=200 took=778ms
+2026-11-20 14:04:24.444  INFO 7 --- [nio-8080-exec-36] c.b.nb.auth.OtpController                : traceId=5e2e34a68e4674f7 POST /nb/otp/verify status=200 took=72ms
+2026-11-20 14:04:32.319  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=3d08399e6dd468fa txnRef=TXN-NB-LBZENG debit posted amount=34487.75 acct=XXXX1799
+2026-11-20 14:04:32.859  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=3d08399e6dd468fa txnRef=TXN-NB-LBZENG POST /nb/transfer/imps status=200 took=899ms
+2026-11-20 14:04:34.927  INFO 7 --- [nio-8080-exec-11] c.b.nb.auth.LoginController              : traceId=2d80eebf104dc053 POST /nb/login status=200 took=193ms
+2026-11-20 14:04:37.753  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=e667b20854c038b5 txnRef=TXN-NB-DMSKVM debit posted amount=33453.46 acct=XXXX6932
+2026-11-20 14:04:38.027  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=e667b20854c038b5 txnRef=TXN-NB-DMSKVM POST /nb/transfer/imps status=200 took=457ms
+2026-11-20 14:04:38.736  INFO 7 --- [nio-8080-exec-32] c.b.nb.payments.LedgerService            : traceId=51e11a1b0e735853 txnRef=TXN-NB-4GKMW7 debit posted amount=33765.66 acct=XXXX6844
+2026-11-20 14:04:39.110  INFO 7 --- [nio-8080-exec-28] c.b.nb.transfer.TransferController       : traceId=51e11a1b0e735853 txnRef=TXN-NB-4GKMW7 POST /nb/transfer/neft status=200 took=623ms
+2026-11-20 14:05:00.908  INFO 7 --- [ nio-8080-exec-7] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:cxosw8bw sizeKb=1625 ttl=86400s
+2026-11-20 14:05:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=829MiB heapMax=2048MiB gcPauseMax=45ms threads=202
+2026-11-20 14:05:04.415  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementController     : traceId=a6ba978b23a87409 GET /nb/statement/export status=200 took=4023ms
+2026-11-20 14:05:04.889  INFO 7 --- [nio-8080-exec-19] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:5b1vckp5 sizeKb=1783 ttl=86400s
+2026-11-20 14:05:15.546  INFO 7 --- [nio-8080-exec-11] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:5g8od9cu sizeKb=1329 ttl=86400s
+2026-11-20 14:05:23.069  INFO 7 --- [nio-8080-exec-12] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:wnul7oru sizeKb=1797 ttl=86400s
+2026-11-20 14:05:24.002  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.OtpController                : traceId=62e48d18a8b84cc9 POST /nb/otp/verify status=200 took=191ms
+2026-11-20 14:05:25.045  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=fad09def37fef13a txnRef=TXN-NB-26B2CA debit posted amount=30872.63 acct=XXXX8487
+2026-11-20 14:05:25.116  INFO 7 --- [ nio-8080-exec-6] c.b.nb.account.AccountController         : traceId=21394d73d11a7974 GET /nb/accounts status=200 took=202ms
+2026-11-20 14:05:25.738  INFO 7 --- [nio-8080-exec-26] c.b.nb.cards.CardPaymentController       : traceId=fad09def37fef13a txnRef=TXN-NB-26B2CA POST /nb/cards/pay status=200 took=1155ms
+2026-11-20 14:05:29.433  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=1a0cbafd5df9e01e txnRef=TXN-NB-6E7LK8 debit posted amount=12368.21 acct=XXXX8982
+2026-11-20 14:05:29.594  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.LoginController              : traceId=53cfdd8c1958921b POST /nb/login status=200 took=135ms
+2026-11-20 14:05:29.961  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=1a0cbafd5df9e01e txnRef=TXN-NB-6E7LK8 POST /nb/transfer/neft status=200 took=880ms
+2026-11-20 14:05:35.609  INFO 7 --- [nio-8080-exec-29] c.b.nb.payments.LedgerService            : traceId=fa86c042d4dd5702 txnRef=TXN-NB-R9YUAW debit posted amount=7703.27 acct=XXXX6351
+2026-11-20 14:05:36.220  INFO 7 --- [nio-8080-exec-39] c.b.nb.transfer.TransferController       : traceId=fa86c042d4dd5702 txnRef=TXN-NB-R9YUAW POST /nb/transfer/imps status=200 took=1017ms
+2026-11-20 14:05:53.217  INFO 7 --- [nio-8080-exec-12] c.b.nb.auth.OtpController                : traceId=29536f5e7e9f4e74 POST /nb/otp/verify status=200 took=140ms
+2026-11-20 14:05:59.703  INFO 7 --- [ nio-8080-exec-3] c.b.nb.auth.OtpController                : traceId=8a574b4777788fe1 POST /nb/otp/verify status=200 took=122ms
+2026-11-20 14:06:00.283  INFO 7 --- [nio-8080-exec-39] c.b.nb.payments.LedgerService            : traceId=86bd96fd63d043a4 txnRef=TXN-NB-B5KJC4 debit posted amount=20859.33 acct=XXXX1855
+2026-11-20 14:06:00.713  INFO 7 --- [nio-8080-exec-25] c.b.nb.transfer.TransferController       : traceId=86bd96fd63d043a4 txnRef=TXN-NB-B5KJC4 POST /nb/transfer/neft status=200 took=718ms
+2026-11-20 14:06:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=845MiB heapMax=2048MiB gcPauseMax=55ms threads=198
+2026-11-20 14:06:06.370  INFO 7 --- [nio-8080-exec-19] c.b.nb.statement.StatementController     : traceId=77dbe10f79fdb801 GET /nb/statement/export status=200 took=1508ms
+2026-11-20 14:06:08.251  INFO 7 --- [ nio-8080-exec-2] c.b.nb.account.AccountController         : traceId=8b764fdfbecff24b GET /nb/accounts status=200 took=256ms
+2026-11-20 14:06:09.560  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=71185f60d7fa42dd txnRef=TXN-NB-C7UW9E debit posted amount=31516.36 acct=XXXX7353
+2026-11-20 14:06:10.117  INFO 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferController       : traceId=71185f60d7fa42dd txnRef=TXN-NB-C7UW9E POST /nb/transfer/imps status=200 took=928ms
+2026-11-20 14:06:22.827  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:a0plrfnw sizeKb=1452 ttl=86400s
+2026-11-20 14:06:24.776  INFO 7 --- [ nio-8080-exec-4] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:0nf9kw42 sizeKb=2049 ttl=86400s
+2026-11-20 14:06:26.101  INFO 7 --- [ nio-8080-exec-3] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:ltl8th3q sizeKb=1799 ttl=86400s
+2026-11-20 14:06:26.934  INFO 7 --- [nio-8080-exec-10] c.b.nb.statement.StatementController     : traceId=6385e1d6ad511ab6 GET /nb/statement/export status=200 took=2623ms
+2026-11-20 14:06:32.955  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=1caf3b5ec579dc5a txnRef=TXN-NB-L6CSN6 debit posted amount=24978.75 acct=XXXX1697
+2026-11-20 14:06:33.390  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=1caf3b5ec579dc5a txnRef=TXN-NB-L6CSN6 POST /nb/transfer/neft status=200 took=724ms
+2026-11-20 14:06:34.010  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=1ef028e96a512442 txnRef=TXN-NB-XFG2D8 debit posted amount=38212.64 acct=XXXX9285
+2026-11-20 14:06:34.703  INFO 7 --- [nio-8080-exec-37] c.b.nb.cards.CardPaymentController       : traceId=1ef028e96a512442 txnRef=TXN-NB-XFG2D8 POST /nb/cards/pay status=200 took=1156ms
+2026-11-20 14:06:40.233  INFO 7 --- [nio-8080-exec-38] c.b.nb.account.AccountController         : traceId=cf752f8423c417f6 GET /nb/accounts status=200 took=186ms
+2026-11-20 14:06:50.636  INFO 7 --- [nio-8080-exec-13] c.b.nb.auth.OtpController                : traceId=1068393970dd74cb POST /nb/otp/verify status=200 took=139ms
+2026-11-20 14:06:53.709  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=f7febe84c3882d63 txnRef=TXN-NB-2VK7ZU debit posted amount=9566.52 acct=XXXX5720
+2026-11-20 14:06:54.131  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=f7febe84c3882d63 txnRef=TXN-NB-2VK7ZU POST /nb/transfer/imps status=200 took=704ms
+2026-11-20 14:06:56.206  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:9f8of71p sizeKb=1275 ttl=86400s
+2026-11-20 14:07:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=864MiB heapMax=2048MiB gcPauseMax=34ms threads=219
+2026-11-20 14:07:17.159  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=c168c36a485b1025 txnRef=TXN-NB-Z4UNJY debit posted amount=18265.60 acct=XXXX1421
+2026-11-20 14:07:17.557  INFO 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferController       : traceId=c168c36a485b1025 txnRef=TXN-NB-Z4UNJY POST /nb/transfer/neft status=200 took=663ms
+2026-11-20 14:07:17.800  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=e06957a188afb45a txnRef=TXN-NB-PVFB6G debit posted amount=1081.56 acct=XXXX6331
+2026-11-20 14:07:18.280  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=e06957a188afb45a txnRef=TXN-NB-PVFB6G POST /nb/transfer/imps status=200 took=800ms
+2026-11-20 14:07:20.984  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=470e6a91857d2d05 txnRef=TXN-NB-TH45FC debit posted amount=10622.41 acct=XXXX3013
+2026-11-20 14:07:21.366  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=470e6a91857d2d05 txnRef=TXN-NB-TH45FC POST /nb/transfer/neft status=200 took=637ms
+2026-11-20 14:07:34.786  INFO 7 --- [ nio-8080-exec-4] c.b.nb.statement.StatementController     : traceId=aa1495bc2a4f957a GET /nb/statement/export status=200 took=3534ms
+2026-11-20 14:07:39.624  INFO 7 --- [ nio-8080-exec-8] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:8d1xapiy sizeKb=1220 ttl=86400s
+2026-11-20 14:07:51.205  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.LoginController              : traceId=3773df8b9fdc9ed0 POST /nb/login status=200 took=246ms
+2026-11-20 14:07:53.108  INFO 7 --- [nio-8080-exec-35] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:2vt940kx sizeKb=2042 ttl=86400s
+2026-11-20 14:07:53.489  INFO 7 --- [nio-8080-exec-24] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:gulo83ec sizeKb=923 ttl=86400s
+2026-11-20 14:07:55.021  INFO 7 --- [nio-8080-exec-13] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:ag1c5egr sizeKb=1789 ttl=86400s
+2026-11-20 14:07:55.201  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=d85d9663e007416e txnRef=TXN-NB-AYVEYR debit posted amount=32553.53 acct=XXXX8604
+2026-11-20 14:07:55.641  INFO 7 --- [nio-8080-exec-30] c.b.nb.transfer.TransferController       : traceId=d85d9663e007416e txnRef=TXN-NB-AYVEYR POST /nb/transfer/neft status=200 took=734ms
+2026-11-20 14:08:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=785MiB heapMax=2048MiB gcPauseMax=51ms threads=202
+2026-11-20 14:08:03.746  INFO 7 --- [nio-8080-exec-23] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:2gnuirv4 sizeKb=1086 ttl=86400s
+2026-11-20 14:08:03.839  INFO 7 --- [ nio-8080-exec-4] c.b.nb.auth.OtpController                : traceId=c36dc113350b8bb9 POST /nb/otp/verify status=200 took=64ms
+2026-11-20 14:08:08.676  INFO 7 --- [nio-8080-exec-10] c.b.nb.account.AccountController         : traceId=033a7fcd3be304bd GET /nb/accounts status=200 took=197ms
+2026-11-20 14:08:11.980  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=2a8fe3ff3404ff51 txnRef=TXN-NB-7QLQPD debit posted amount=25657.19 acct=XXXX8176
+2026-11-20 14:08:12.276  INFO 7 --- [nio-8080-exec-17] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:apogzbbr sizeKb=1914 ttl=86400s
+2026-11-20 14:08:12.562  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=2a8fe3ff3404ff51 txnRef=TXN-NB-7QLQPD POST /nb/transfer/imps status=200 took=970ms
+2026-11-20 14:08:18.115  INFO 7 --- [ nio-8080-exec-7] c.b.nb.auth.LoginController              : traceId=a638f10808518724 POST /nb/login status=200 took=161ms
+2026-11-20 14:08:19.401  INFO 7 --- [nio-8080-exec-34] c.b.nb.statement.StatementController     : traceId=a3b7a2dacd214db9 GET /nb/statement/export status=200 took=3338ms
+2026-11-20 14:08:19.977  INFO 7 --- [nio-8080-exec-39] c.b.nb.auth.LoginController              : traceId=f7278446053011bc POST /nb/login status=200 took=175ms
+2026-11-20 14:08:25.035  INFO 7 --- [nio-8080-exec-39] c.b.nb.statement.StatementController     : traceId=7ad1ab7e0da50307 GET /nb/statement/export status=200 took=2009ms
+2026-11-20 14:08:34.504  INFO 7 --- [nio-8080-exec-35] c.b.nb.auth.LoginController              : traceId=88952398fd322db7 POST /nb/login status=200 took=163ms
+2026-11-20 14:08:40.055  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=f9659a9661d07fa9 txnRef=TXN-NB-6LVFV4 debit posted amount=35412.80 acct=XXXX5568
+2026-11-20 14:08:40.678  INFO 7 --- [nio-8080-exec-24] c.b.nb.transfer.TransferController       : traceId=f9659a9661d07fa9 txnRef=TXN-NB-6LVFV4 POST /nb/transfer/imps status=200 took=1038ms
+2026-11-20 14:08:49.054  INFO 7 --- [nio-8080-exec-39] c.b.nb.account.AccountController         : traceId=2d55dc3785d49fe2 GET /nb/accounts status=200 took=135ms
+2026-11-20 14:08:51.486  INFO 7 --- [ nio-8080-exec-4] c.b.nb.account.AccountController         : traceId=48fc756b19db8a05 GET /nb/accounts status=200 took=111ms
+2026-11-20 14:08:53.083  INFO 7 --- [nio-8080-exec-40] c.b.nb.auth.OtpController                : traceId=2976207b617e3384 POST /nb/otp/verify status=200 took=165ms
+2026-11-20 14:08:56.042  INFO 7 --- [nio-8080-exec-17] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:wi1hg5bj sizeKb=1138 ttl=86400s
+2026-11-20 14:08:58.856  INFO 7 --- [nio-8080-exec-30] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:phwrg7iy sizeKb=1393 ttl=86400s
+2026-11-20 14:09:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=887MiB heapMax=2048MiB gcPauseMax=35ms threads=184
+2026-11-20 14:09:08.146  INFO 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginController              : traceId=d4715c20cfa9fe6a POST /nb/login status=200 took=331ms
+2026-11-20 14:09:09.564  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=fe7fc34b81d1b9ae txnRef=TXN-NB-YNKF5N debit posted amount=35498.47 acct=XXXX8368
+2026-11-20 14:09:09.895  INFO 7 --- [nio-8080-exec-35] c.b.nb.billpay.BillPayController         : traceId=fe7fc34b81d1b9ae txnRef=TXN-NB-YNKF5N POST /nb/billpay status=200 took=553ms
+2026-11-20 14:09:31.038  INFO 7 --- [ nio-8080-exec-3] c.b.nb.auth.OtpController                : traceId=e1ac13e795e35f16 POST /nb/otp/verify status=200 took=116ms
+2026-11-20 14:09:33.633  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementController     : traceId=bc1af0ccc31a1af7 GET /nb/statement/export status=200 took=2314ms
+2026-11-20 14:09:38.788  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:eyoliq4g sizeKb=1023 ttl=86400s
+2026-11-20 14:09:40.923  INFO 7 --- [nio-8080-exec-35] c.b.nb.auth.LoginController              : traceId=c2a180846b8bdc77 POST /nb/login status=200 took=277ms
+2026-11-20 14:09:53.416  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:0hovuctr sizeKb=1513 ttl=86400s
+2026-11-20 14:09:54.687  INFO 7 --- [nio-8080-exec-25] c.b.nb.account.AccountController         : traceId=c20eea3e8733b74d GET /nb/accounts status=200 took=178ms
+2026-11-20 14:09:56.205  INFO 7 --- [nio-8080-exec-36] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:1mznk7cb sizeKb=1690 ttl=86400s
+2026-11-20 14:09:58.790  INFO 7 --- [nio-8080-exec-29] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:dn5wzd0p sizeKb=1527 ttl=86400s
+2026-11-20 14:10:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=797MiB heapMax=2048MiB gcPauseMax=60ms threads=200
+2026-11-20 14:10:01.158  INFO 7 --- [nio-8080-exec-20] c.b.nb.account.AccountController         : traceId=47a8dab461979e46 GET /nb/accounts status=200 took=115ms
+2026-11-20 14:10:02.595  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=b794e89f6cf1f070 txnRef=TXN-NB-G7N2WL debit posted amount=6580.39 acct=XXXX4588
+2026-11-20 14:10:02.820  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=b794e89f6cf1f070 txnRef=TXN-NB-G7N2WL POST /nb/transfer/neft status=200 took=375ms
+2026-11-20 14:10:09.214  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=3fec245c46f3bb6d txnRef=TXN-NB-7B4WWH debit posted amount=21549.25 acct=XXXX8474
+2026-11-20 14:10:09.531  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=3fec245c46f3bb6d txnRef=TXN-NB-7B4WWH POST /nb/transfer/neft status=200 took=529ms
+2026-11-20 14:10:09.997  INFO 7 --- [nio-8080-exec-10] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:oewqjyyg sizeKb=1791 ttl=86400s
+2026-11-20 14:10:14.470  INFO 7 --- [nio-8080-exec-31] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:6cql7gyl sizeKb=2049 ttl=86400s
+2026-11-20 14:10:16.791  INFO 7 --- [nio-8080-exec-17] c.b.nb.statement.StatementController     : traceId=ff3f37bbd02f305a GET /nb/statement/export status=200 took=3645ms
+2026-11-20 14:10:41.881  INFO 7 --- [ nio-8080-exec-3] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:k3u097i4 sizeKb=1585 ttl=86400s
+2026-11-20 14:10:43.056  INFO 7 --- [nio-8080-exec-35] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:uiybjuq5 sizeKb=1893 ttl=86400s
+2026-11-20 14:10:43.084  INFO 7 --- [nio-8080-exec-12] c.b.nb.payments.LedgerService            : traceId=7135e2888d11825c txnRef=TXN-NB-4KSBXS debit posted amount=38609.86 acct=XXXX1321
+2026-11-20 14:10:43.454  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=7135e2888d11825c txnRef=TXN-NB-4KSBXS POST /nb/transfer/neft status=200 took=617ms
+2026-11-20 14:10:51.343  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=f65a270ece7d6196 txnRef=TXN-NB-PZJY6K debit posted amount=1310.91 acct=XXXX8233
+2026-11-20 14:10:51.392  INFO 7 --- [nio-8080-exec-35] c.b.nb.payments.LedgerService            : traceId=f7550806063241b6 txnRef=TXN-NB-V9A3X3 debit posted amount=17640.25 acct=XXXX3035
+2026-11-20 14:10:51.768  INFO 7 --- [nio-8080-exec-15] c.b.nb.transfer.TransferController       : traceId=f7550806063241b6 txnRef=TXN-NB-V9A3X3 POST /nb/transfer/neft status=200 took=627ms
+2026-11-20 14:10:52.150  INFO 7 --- [nio-8080-exec-27] c.b.nb.cards.CardPaymentController       : traceId=f65a270ece7d6196 txnRef=TXN-NB-PZJY6K POST /nb/cards/pay status=200 took=1345ms
+2026-11-20 14:10:53.452  INFO 7 --- [nio-8080-exec-12] c.b.nb.account.AccountController         : traceId=e1c0a2dbe098bb0e GET /nb/accounts status=200 took=215ms
+2026-11-20 14:10:56.464  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=9f2996df5068136d txnRef=TXN-NB-TH5M28 debit posted amount=9949.56 acct=XXXX4142
+2026-11-20 14:10:56.507  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=b1836d5e4c24d410 txnRef=TXN-NB-EHY54E debit posted amount=885.28 acct=XXXX4823
+2026-11-20 14:10:56.891  INFO 7 --- [nio-8080-exec-19] c.b.nb.transfer.TransferController       : traceId=9f2996df5068136d txnRef=TXN-NB-TH5M28 POST /nb/transfer/imps status=200 took=712ms
+2026-11-20 14:10:56.919  INFO 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferController       : traceId=b1836d5e4c24d410 txnRef=TXN-NB-EHY54E POST /nb/transfer/imps status=200 took=686ms
+2026-11-20 14:11:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=874MiB heapMax=2048MiB gcPauseMax=53ms threads=183
+2026-11-20 14:11:05.400  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:tdqohn09 sizeKb=2085 ttl=86400s
+2026-11-20 14:11:13.412  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=1d0d27ae29156a47 txnRef=TXN-NB-H76JGX debit posted amount=11927.93 acct=XXXX7734
+2026-11-20 14:11:13.668  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=1d0d27ae29156a47 txnRef=TXN-NB-H76JGX POST /nb/transfer/neft status=200 took=427ms
+2026-11-20 14:11:20.293  INFO 7 --- [nio-8080-exec-12] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:zf74hwul sizeKb=1854 ttl=86400s
+2026-11-20 14:11:22.836  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.LoginController              : traceId=5f4d5fe608e492a3 POST /nb/login status=200 took=135ms
+2026-11-20 14:11:36.433  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=ea7cade271192033 txnRef=TXN-NB-QBWDE5 debit posted amount=37565.88 acct=XXXX3647
+2026-11-20 14:11:36.702  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=ea7cade271192033 txnRef=TXN-NB-QBWDE5 POST /nb/transfer/imps status=200 took=447ms
+2026-11-20 14:11:40.132  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:1ccrh2vy sizeKb=1421 ttl=86400s
+2026-11-20 14:11:45.180  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=9b55dac5ccdab3f0 txnRef=TXN-NB-4PNTGK debit posted amount=29710.31 acct=XXXX3821
+2026-11-20 14:11:45.532  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=9b55dac5ccdab3f0 txnRef=TXN-NB-4PNTGK POST /nb/transfer/imps status=200 took=586ms
+2026-11-20 14:11:56.768  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=f9b7dc28fd816edf txnRef=TXN-NB-QJF83R debit posted amount=23587.84 acct=XXXX3151
+2026-11-20 14:11:57.414  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=f9b7dc28fd816edf txnRef=TXN-NB-QJF83R POST /nb/transfer/imps status=200 took=1076ms
+2026-11-20 14:11:58.250  INFO 7 --- [nio-8080-exec-27] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:gpnnhm2h sizeKb=1107 ttl=86400s
+2026-11-20 14:12:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=857MiB heapMax=2048MiB gcPauseMax=51ms threads=218
+2026-11-20 14:12:01.094  INFO 7 --- [nio-8080-exec-13] c.b.nb.statement.StatementController     : traceId=8b195380f86f12f4 GET /nb/statement/export status=200 took=2374ms
+2026-11-20 14:12:01.354  INFO 7 --- [nio-8080-exec-31] c.b.nb.auth.LoginController              : traceId=53bbe94177a5fab9 POST /nb/login status=200 took=183ms
+2026-11-20 14:12:09.964  INFO 7 --- [nio-8080-exec-23] c.b.nb.statement.StatementController     : traceId=1b0b78727e67c137 GET /nb/statement/export status=200 took=3810ms
+2026-11-20 14:12:10.333  INFO 7 --- [ nio-8080-exec-8] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:r38xkusf sizeKb=910 ttl=86400s
+2026-11-20 14:12:21.445  INFO 7 --- [nio-8080-exec-34] c.b.nb.auth.LoginController              : traceId=7cfdaa07a67a4b47 POST /nb/login status=200 took=181ms
+2026-11-20 14:12:25.355  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementController     : traceId=aa653355e1cdaed4 GET /nb/statement/export status=200 took=2177ms
+2026-11-20 14:12:39.365  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=7bf64388aaf3fea8 txnRef=TXN-NB-WUFEE9 debit posted amount=27874.24 acct=XXXX4561
+2026-11-20 14:12:39.599  INFO 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferController       : traceId=7bf64388aaf3fea8 txnRef=TXN-NB-WUFEE9 POST /nb/transfer/neft status=200 took=389ms
+2026-11-20 14:12:41.424  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:8khc5wl3 sizeKb=1780 ttl=86400s
+2026-11-20 14:12:46.697  INFO 7 --- [ nio-8080-exec-2] c.b.nb.auth.LoginController              : traceId=d66328d4baa256c0 POST /nb/login status=200 took=360ms
+2026-11-20 14:12:48.953  INFO 7 --- [ nio-8080-exec-5] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:4msf7c4s sizeKb=925 ttl=86400s
+2026-11-20 14:12:51.463  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:aocbazb5 sizeKb=1394 ttl=86400s
+2026-11-20 14:13:00.040  INFO 7 --- [ nio-8080-exec-2] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:x5lr08l0 sizeKb=1086 ttl=86400s
+2026-11-20 14:13:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=815MiB heapMax=2048MiB gcPauseMax=39ms threads=186
+2026-11-20 14:13:02.638  INFO 7 --- [ nio-8080-exec-5] c.b.nb.account.AccountController         : traceId=2759ed45ec9582c1 GET /nb/accounts status=200 took=114ms
+2026-11-20 14:13:10.085  INFO 7 --- [ nio-8080-exec-8] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:of2sy687 sizeKb=1071 ttl=86400s
+2026-11-20 14:13:17.586  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=eeea94fe8c3980d8 txnRef=TXN-NB-B8B7DN debit posted amount=30751.50 acct=XXXX2666
+2026-11-20 14:13:18.030  INFO 7 --- [nio-8080-exec-38] c.b.nb.transfer.TransferController       : traceId=eeea94fe8c3980d8 txnRef=TXN-NB-B8B7DN POST /nb/transfer/imps status=200 took=741ms
+2026-11-20 14:13:25.829  INFO 7 --- [nio-8080-exec-28] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:clznz6je sizeKb=2018 ttl=86400s
+2026-11-20 14:13:31.279  INFO 7 --- [ nio-8080-exec-6] c.b.nb.statement.StatementController     : traceId=61cbd2015186016a GET /nb/statement/export status=200 took=3299ms
+2026-11-20 14:13:38.950  INFO 7 --- [nio-8080-exec-27] c.b.nb.payments.LedgerService            : traceId=9bd3704ed26acb17 txnRef=TXN-NB-ZCQFTA debit posted amount=7429.91 acct=XXXX3481
+2026-11-20 14:13:39.409  INFO 7 --- [nio-8080-exec-28] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:t7inc2p9 sizeKb=1414 ttl=86400s
+2026-11-20 14:13:39.722  INFO 7 --- [nio-8080-exec-23] c.b.nb.cards.CardPaymentController       : traceId=9bd3704ed26acb17 txnRef=TXN-NB-ZCQFTA POST /nb/cards/pay status=200 took=1288ms
+2026-11-20 14:13:44.503  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=d0d84a25557be5f3 txnRef=TXN-NB-7VEBX5 debit posted amount=4037.71 acct=XXXX5117
+2026-11-20 14:13:44.815  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=d0d84a25557be5f3 txnRef=TXN-NB-7VEBX5 POST /nb/transfer/imps status=200 took=520ms
+2026-11-20 14:13:48.528  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=f731c060d977e97b txnRef=TXN-NB-9V6U49 debit posted amount=38746.26 acct=XXXX4275
+2026-11-20 14:13:48.991  INFO 7 --- [ nio-8080-exec-7] c.b.nb.transfer.TransferController       : traceId=f731c060d977e97b txnRef=TXN-NB-9V6U49 POST /nb/transfer/neft status=200 took=773ms
+2026-11-20 14:14:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=805MiB heapMax=2048MiB gcPauseMax=20ms threads=195
+2026-11-20 14:14:02.915  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=cae0de29c6611192 txnRef=TXN-NB-4QPEYY debit posted amount=38724.11 acct=XXXX3233
+2026-11-20 14:14:03.209  INFO 7 --- [nio-8080-exec-39] c.b.nb.billpay.BillPayController         : traceId=cae0de29c6611192 txnRef=TXN-NB-4QPEYY POST /nb/billpay status=200 took=490ms
+2026-11-20 14:14:18.290  INFO 7 --- [nio-8080-exec-21] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:b59zmj1e sizeKb=2062 ttl=86400s
+2026-11-20 14:14:19.784  INFO 7 --- [nio-8080-exec-40] c.b.nb.account.AccountController         : traceId=09dc5f6170c5418f GET /nb/accounts status=200 took=230ms
+2026-11-20 14:14:28.926  INFO 7 --- [nio-8080-exec-39] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:9mtjhq9d sizeKb=1540 ttl=86400s
+2026-11-20 14:14:35.788  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=96377d88f4f6d327 txnRef=TXN-NB-TPB63G debit posted amount=23804.05 acct=XXXX6912
+2026-11-20 14:14:36.151  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=96377d88f4f6d327 txnRef=TXN-NB-TPB63G POST /nb/transfer/neft status=200 took=606ms
+2026-11-20 14:14:37.616  INFO 7 --- [nio-8080-exec-31] c.b.nb.payments.LedgerService            : traceId=2dc464fc450ce607 txnRef=TXN-NB-TVBR55 debit posted amount=18585.74 acct=XXXX8217
+2026-11-20 14:14:38.036  INFO 7 --- [ nio-8080-exec-4] c.b.nb.transfer.TransferController       : traceId=2dc464fc450ce607 txnRef=TXN-NB-TVBR55 POST /nb/transfer/imps status=200 took=699ms
+2026-11-20 14:14:39.721  INFO 7 --- [nio-8080-exec-17] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:tyhobw1a sizeKb=900 ttl=86400s
+2026-11-20 14:14:46.716  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.OtpController                : traceId=dc35bfe8ad08415b POST /nb/otp/verify status=200 took=145ms
+2026-11-20 14:14:47.406  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=2e29f9a9b3c3e988 txnRef=TXN-NB-L5QCCX debit posted amount=15975.17 acct=XXXX5773
+2026-11-20 14:14:48.058  INFO 7 --- [nio-8080-exec-23] c.b.nb.billpay.BillPayController         : traceId=2e29f9a9b3c3e988 txnRef=TXN-NB-L5QCCX POST /nb/billpay status=200 took=1087ms
+2026-11-20 14:14:53.081  INFO 7 --- [nio-8080-exec-30] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:ubtn9ipr sizeKb=1467 ttl=86400s
+2026-11-20 14:14:59.947  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=800a4caff13d55c4 txnRef=TXN-NB-DH9BXC debit posted amount=11048.41 acct=XXXX8808
+2026-11-20 14:15:00.375  INFO 7 --- [ nio-8080-exec-4] c.b.nb.transfer.TransferController       : traceId=800a4caff13d55c4 txnRef=TXN-NB-DH9BXC POST /nb/transfer/neft status=200 took=713ms
+2026-11-20 14:15:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=826MiB heapMax=2048MiB gcPauseMax=35ms threads=220
+2026-11-20 14:15:03.799  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=8225bdbbcb200a4f txnRef=TXN-NB-K2GXR8 debit posted amount=14417.52 acct=XXXX5063
+2026-11-20 14:15:04.392  INFO 7 --- [nio-8080-exec-16] c.b.nb.transfer.TransferController       : traceId=8225bdbbcb200a4f txnRef=TXN-NB-K2GXR8 POST /nb/transfer/imps status=200 took=990ms
+2026-11-20 14:15:04.727  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=dc20954283b5adcc txnRef=TXN-NB-NZRMLS debit posted amount=11873.75 acct=XXXX5443
+2026-11-20 14:15:05.176  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=dc20954283b5adcc txnRef=TXN-NB-NZRMLS POST /nb/transfer/imps status=200 took=749ms
+2026-11-20 14:15:11.051  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:ix0e7p6k sizeKb=2096 ttl=86400s
+2026-11-20 14:15:13.070  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:3xpfgrmd sizeKb=1674 ttl=86400s
+2026-11-20 14:15:14.501  INFO 7 --- [ nio-8080-exec-6] c.b.nb.account.AccountController         : traceId=dc351c897027e99e GET /nb/accounts status=200 took=152ms
+2026-11-20 14:15:35.718  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=8e84956ee641f735 txnRef=TXN-NB-L36V6C debit posted amount=5945.18 acct=XXXX9076
+2026-11-20 14:15:36.243  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=8e84956ee641f735 txnRef=TXN-NB-L36V6C POST /nb/transfer/neft status=200 took=876ms
+2026-11-20 14:15:40.486  INFO 7 --- [nio-8080-exec-35] c.b.nb.auth.OtpController                : traceId=9bf7e59b0622fb83 POST /nb/otp/verify status=200 took=65ms
+2026-11-20 14:15:46.045  INFO 7 --- [nio-8080-exec-20] c.b.nb.auth.LoginController              : traceId=8b8394ebd447b819 POST /nb/login status=200 took=298ms
+2026-11-20 14:15:48.591  INFO 7 --- [nio-8080-exec-36] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:kagsmook sizeKb=1444 ttl=86400s
+2026-11-20 14:15:52.205  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=c721a85f7c5a1b00 txnRef=TXN-NB-CMD7JF debit posted amount=16808.84 acct=XXXX3065
+2026-11-20 14:15:52.548  INFO 7 --- [nio-8080-exec-23] c.b.nb.transfer.TransferController       : traceId=c721a85f7c5a1b00 txnRef=TXN-NB-CMD7JF POST /nb/transfer/imps status=200 took=571ms
+2026-11-20 14:15:52.721  INFO 7 --- [nio-8080-exec-34] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:jg4r2ukh sizeKb=1903 ttl=86400s
+2026-11-20 14:15:57.124  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=59dbe749d9fb9a38 txnRef=TXN-NB-BJNY9V debit posted amount=2006.02 acct=XXXX9051
+2026-11-20 14:15:57.484  INFO 7 --- [nio-8080-exec-10] c.b.nb.transfer.TransferController       : traceId=59dbe749d9fb9a38 txnRef=TXN-NB-BJNY9V POST /nb/transfer/imps status=200 took=599ms
+2026-11-20 14:15:57.921  INFO 7 --- [nio-8080-exec-36] c.b.nb.payments.LedgerService            : traceId=9189a43b707964cd txnRef=TXN-NB-CPPMC3 debit posted amount=2419.71 acct=XXXX2695
+2026-11-20 14:15:58.460  INFO 7 --- [nio-8080-exec-37] c.b.nb.billpay.BillPayController         : traceId=9189a43b707964cd txnRef=TXN-NB-CPPMC3 POST /nb/billpay status=200 took=898ms
+2026-11-20 14:15:58.701  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=ee32622fc7b25aa2 txnRef=TXN-NB-2E2K73 debit posted amount=38130.17 acct=XXXX8277
+2026-11-20 14:15:59.218  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=ee32622fc7b25aa2 txnRef=TXN-NB-2E2K73 POST /nb/transfer/imps status=200 took=862ms
+2026-11-20 14:16:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=854MiB heapMax=2048MiB gcPauseMax=33ms threads=186
+2026-11-20 14:16:02.312  INFO 7 --- [nio-8080-exec-40] c.b.nb.account.AccountController         : traceId=78118fc8b8002f61 GET /nb/accounts status=200 took=100ms
+2026-11-20 14:16:06.367  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:pwgfot9w sizeKb=1290 ttl=86400s
+2026-11-20 14:16:07.801  INFO 7 --- [nio-8080-exec-20] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:j3i41slh sizeKb=2037 ttl=86400s
+2026-11-20 14:16:15.818  INFO 7 --- [nio-8080-exec-15] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:68e8uank sizeKb=1821 ttl=86400s
+2026-11-20 14:16:31.951  WARN 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginService                 : traceId=3ab208c1ab763def POST /nb/login failed status=401 took=64ms: HTTP session expired: attribute store returned null
+2026-11-20 14:16:37.944  INFO 7 --- [nio-8080-exec-24] c.b.nb.auth.LoginController              : traceId=ea41b9a8f8b9d0cb POST /nb/login status=200 took=183ms
+2026-11-20 14:16:42.306  INFO 7 --- [nio-8080-exec-34] c.b.nb.auth.LoginController              : traceId=81efe49c09344f8f POST /nb/login status=200 took=348ms
+2026-11-20 14:16:42.981  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=3e28a882a86e8bd3 txnRef=TXN-NB-76VUGF debit posted amount=8850.51 acct=XXXX8248
+2026-11-20 14:16:43.415  INFO 7 --- [nio-8080-exec-21] c.b.nb.transfer.TransferController       : traceId=3e28a882a86e8bd3 txnRef=TXN-NB-76VUGF POST /nb/transfer/imps status=200 took=722ms
+2026-11-20 14:16:44.348  INFO 7 --- [nio-8080-exec-29] c.b.nb.payments.LedgerService            : traceId=286981e61834226d txnRef=TXN-NB-UWXXLX debit posted amount=18290.58 acct=XXXX2976
+2026-11-20 14:16:44.713  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=286981e61834226d txnRef=TXN-NB-UWXXLX POST /nb/transfer/imps status=200 took=609ms
+2026-11-20 14:16:47.435  INFO 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginController              : traceId=2ac382762d158968 POST /nb/login status=200 took=173ms
+2026-11-20 14:16:49.701  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=ad077377709b474d txnRef=TXN-NB-YCDHZY debit posted amount=18660.45 acct=XXXX3143
+2026-11-20 14:16:50.157  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=ad077377709b474d txnRef=TXN-NB-YCDHZY POST /nb/transfer/imps status=200 took=759ms
+2026-11-20 14:16:52.464  WARN 7 --- [nio-8080-exec-28] c.b.nb.billpay.BillPayService            : traceId=5e3b2f8c9793106d txnRef=TXN-NB-95PP4S POST /nb/billpay failed status=400 took=107ms: OTP verification failed: key not found in cache
+2026-11-20 14:16:53.995  WARN 7 --- [nio-8080-exec-34] c.b.nb.auth.LoginService                 : traceId=5ccfe940033ff42e POST /nb/login failed status=401 took=31ms: HTTP session expired: attribute store returned null
+2026-11-20 14:16:55.352  INFO 7 --- [nio-8080-exec-28] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:j12mu3cc sizeKb=1524 ttl=86400s
+2026-11-20 14:16:59.783  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=4c5fda815420b7e9 txnRef=TXN-NB-AW3JB5 debit posted amount=27110.76 acct=XXXX3432
+2026-11-20 14:17:00.204  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=4c5fda815420b7e9 txnRef=TXN-NB-AW3JB5 POST /nb/transfer/neft status=200 took=702ms
+2026-11-20 14:17:00.437  INFO 7 --- [nio-8080-exec-28] c.b.nb.statement.StatementController     : traceId=9507da641e64d075 GET /nb/statement/export status=200 took=3647ms
+2026-11-20 14:17:00.531  INFO 7 --- [nio-8080-exec-23] c.b.nb.account.AccountController         : traceId=d5f2cc6982624192 GET /nb/accounts status=200 took=96ms
+2026-11-20 14:17:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=797MiB heapMax=2048MiB gcPauseMax=29ms threads=212
+2026-11-20 14:17:09.413  INFO 7 --- [nio-8080-exec-23] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:gtv4ocpg sizeKb=1792 ttl=86400s
+2026-11-20 14:17:13.172  INFO 7 --- [nio-8080-exec-39] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:7tp4yhxp sizeKb=1408 ttl=86400s
+2026-11-20 14:17:14.230  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:cx1s8ohv sizeKb=1012 ttl=86400s
+2026-11-20 14:17:14.522  INFO 7 --- [nio-8080-exec-37] c.b.nb.payments.LedgerService            : traceId=a01a16c7e26276c1 txnRef=TXN-NB-AJHJWS debit posted amount=16901.21 acct=XXXX8281
+2026-11-20 14:17:14.920  INFO 7 --- [nio-8080-exec-24] c.b.nb.billpay.BillPayController         : traceId=a01a16c7e26276c1 txnRef=TXN-NB-AJHJWS POST /nb/billpay status=200 took=664ms
+2026-11-20 14:17:16.711  INFO 7 --- [nio-8080-exec-39] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:w51gv1te sizeKb=1002 ttl=86400s
+2026-11-20 14:17:20.176  WARN 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferService          : traceId=45a47ced25f3da03 txnRef=TXN-NB-TGFYPH POST /nb/transfer/neft failed status=400 took=87ms: OTP verification failed: key not found in cache
+2026-11-20 14:17:22.240  INFO 7 --- [nio-8080-exec-33] c.b.nb.statement.StatementController     : traceId=82f3485218a62536 GET /nb/statement/export status=200 took=2926ms
+2026-11-20 14:17:26.131  INFO 7 --- [nio-8080-exec-32] c.b.nb.auth.OtpController                : traceId=ed201bd4dfb3f195 POST /nb/otp/verify status=200 took=167ms
+2026-11-20 14:17:41.437  WARN 7 --- [ nio-8080-exec-8] c.b.nb.auth.OtpService                   : traceId=1e28c342fe9576f0 POST /nb/otp/verify failed status=400 took=139ms: OTP verification failed: key not found in cache
+2026-11-20 14:17:43.905  WARN 7 --- [ nio-8080-exec-1] c.b.nb.billpay.BillPayService            : traceId=7ce3e400df8283b9 txnRef=TXN-NB-E7H2KF POST /nb/billpay failed status=400 took=100ms: OTP verification failed: key not found in cache
+2026-11-20 14:17:45.144  WARN 7 --- [ nio-8080-exec-5] c.b.nb.cards.CardPaymentService          : traceId=b9b56373df48e910 txnRef=TXN-NB-36RHKZ POST /nb/cards/pay failed status=400 took=44ms: OTP verification failed: key not found in cache
+2026-11-20 14:17:48.507  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=7dc6d7490877b836 txnRef=TXN-NB-2UHHSY debit posted amount=2874.13 acct=XXXX4672
+2026-11-20 14:17:48.748  INFO 7 --- [nio-8080-exec-23] c.b.nb.transfer.TransferController       : traceId=7dc6d7490877b836 txnRef=TXN-NB-2UHHSY POST /nb/transfer/imps status=200 took=401ms
+2026-11-20 14:17:53.609  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=dae6a4d314b59e21 txnRef=TXN-NB-UAAD2W debit posted amount=34191.07 acct=XXXX6226
+2026-11-20 14:17:53.876  INFO 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferController       : traceId=dae6a4d314b59e21 txnRef=TXN-NB-UAAD2W POST /nb/transfer/imps status=200 took=446ms
+2026-11-20 14:18:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=802MiB heapMax=2048MiB gcPauseMax=37ms threads=195
+2026-11-20 14:18:01.810  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=4f281fd932032b1b txnRef=TXN-NB-RJHLGH debit posted amount=28786.35 acct=XXXX6203
+2026-11-20 14:18:02.278  INFO 7 --- [nio-8080-exec-39] c.b.nb.transfer.TransferController       : traceId=4f281fd932032b1b txnRef=TXN-NB-RJHLGH POST /nb/transfer/neft status=200 took=780ms
+2026-11-20 14:18:02.333  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=512f4b8e35f5a635 txnRef=TXN-NB-SSURYQ debit posted amount=2457.59 acct=XXXX3429
+2026-11-20 14:18:02.843  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=512f4b8e35f5a635 txnRef=TXN-NB-SSURYQ POST /nb/transfer/imps status=200 took=851ms
+2026-11-20 14:18:02.880  INFO 7 --- [nio-8080-exec-14] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:deinyxgj sizeKb=1343 ttl=86400s
+2026-11-20 14:18:04.642  INFO 7 --- [nio-8080-exec-22] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:6slaccsv sizeKb=1203 ttl=86400s
+2026-11-20 14:18:06.365  WARN 7 --- [nio-8080-exec-10] c.b.nb.account.AccountService            : traceId=735300f4ecc9ebde GET /nb/accounts failed status=401 took=83ms: HTTP session expired: attribute store returned null
+2026-11-20 14:18:19.664  WARN 7 --- [ nio-8080-exec-3] c.b.nb.auth.LoginService                 : traceId=77febb0219423cc8 POST /nb/login failed status=401 took=46ms: HTTP session expired: attribute store returned null
+2026-11-20 14:18:20.763  INFO 7 --- [nio-8080-exec-31] c.b.nb.statement.StatementController     : traceId=2b70b1475766ec39 GET /nb/statement/export status=200 took=3274ms
+2026-11-20 14:18:24.964  WARN 7 --- [nio-8080-exec-29] c.b.nb.account.AccountService            : traceId=a9028f1d891d0d01 GET /nb/accounts failed status=401 took=22ms: HTTP session expired: attribute store returned null
+2026-11-20 14:18:33.755  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=08323dc6f53704f8 txnRef=TXN-NB-76RGN6 debit posted amount=20533.80 acct=XXXX1320
+2026-11-20 14:18:34.174  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=08323dc6f53704f8 txnRef=TXN-NB-76RGN6 POST /nb/transfer/neft status=200 took=698ms
+2026-11-20 14:18:41.999  INFO 7 --- [nio-8080-exec-29] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:gjpak1ri sizeKb=1454 ttl=86400s
+2026-11-20 14:18:57.936  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:afiyg8ke sizeKb=1284 ttl=86400s
+2026-11-20 14:19:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=850MiB heapMax=2048MiB gcPauseMax=47ms threads=200
+2026-11-20 14:19:10.731  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=de6e82bb9ce6501d txnRef=TXN-NB-RFF4A5 debit posted amount=1979.04 acct=XXXX6946
+2026-11-20 14:19:11.034  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=de6e82bb9ce6501d txnRef=TXN-NB-RFF4A5 POST /nb/transfer/neft status=200 took=504ms
+2026-11-20 14:19:33.063  WARN 7 --- [nio-8080-exec-27] c.b.nb.billpay.BillPayService            : traceId=513ce854f448bd13 txnRef=TXN-NB-NV2V2P POST /nb/billpay failed status=400 took=139ms: OTP verification failed: key not found in cache
+2026-11-20 14:19:34.207  WARN 7 --- [nio-8080-exec-30] c.b.nb.transfer.TransferService          : traceId=2edb4a64e49df52f txnRef=TXN-NB-UCLH4P POST /nb/transfer/neft failed status=400 took=67ms: OTP verification failed: key not found in cache
+2026-11-20 14:19:34.899  INFO 7 --- [nio-8080-exec-11] c.b.nb.statement.StatementController     : traceId=a765a585d61683ec GET /nb/statement/export status=200 took=1767ms
+2026-11-20 14:19:35.656  INFO 7 --- [nio-8080-exec-11] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:mrid1xuh sizeKb=929 ttl=86400s
+2026-11-20 14:19:37.235  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementController     : traceId=5bd397ead150c2ec GET /nb/statement/export status=200 took=2794ms
+2026-11-20 14:19:38.317  INFO 7 --- [nio-8080-exec-15] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:9robjlf1 sizeKb=1508 ttl=86400s
+2026-11-20 14:19:42.727  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=c9621e918d3e71b0 txnRef=TXN-NB-R25WTK debit posted amount=9940.85 acct=XXXX7952
+2026-11-20 14:19:43.018  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=c9621e918d3e71b0 txnRef=TXN-NB-R25WTK POST /nb/transfer/neft status=200 took=484ms
+2026-11-20 14:19:44.415  INFO 7 --- [nio-8080-exec-12] c.b.nb.payments.LedgerService            : traceId=ac0dce3732d640d7 txnRef=TXN-NB-FTRZK2 debit posted amount=25546.36 acct=XXXX4069
+2026-11-20 14:19:44.732  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:0sphzx5y sizeKb=1062 ttl=86400s
+2026-11-20 14:19:45.237  INFO 7 --- [nio-8080-exec-32] c.b.nb.cards.CardPaymentController       : traceId=ac0dce3732d640d7 txnRef=TXN-NB-FTRZK2 POST /nb/cards/pay status=200 took=1370ms
+2026-11-20 14:19:46.523  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementController     : traceId=5722676ecc4986a3 GET /nb/statement/export status=200 took=2762ms
+2026-11-20 14:19:47.743  INFO 7 --- [nio-8080-exec-27] c.b.nb.payments.LedgerService            : traceId=db3906c3338baefc txnRef=TXN-NB-2SL3HR debit posted amount=9681.44 acct=XXXX6879
+2026-11-20 14:19:48.009  INFO 7 --- [nio-8080-exec-12] c.b.nb.transfer.TransferController       : traceId=db3906c3338baefc txnRef=TXN-NB-2SL3HR POST /nb/transfer/imps status=200 took=443ms
+2026-11-20 14:19:49.085  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:1z07tort sizeKb=1978 ttl=86400s
+2026-11-20 14:20:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=857MiB heapMax=2048MiB gcPauseMax=23ms threads=196
+2026-11-20 14:20:11.760  INFO 7 --- [ nio-8080-exec-2] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:232vn4rt sizeKb=1120 ttl=86400s
+2026-11-20 14:20:15.888  INFO 7 --- [nio-8080-exec-16] c.b.nb.account.AccountController         : traceId=c754e12a1cca7bd5 GET /nb/accounts status=200 took=121ms
+2026-11-20 14:20:26.849  INFO 7 --- [ nio-8080-exec-4] c.b.nb.account.AccountController         : traceId=ad7768628a78c03f GET /nb/accounts status=200 took=247ms
+2026-11-20 14:20:36.566  INFO 7 --- [nio-8080-exec-15] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:y9lhqjsw sizeKb=1899 ttl=86400s
+2026-11-20 14:20:39.869  INFO 7 --- [nio-8080-exec-22] c.b.nb.statement.StatementController     : traceId=2439549f6956e995 GET /nb/statement/export status=200 took=2007ms
+2026-11-20 14:20:39.975  WARN 7 --- [nio-8080-exec-12] c.b.nb.auth.OtpService                   : traceId=c8842233734ea6ec POST /nb/otp/verify failed status=400 took=118ms: OTP verification failed: key not found in cache
+2026-11-20 14:20:40.232  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=558ef6a6a294c011 txnRef=TXN-NB-NVCHL2 debit posted amount=26363.84 acct=XXXX6742
+2026-11-20 14:20:40.518  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:w9jpc8h3 sizeKb=1334 ttl=86400s
+2026-11-20 14:20:40.756  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=558ef6a6a294c011 txnRef=TXN-NB-NVCHL2 POST /nb/transfer/imps status=200 took=873ms
+2026-11-20 14:20:43.907  INFO 7 --- [nio-8080-exec-25] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:rmy4z42d sizeKb=909 ttl=86400s
+2026-11-20 14:20:45.660  WARN 7 --- [nio-8080-exec-31] c.b.nb.auth.LoginService                 : traceId=76c70dba8ae1dc73 POST /nb/login failed status=401 took=76ms: HTTP session expired: attribute store returned null
+2026-11-20 14:20:47.459  WARN 7 --- [ nio-8080-exec-2] c.b.nb.auth.OtpService                   : traceId=eff1428756dd9e2f POST /nb/otp/verify failed status=400 took=50ms: OTP verification failed: key not found in cache
+2026-11-20 14:20:50.873  INFO 7 --- [nio-8080-exec-27] c.b.nb.payments.LedgerService            : traceId=a1b9ba88e0bb1219 txnRef=TXN-NB-C6KXUS debit posted amount=10277.99 acct=XXXX9749
+2026-11-20 14:20:51.449  INFO 7 --- [nio-8080-exec-38] c.b.nb.cards.CardPaymentController       : traceId=a1b9ba88e0bb1219 txnRef=TXN-NB-C6KXUS POST /nb/cards/pay status=200 took=961ms
+2026-11-20 14:21:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=889MiB heapMax=2048MiB gcPauseMax=42ms threads=206
+2026-11-20 14:21:07.621  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=f93aaea9cd9c205b txnRef=TXN-NB-6JC3M4 debit posted amount=20964.00 acct=XXXX1197
+2026-11-20 14:21:08.153  INFO 7 --- [nio-8080-exec-31] c.b.nb.transfer.TransferController       : traceId=f93aaea9cd9c205b txnRef=TXN-NB-6JC3M4 POST /nb/transfer/imps status=200 took=888ms
+2026-11-20 14:21:11.764  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:6ne1iz0r sizeKb=1037 ttl=86400s
+2026-11-20 14:21:12.694  INFO 7 --- [nio-8080-exec-40] c.b.nb.account.AccountController         : traceId=557783de1e5cdf0a GET /nb/accounts status=200 took=196ms
+2026-11-20 14:21:16.475  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=a344c8cdcf1bda00 txnRef=TXN-NB-A7N2RR debit posted amount=15793.04 acct=XXXX3548
+2026-11-20 14:21:16.940  INFO 7 --- [nio-8080-exec-25] c.b.nb.transfer.TransferController       : traceId=a344c8cdcf1bda00 txnRef=TXN-NB-A7N2RR POST /nb/transfer/imps status=200 took=775ms
+2026-11-20 14:21:20.858  INFO 7 --- [nio-8080-exec-33] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:xyo3bz18 sizeKb=1000 ttl=86400s
+2026-11-20 14:21:43.633  WARN 7 --- [nio-8080-exec-34] c.b.nb.account.AccountService            : traceId=4711423d3aa80ac4 GET /nb/accounts failed status=401 took=25ms: HTTP session expired: attribute store returned null
+2026-11-20 14:21:52.613  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=e138962a9037bcba txnRef=TXN-NB-GRNKMG debit posted amount=8309.00 acct=XXXX1350
+2026-11-20 14:21:52.960  WARN 7 --- [nio-8080-exec-36] c.b.nb.billpay.BillPayService            : traceId=c6de9f3baea18170 txnRef=TXN-NB-ZZ2E8E POST /nb/billpay failed status=400 took=73ms: OTP verification failed: key not found in cache
+2026-11-20 14:21:53.004  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=e138962a9037bcba txnRef=TXN-NB-GRNKMG POST /nb/transfer/imps status=200 took=651ms
+2026-11-20 14:21:55.327  INFO 7 --- [nio-8080-exec-10] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:1143yhaa sizeKb=1664 ttl=86400s
+2026-11-20 14:21:56.607  WARN 7 --- [ nio-8080-exec-4] c.b.nb.auth.LoginService                 : traceId=ef3920a815b89469 POST /nb/login failed status=401 took=86ms: HTTP session expired: attribute store returned null
+2026-11-20 14:21:57.540  WARN 7 --- [nio-8080-exec-25] c.b.nb.account.AccountService            : traceId=f0a36c94eb79c254 GET /nb/accounts failed status=401 took=90ms: HTTP session expired: attribute store returned null
+2026-11-20 14:21:57.734  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=5ddadf75041a5e2b txnRef=TXN-NB-TDTXP4 debit posted amount=20408.33 acct=XXXX7483
+2026-11-20 14:21:58.262  INFO 7 --- [nio-8080-exec-33] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:94nth02g sizeKb=1208 ttl=86400s
+2026-11-20 14:21:58.445  INFO 7 --- [nio-8080-exec-26] c.b.nb.cards.CardPaymentController       : traceId=5ddadf75041a5e2b txnRef=TXN-NB-TDTXP4 POST /nb/cards/pay status=200 took=1185ms
+2026-11-20 14:22:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=811MiB heapMax=2048MiB gcPauseMax=31ms threads=206
+2026-11-20 14:22:03.985  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=120ebdc8a3d40b57 txnRef=TXN-NB-M5P6L5 debit posted amount=28014.06 acct=XXXX2148
+2026-11-20 14:22:04.452  INFO 7 --- [nio-8080-exec-25] c.b.nb.cards.CardPaymentController       : traceId=120ebdc8a3d40b57 txnRef=TXN-NB-M5P6L5 POST /nb/cards/pay status=200 took=779ms
+2026-11-20 14:22:04.716  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=c9ec57afbca6cb47 txnRef=TXN-NB-CPTRKP debit posted amount=30931.13 acct=XXXX4657
+2026-11-20 14:22:05.172  INFO 7 --- [ nio-8080-exec-8] c.b.nb.billpay.BillPayController         : traceId=c9ec57afbca6cb47 txnRef=TXN-NB-CPTRKP POST /nb/billpay status=200 took=761ms
+2026-11-20 14:22:11.388  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:ypkyhg4l sizeKb=908 ttl=86400s
+2026-11-20 14:22:22.504  WARN 7 --- [nio-8080-exec-36] c.b.nb.cards.CardPaymentService          : traceId=1838808e1713663a txnRef=TXN-NB-4LV8N3 POST /nb/cards/pay failed status=400 took=103ms: OTP verification failed: key not found in cache
+2026-11-20 14:22:32.326  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:daqjf83u sizeKb=1428 ttl=86400s
+2026-11-20 14:22:37.326  WARN 7 --- [ nio-8080-exec-7] c.b.nb.auth.LoginService                 : traceId=a8c552a049aca0d6 POST /nb/login failed status=401 took=89ms: HTTP session expired: attribute store returned null
+2026-11-20 14:22:38.768  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:eq1rznnu sizeKb=1861 ttl=86400s
+2026-11-20 14:22:39.031  INFO 7 --- [nio-8080-exec-25] c.b.nb.payments.LedgerService            : traceId=d316e9c77663e49e txnRef=TXN-NB-2CDKLR debit posted amount=18793.81 acct=XXXX5765
+2026-11-20 14:22:39.326  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=d316e9c77663e49e txnRef=TXN-NB-2CDKLR POST /nb/transfer/neft status=200 took=491ms
+2026-11-20 14:22:40.112  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=9a86b6a075a9fec8 txnRef=TXN-NB-VUFKME debit posted amount=26558.68 acct=XXXX8030
+2026-11-20 14:22:40.906  INFO 7 --- [ nio-8080-exec-8] c.b.nb.cards.CardPaymentController       : traceId=9a86b6a075a9fec8 txnRef=TXN-NB-VUFKME POST /nb/cards/pay status=200 took=1323ms
+2026-11-20 14:22:47.607  WARN 7 --- [ nio-8080-exec-9] c.b.nb.cards.CardPaymentService          : traceId=efd0bbb4660a294e txnRef=TXN-NB-8GLU9X POST /nb/cards/pay failed status=400 took=94ms: OTP verification failed: key not found in cache
+2026-11-20 14:22:50.672  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=fa05780f199d614b txnRef=TXN-NB-6GG45T debit posted amount=7695.51 acct=XXXX9521
+2026-11-20 14:22:51.071  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=fa05780f199d614b txnRef=TXN-NB-6GG45T POST /nb/transfer/imps status=200 took=664ms
+2026-11-20 14:22:54.493  INFO 7 --- [nio-8080-exec-34] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:21ggbyrq sizeKb=1815 ttl=86400s
+2026-11-20 14:23:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=900MiB heapMax=2048MiB gcPauseMax=35ms threads=204
+2026-11-20 14:23:04.622  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:0h9b3s47 sizeKb=1508 ttl=86400s
+2026-11-20 14:23:07.148  INFO 7 --- [nio-8080-exec-20] c.b.nb.statement.StatementController     : traceId=88c17a0713164b7f GET /nb/statement/export status=200 took=3294ms
+2026-11-20 14:23:12.215  WARN 7 --- [nio-8080-exec-32] c.b.nb.auth.LoginService                 : traceId=e8d90a9e20a7c895 POST /nb/login failed status=401 took=48ms: HTTP session expired: attribute store returned null
+2026-11-20 14:23:26.890  WARN 7 --- [nio-8080-exec-27] c.b.nb.auth.OtpService                   : traceId=9ff1d4ab9a81d6b9 POST /nb/otp/verify failed status=400 took=48ms: OTP verification failed: key not found in cache
+2026-11-20 14:23:35.362  INFO 7 --- [nio-8080-exec-17] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:dseh6apw sizeKb=1612 ttl=86400s
+2026-11-20 14:23:40.648  INFO 7 --- [nio-8080-exec-21] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:tvp93vks sizeKb=1123 ttl=86400s
+2026-11-20 14:23:41.017  INFO 7 --- [nio-8080-exec-31] c.b.nb.statement.StatementController     : traceId=c8d3d22cff9efe18 GET /nb/statement/export status=200 took=3088ms
+2026-11-20 14:23:41.960  WARN 7 --- [ nio-8080-exec-9] c.b.nb.account.AccountService            : traceId=da65d841c8bcfb82 GET /nb/accounts failed status=401 took=63ms: HTTP session expired: attribute store returned null
+2026-11-20 14:23:42.106  INFO 7 --- [nio-8080-exec-39] c.b.nb.auth.OtpController                : traceId=99c10e1a3453d276 POST /nb/otp/verify status=200 took=99ms
+2026-11-20 14:23:44.143  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:mx2x3dxg sizeKb=1679 ttl=86400s
+2026-11-20 14:23:47.425  WARN 7 --- [nio-8080-exec-24] c.b.nb.account.AccountService            : traceId=0f8e636642926cdd GET /nb/accounts failed status=422 took=108ms: invalid credentials
+2026-11-20 14:23:58.463  INFO 7 --- [nio-8080-exec-28] c.b.nb.account.AccountController         : traceId=b7fa092e8c49518c GET /nb/accounts status=200 took=124ms
+2026-11-20 14:24:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=899MiB heapMax=2048MiB gcPauseMax=20ms threads=193
+2026-11-20 14:24:04.702  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=a1f256e52472a81a txnRef=TXN-NB-TJZ4XN debit posted amount=36099.29 acct=XXXX5293
+2026-11-20 14:24:05.205  INFO 7 --- [nio-8080-exec-16] c.b.nb.transfer.TransferController       : traceId=a1f256e52472a81a txnRef=TXN-NB-TJZ4XN POST /nb/transfer/neft status=200 took=838ms
+2026-11-20 14:24:09.295  INFO 7 --- [ nio-8080-exec-2] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:lgypqgqs sizeKb=988 ttl=86400s
+2026-11-20 14:24:15.148  INFO 7 --- [ nio-8080-exec-1] c.b.nb.auth.LoginController              : traceId=e28c07efdd9558fc POST /nb/login status=200 took=288ms
+2026-11-20 14:24:15.391  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:nseycfsf sizeKb=2043 ttl=86400s
+2026-11-20 14:24:18.002  WARN 7 --- [nio-8080-exec-24] c.b.nb.account.AccountService            : traceId=5f6440bc91f1d1e5 GET /nb/accounts failed status=401 took=45ms: HTTP session expired: attribute store returned null
+2026-11-20 14:24:20.642  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=459f62472d8fcb81 txnRef=TXN-NB-8SPMZ2 debit posted amount=29379.71 acct=XXXX4089
+2026-11-20 14:24:21.109  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=459f62472d8fcb81 txnRef=TXN-NB-8SPMZ2 POST /nb/transfer/neft status=200 took=777ms
+2026-11-20 14:24:25.586  INFO 7 --- [nio-8080-exec-22] c.b.nb.auth.LoginController              : traceId=0371a1d278158ec0 POST /nb/login status=200 took=254ms
+2026-11-20 14:24:33.008  INFO 7 --- [ nio-8080-exec-4] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:0bickn13 sizeKb=1523 ttl=86400s
+2026-11-20 14:24:33.923  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=6f77cd4bd289adab txnRef=TXN-NB-LPWN4K debit posted amount=16700.17 acct=XXXX5798
+2026-11-20 14:24:34.410  INFO 7 --- [nio-8080-exec-33] c.b.nb.billpay.BillPayController         : traceId=6f77cd4bd289adab txnRef=TXN-NB-LPWN4K POST /nb/billpay status=200 took=810ms
+2026-11-20 14:24:36.498  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=8a7de2a7c1f82a80 txnRef=TXN-NB-ALFR6X debit posted amount=36002.88 acct=XXXX4179
+2026-11-20 14:24:36.781  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=8a7de2a7c1f82a80 txnRef=TXN-NB-ALFR6X POST /nb/transfer/imps status=200 took=471ms
+2026-11-20 14:24:41.201  INFO 7 --- [nio-8080-exec-20] c.b.nb.auth.LoginController              : traceId=bdaaa625994ceed4 POST /nb/login status=200 took=349ms
+2026-11-20 14:24:41.326  WARN 7 --- [nio-8080-exec-30] c.b.nb.auth.LoginService                 : traceId=cbdf09f2c711d835 POST /nb/login failed status=401 took=79ms: HTTP session expired: attribute store returned null
+2026-11-20 14:24:42.564  WARN 7 --- [nio-8080-exec-12] c.b.nb.auth.LoginService                 : traceId=7b9b051f49391f87 POST /nb/login failed status=401 took=32ms: HTTP session expired: attribute store returned null
+2026-11-20 14:24:50.415  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=0d3afe1ff2ecbfab txnRef=TXN-NB-BET9BJ debit posted amount=39131.19 acct=XXXX8566
+2026-11-20 14:24:50.640  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=0d3afe1ff2ecbfab txnRef=TXN-NB-BET9BJ POST /nb/transfer/neft status=200 took=375ms
+2026-11-20 14:24:53.633  INFO 7 --- [nio-8080-exec-27] c.b.nb.auth.LoginController              : traceId=00d7d71592568c0d POST /nb/login status=200 took=340ms
+2026-11-20 14:24:53.816  INFO 7 --- [nio-8080-exec-22] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:4qx55kwx sizeKb=1613 ttl=86400s
+2026-11-20 14:25:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=830MiB heapMax=2048MiB gcPauseMax=35ms threads=210
+2026-11-20 14:25:17.188  INFO 7 --- [nio-8080-exec-12] c.b.nb.statement.StatementController     : traceId=7fb10f13ea003e8c GET /nb/statement/export status=200 took=2041ms
+2026-11-20 14:25:19.750  WARN 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferService          : traceId=f023a20d4cb1ab7e txnRef=TXN-NB-47D7SZ POST /nb/transfer/neft failed status=400 took=71ms: OTP verification failed: key not found in cache
+2026-11-20 14:25:20.835  INFO 7 --- [nio-8080-exec-29] c.b.nb.payments.LedgerService            : traceId=040f608e2772f71a txnRef=TXN-NB-7ELNQL debit posted amount=34695.67 acct=XXXX1722
+2026-11-20 14:25:21.185  INFO 7 --- [nio-8080-exec-15] c.b.nb.cards.CardPaymentController       : traceId=040f608e2772f71a txnRef=TXN-NB-7ELNQL POST /nb/cards/pay status=200 took=584ms
+2026-11-20 14:25:21.536  INFO 7 --- [nio-8080-exec-21] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:cwh4bfxx sizeKb=2055 ttl=86400s
+2026-11-20 14:25:23.242  INFO 7 --- [ nio-8080-exec-5] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:a8xccskg sizeKb=1435 ttl=86400s
+2026-11-20 14:25:37.277  INFO 7 --- [ nio-8080-exec-3] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:yc5hwwiw sizeKb=1724 ttl=86400s
+2026-11-20 14:25:43.275  WARN 7 --- [ nio-8080-exec-8] c.b.nb.billpay.BillPayService            : traceId=b827c72e2352f671 txnRef=TXN-NB-6FDV8Y POST /nb/billpay failed status=400 took=98ms: OTP verification failed: key not found in cache
+2026-11-20 14:25:45.897  WARN 7 --- [nio-8080-exec-22] c.b.nb.cards.CardPaymentService          : traceId=6aadc4f73ea7ee5b txnRef=TXN-NB-ZMXA8L POST /nb/cards/pay failed status=400 took=103ms: OTP verification failed: key not found in cache
+2026-11-20 14:25:46.539  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=00105c0c5c15edef txnRef=TXN-NB-5EHZDF debit posted amount=24690.06 acct=XXXX1587
+2026-11-20 14:25:47.044  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=00105c0c5c15edef txnRef=TXN-NB-5EHZDF POST /nb/transfer/imps status=200 took=842ms
+2026-11-20 14:25:47.977  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:cluv6i46 sizeKb=1828 ttl=86400s
+2026-11-20 14:26:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=810MiB heapMax=2048MiB gcPauseMax=37ms threads=199
+2026-11-20 14:26:02.622  INFO 7 --- [ nio-8080-exec-6] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:u7lzvgye sizeKb=1640 ttl=86400s
+2026-11-20 14:26:10.102  INFO 7 --- [nio-8080-exec-36] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:enj8gfmd sizeKb=1082 ttl=86400s
+2026-11-20 14:26:23.880  INFO 7 --- [ nio-8080-exec-5] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:6gws79td sizeKb=1810 ttl=86400s
+2026-11-20 14:26:27.332  WARN 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginService                 : traceId=6c668355948a0a75 POST /nb/login failed status=401 took=36ms: HTTP session expired: attribute store returned null
+2026-11-20 14:26:27.454  INFO 7 --- [ nio-8080-exec-3] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:5czpn64n sizeKb=1884 ttl=86400s
+2026-11-20 14:26:39.034  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=21fa5a187731788d txnRef=TXN-NB-TSQLCA debit posted amount=9315.24 acct=XXXX9855
+2026-11-20 14:26:39.466  INFO 7 --- [nio-8080-exec-10] c.b.nb.statement.StatementController     : traceId=6eb0a0f4b415d301 GET /nb/statement/export status=200 took=3076ms
+2026-11-20 14:26:39.623  INFO 7 --- [nio-8080-exec-14] c.b.nb.cards.CardPaymentController       : traceId=21fa5a187731788d txnRef=TXN-NB-TSQLCA POST /nb/cards/pay status=200 took=981ms
+2026-11-20 14:26:44.313  WARN 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferService          : traceId=2944cb1263ad96a5 txnRef=TXN-NB-3U4RRW POST /nb/transfer/neft failed status=400 took=82ms: OTP verification failed: key not found in cache
+2026-11-20 14:26:50.938  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.OtpController                : traceId=cafcab1c73acfda3 POST /nb/otp/verify status=200 took=126ms
+2026-11-20 14:26:58.961  INFO 7 --- [nio-8080-exec-36] c.b.nb.payments.LedgerService            : traceId=ade751790591f277 txnRef=TXN-NB-2TATBY debit posted amount=14374.84 acct=XXXX1673
+2026-11-20 14:26:59.449  INFO 7 --- [nio-8080-exec-17] c.b.nb.cards.CardPaymentController       : traceId=ade751790591f277 txnRef=TXN-NB-2TATBY POST /nb/cards/pay status=200 took=814ms
+2026-11-20 14:27:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=861MiB heapMax=2048MiB gcPauseMax=53ms threads=210
+2026-11-20 14:27:01.361  INFO 7 --- [nio-8080-exec-25] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:kfjps9l8 sizeKb=1081 ttl=86400s
+2026-11-20 14:27:05.916  WARN 7 --- [nio-8080-exec-16] c.b.nb.account.AccountService            : traceId=baaeff48733a6f74 GET /nb/accounts failed status=401 took=22ms: HTTP session expired: attribute store returned null
+2026-11-20 14:27:11.602  INFO 7 --- [nio-8080-exec-12] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:r6vc6wgi sizeKb=1513 ttl=86400s
+2026-11-20 14:27:15.125  WARN 7 --- [nio-8080-exec-23] c.b.nb.auth.OtpService                   : traceId=ad1953f7dd616516 POST /nb/otp/verify failed status=400 took=112ms: OTP verification failed: key not found in cache
+2026-11-20 14:27:15.188  INFO 7 --- [nio-8080-exec-30] c.b.nb.payments.LedgerService            : traceId=39ec049f19f51541 txnRef=TXN-NB-EQH9E3 debit posted amount=33368.01 acct=XXXX7982
+2026-11-20 14:27:15.790  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=39ec049f19f51541 txnRef=TXN-NB-EQH9E3 POST /nb/transfer/imps status=200 took=1003ms
+2026-11-20 14:27:16.987  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:lk09gt61 sizeKb=1695 ttl=86400s
+2026-11-20 14:27:39.717  INFO 7 --- [nio-8080-exec-14] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:mposzqrr sizeKb=1589 ttl=86400s
+2026-11-20 14:27:46.217  WARN 7 --- [nio-8080-exec-39] c.b.nb.auth.LoginService                 : traceId=dd972bb66440bb53 POST /nb/login failed status=401 took=88ms: HTTP session expired: attribute store returned null
+2026-11-20 14:27:48.481  WARN 7 --- [ nio-8080-exec-5] c.b.nb.account.AccountService            : traceId=c7b3e07c7bfa15de GET /nb/accounts failed status=401 took=24ms: HTTP session expired: attribute store returned null
+2026-11-20 14:27:59.064  WARN 7 --- [nio-8080-exec-12] c.b.nb.auth.LoginService                 : traceId=5cc470cef3072e32 POST /nb/login failed status=401 took=32ms: HTTP session expired: attribute store returned null
+2026-11-20 14:28:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=781MiB heapMax=2048MiB gcPauseMax=18ms threads=209
+2026-11-20 14:28:05.485  WARN 7 --- [nio-8080-exec-39] c.b.nb.auth.OtpService                   : traceId=b5d0e6170ed8daf5 POST /nb/otp/verify failed status=400 took=52ms: OTP verification failed: key not found in cache
+2026-11-20 14:28:08.898  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=7b70631d038fe6de txnRef=TXN-NB-SMQKFN debit posted amount=20620.39 acct=XXXX2340
+2026-11-20 14:28:09.166  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=7b70631d038fe6de txnRef=TXN-NB-SMQKFN POST /nb/transfer/neft status=200 took=447ms
+2026-11-20 14:28:13.660  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=7ca2b7a4ecb86d9d txnRef=TXN-NB-7YR7BL debit posted amount=30902.96 acct=XXXX5931
+2026-11-20 14:28:14.118  INFO 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferController       : traceId=7ca2b7a4ecb86d9d txnRef=TXN-NB-7YR7BL POST /nb/transfer/neft status=200 took=763ms
+2026-11-20 14:28:21.433  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=a1d28e3e5821028a txnRef=TXN-NB-7K6T6B debit posted amount=3617.41 acct=XXXX6427
+2026-11-20 14:28:21.747  INFO 7 --- [nio-8080-exec-22] c.b.nb.cards.CardPaymentController       : traceId=a1d28e3e5821028a txnRef=TXN-NB-7K6T6B POST /nb/cards/pay status=200 took=525ms
+2026-11-20 14:28:32.747  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.LoginController              : traceId=9a9fdb5267201340 POST /nb/login status=200 took=290ms
+2026-11-20 14:28:34.516  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=025e20a8c6dc5f65 txnRef=TXN-NB-Y4VMLA debit posted amount=32825.36 acct=XXXX7868
+2026-11-20 14:28:35.167  INFO 7 --- [nio-8080-exec-23] c.b.nb.transfer.TransferController       : traceId=025e20a8c6dc5f65 txnRef=TXN-NB-Y4VMLA POST /nb/transfer/imps status=200 took=1086ms
+2026-11-20 14:28:36.536  INFO 7 --- [nio-8080-exec-29] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:2w41uc51 sizeKb=1104 ttl=86400s
+2026-11-20 14:28:38.355  INFO 7 --- [ nio-8080-exec-6] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:l54uenc3 sizeKb=1468 ttl=86400s
+2026-11-20 14:28:43.605  INFO 7 --- [ nio-8080-exec-2] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:zdlqp0f7 sizeKb=1604 ttl=86400s
+2026-11-20 14:28:44.460  WARN 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferService          : traceId=8314fc431969d320 txnRef=TXN-NB-ZLY2DC POST /nb/transfer/neft failed status=400 took=96ms: OTP verification failed: key not found in cache
+2026-11-20 14:28:49.288  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:m8bvmt45 sizeKb=913 ttl=86400s
+2026-11-20 14:28:54.718  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=b5ff90f69eae6957 txnRef=TXN-NB-CQY9RQ debit posted amount=36971.26 acct=XXXX4868
+2026-11-20 14:28:55.127  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=b5ff90f69eae6957 txnRef=TXN-NB-CQY9RQ POST /nb/transfer/imps status=200 took=681ms
+2026-11-20 14:28:55.329  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=1a5b4eae316db030 txnRef=TXN-NB-WZA4ME debit posted amount=16089.97 acct=XXXX6395
+2026-11-20 14:28:55.951  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=1a5b4eae316db030 txnRef=TXN-NB-WZA4ME POST /nb/transfer/imps status=200 took=1038ms
+2026-11-20 14:29:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=899MiB heapMax=2048MiB gcPauseMax=34ms threads=215
+2026-11-20 14:29:07.346  WARN 7 --- [nio-8080-exec-31] c.b.nb.cards.CardPaymentService          : traceId=5aaf8e7be7e389df txnRef=TXN-NB-YFDS9P POST /nb/cards/pay failed status=422 took=633ms: validation failed: insufficient funds
+2026-11-20 14:29:26.441  INFO 7 --- [nio-8080-exec-13] c.b.nb.statement.StatementController     : traceId=f28ea0b8b75b5571 GET /nb/statement/export status=200 took=1841ms
+2026-11-20 14:29:31.988  INFO 7 --- [nio-8080-exec-30] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:bdncb8o3 sizeKb=1946 ttl=86400s
+2026-11-20 14:29:34.205  INFO 7 --- [nio-8080-exec-27] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:vx67tjj5 sizeKb=1142 ttl=86400s
+2026-11-20 14:29:38.450  INFO 7 --- [ nio-8080-exec-2] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:koeputxe sizeKb=1061 ttl=86400s
+2026-11-20 14:29:42.328  WARN 7 --- [nio-8080-exec-18] c.b.nb.auth.OtpService                   : traceId=26ba2a376268d83f POST /nb/otp/verify failed status=400 took=107ms: OTP verification failed: key not found in cache
+2026-11-20 14:29:44.006  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=d9f3fc975aa56150 txnRef=TXN-NB-4P9TLJ debit posted amount=38006.71 acct=XXXX5568
+2026-11-20 14:29:44.371  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=d9f3fc975aa56150 txnRef=TXN-NB-4P9TLJ POST /nb/transfer/imps status=200 took=608ms
+2026-11-20 14:29:45.118  WARN 7 --- [nio-8080-exec-26] c.b.nb.auth.LoginService                 : traceId=4bbea497e252c66b POST /nb/login failed status=401 took=40ms: HTTP session expired: attribute store returned null
+2026-11-20 14:29:51.833  INFO 7 --- [nio-8080-exec-13] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:d264m7ph sizeKb=1701 ttl=86400s
+2026-11-20 14:29:54.000  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=fe6743e1463372cc txnRef=TXN-NB-DU4WDW debit posted amount=3970.63 acct=XXXX8159
+2026-11-20 14:29:54.462  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=fe6743e1463372cc txnRef=TXN-NB-DU4WDW POST /nb/transfer/neft status=200 took=769ms
+2026-11-20 14:30:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=898MiB heapMax=2048MiB gcPauseMax=48ms threads=210
+2026-11-20 14:30:09.847  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=3f1db0a4a69e9fc0 txnRef=TXN-NB-4UVG49 debit posted amount=35179.54 acct=XXXX8949
+2026-11-20 14:30:10.161  INFO 7 --- [ nio-8080-exec-8] c.b.nb.cards.CardPaymentController       : traceId=3f1db0a4a69e9fc0 txnRef=TXN-NB-4UVG49 POST /nb/cards/pay status=200 took=523ms
+2026-11-20 14:30:20.529  INFO 7 --- [nio-8080-exec-24] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:x0tzx8zh sizeKb=993 ttl=86400s
+2026-11-20 14:30:25.395  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:iga1ascb sizeKb=1104 ttl=86400s
+2026-11-20 14:30:29.264  INFO 7 --- [nio-8080-exec-30] c.b.nb.auth.LoginController              : traceId=1229695851e7c73e POST /nb/login status=200 took=215ms
+2026-11-20 14:30:31.221  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=97a212f1a5d9add2 txnRef=TXN-NB-QPVQDP debit posted amount=14045.74 acct=XXXX4093
+2026-11-20 14:30:31.675  INFO 7 --- [nio-8080-exec-17] c.b.nb.billpay.BillPayController         : traceId=97a212f1a5d9add2 txnRef=TXN-NB-QPVQDP POST /nb/billpay status=200 took=757ms
+2026-11-20 14:30:32.484  INFO 7 --- [nio-8080-exec-38] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:pq84n542 sizeKb=1276 ttl=86400s
+2026-11-20 14:30:39.362  INFO 7 --- [ nio-8080-exec-8] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:tklpol9m sizeKb=1288 ttl=86400s
+2026-11-20 14:30:41.387  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=f93a598e3634a8e8 txnRef=TXN-NB-HMGV4W debit posted amount=4329.86 acct=XXXX1671
+2026-11-20 14:30:41.826  INFO 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferController       : traceId=f93a598e3634a8e8 txnRef=TXN-NB-HMGV4W POST /nb/transfer/imps status=200 took=732ms
+2026-11-20 14:30:56.495  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=b8b70d2f53c650c7 txnRef=TXN-NB-ZYNH2Q debit posted amount=35429.26 acct=XXXX3007
+2026-11-20 14:30:56.554  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=b01c4fc152d8e5b8 txnRef=TXN-NB-ZEE8PR debit posted amount=39537.02 acct=XXXX5708
+2026-11-20 14:30:56.890  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=9f182e24a2e7ddf9 txnRef=TXN-NB-N5CPP6 debit posted amount=16295.19 acct=XXXX2186
+2026-11-20 14:30:56.939  INFO 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferController       : traceId=b8b70d2f53c650c7 txnRef=TXN-NB-ZYNH2Q POST /nb/transfer/imps status=200 took=739ms
+2026-11-20 14:30:57.145  INFO 7 --- [nio-8080-exec-40] c.b.nb.cards.CardPaymentController       : traceId=b01c4fc152d8e5b8 txnRef=TXN-NB-ZEE8PR POST /nb/cards/pay status=200 took=985ms
+2026-11-20 14:30:57.359  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=9f182e24a2e7ddf9 txnRef=TXN-NB-N5CPP6 POST /nb/transfer/neft status=200 took=780ms
+2026-11-20 14:31:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=878MiB heapMax=2048MiB gcPauseMax=44ms threads=201
+2026-11-20 14:31:04.379  WARN 7 --- [ nio-8080-exec-2] c.b.nb.auth.LoginService                 : traceId=c667e60b0621b1b5 POST /nb/login failed status=401 took=66ms: HTTP session expired: attribute store returned null
+2026-11-20 14:31:14.556  INFO 7 --- [nio-8080-exec-32] c.b.nb.payments.LedgerService            : traceId=68b732c825b11875 txnRef=TXN-NB-7CR8FZ debit posted amount=17521.03 acct=XXXX4256
+2026-11-20 14:31:15.004  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=68b732c825b11875 txnRef=TXN-NB-7CR8FZ POST /nb/transfer/imps status=200 took=747ms
+2026-11-20 14:31:15.306  WARN 7 --- [nio-8080-exec-12] c.b.nb.auth.LoginService                 : traceId=d06a0fe9b974afbb POST /nb/login failed status=401 took=72ms: HTTP session expired: attribute store returned null
+2026-11-20 14:31:16.917  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:em5efz92 sizeKb=1035 ttl=86400s
+2026-11-20 14:31:22.117  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:6fgmuagp sizeKb=1817 ttl=86400s
+2026-11-20 14:31:23.177  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=dafbe945826e471e txnRef=TXN-NB-3WFQAZ debit posted amount=20296.86 acct=XXXX3142
+2026-11-20 14:31:23.531  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=dafbe945826e471e txnRef=TXN-NB-3WFQAZ POST /nb/transfer/imps status=200 took=591ms
+2026-11-20 14:31:37.615  WARN 7 --- [nio-8080-exec-37] c.b.nb.billpay.BillPayService            : traceId=7ce96545d8c9869b txnRef=TXN-NB-NYAA5M POST /nb/billpay failed status=400 took=50ms: OTP verification failed: key not found in cache
+2026-11-20 14:31:38.745  INFO 7 --- [nio-8080-exec-10] c.b.nb.statement.StatementController     : traceId=b1750f4d872e8a2a GET /nb/statement/export status=200 took=3810ms
+2026-11-20 14:31:40.519  INFO 7 --- [nio-8080-exec-36] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:qjvkjut3 sizeKb=1390 ttl=86400s
+2026-11-20 14:31:44.796  INFO 7 --- [ nio-8080-exec-3] c.b.nb.auth.LoginController              : traceId=cac273268f8e658c POST /nb/login status=200 took=289ms
+2026-11-20 14:31:49.217  INFO 7 --- [nio-8080-exec-24] c.b.nb.statement.StatementController     : traceId=74b84f28602742d1 GET /nb/statement/export status=200 took=1637ms
+2026-11-20 14:31:54.057  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:yzccjhuo sizeKb=1057 ttl=86400s
+2026-11-20 14:31:54.243  WARN 7 --- [ nio-8080-exec-1] c.b.nb.auth.LoginService                 : traceId=7e7c018af2e06d89 POST /nb/login failed status=401 took=84ms: HTTP session expired: attribute store returned null
+2026-11-20 14:31:54.737  INFO 7 --- [nio-8080-exec-37] c.b.nb.payments.LedgerService            : traceId=07c4735825183806 txnRef=TXN-NB-PKZSFP debit posted amount=10429.87 acct=XXXX4191
+2026-11-20 14:31:55.518  INFO 7 --- [nio-8080-exec-25] c.b.nb.cards.CardPaymentController       : traceId=07c4735825183806 txnRef=TXN-NB-PKZSFP POST /nb/cards/pay status=200 took=1301ms
+2026-11-20 14:31:57.616  WARN 7 --- [nio-8080-exec-22] c.b.nb.account.AccountService            : traceId=27d864435febfdff GET /nb/accounts failed status=401 took=52ms: HTTP session expired: attribute store returned null
+2026-11-20 14:32:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=875MiB heapMax=2048MiB gcPauseMax=51ms threads=183
+2026-11-20 14:32:03.073  INFO 7 --- [nio-8080-exec-12] c.b.nb.payments.LedgerService            : traceId=80e9ed291b73fb9a txnRef=TXN-NB-PFF8MP debit posted amount=16035.02 acct=XXXX1808
+2026-11-20 14:32:03.457  INFO 7 --- [nio-8080-exec-34] c.b.nb.cards.CardPaymentController       : traceId=80e9ed291b73fb9a txnRef=TXN-NB-PFF8MP POST /nb/cards/pay status=200 took=639ms
+2026-11-20 14:32:10.063  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=bac14e271cdfda95 txnRef=TXN-NB-3B3L4P debit posted amount=37771.56 acct=XXXX4712
+2026-11-20 14:32:10.360  INFO 7 --- [nio-8080-exec-31] c.b.nb.transfer.TransferController       : traceId=bac14e271cdfda95 txnRef=TXN-NB-3B3L4P POST /nb/transfer/neft status=200 took=496ms
+2026-11-20 14:32:12.271  INFO 7 --- [nio-8080-exec-32] c.b.nb.payments.LedgerService            : traceId=954fbea2f7e33210 txnRef=TXN-NB-C7F4MN debit posted amount=21708.26 acct=XXXX1526
+2026-11-20 14:32:12.614  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=954fbea2f7e33210 txnRef=TXN-NB-C7F4MN POST /nb/transfer/imps status=200 took=572ms
+2026-11-20 14:32:16.408  WARN 7 --- [ nio-8080-exec-3] c.b.nb.auth.LoginService                 : traceId=802a45185b6ef7a7 POST /nb/login failed status=401 took=60ms: HTTP session expired: attribute store returned null
+2026-11-20 14:32:16.918  INFO 7 --- [nio-8080-exec-12] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:42iutppq sizeKb=1625 ttl=86400s
+2026-11-20 14:32:23.193  INFO 7 --- [nio-8080-exec-20] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:o80ivsan sizeKb=1247 ttl=86400s
+2026-11-20 14:32:23.503  INFO 7 --- [nio-8080-exec-30] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:u97r0s41 sizeKb=1631 ttl=86400s
+2026-11-20 14:32:27.045  INFO 7 --- [nio-8080-exec-24] c.b.nb.account.AccountController         : traceId=ba8d5ac008cfe310 GET /nb/accounts status=200 took=104ms
+2026-11-20 14:32:31.462  INFO 7 --- [ nio-8080-exec-5] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:am1s1yt2 sizeKb=1155 ttl=86400s
+2026-11-20 14:32:32.737  WARN 7 --- [ nio-8080-exec-1] c.b.nb.auth.LoginService                 : traceId=034ec7dc3b109d35 POST /nb/login failed status=401 took=56ms: HTTP session expired: attribute store returned null
+2026-11-20 14:32:34.009  WARN 7 --- [nio-8080-exec-25] c.b.nb.auth.OtpService                   : traceId=464de28e857a9862 POST /nb/otp/verify failed status=400 took=98ms: OTP verification failed: key not found in cache
+2026-11-20 14:32:48.453  WARN 7 --- [nio-8080-exec-16] c.b.nb.auth.LoginService                 : traceId=12e434f84f697f98 POST /nb/login failed status=401 took=38ms: HTTP session expired: attribute store returned null
+2026-11-20 14:32:48.923  WARN 7 --- [nio-8080-exec-12] c.b.nb.transfer.TransferService          : traceId=c6d41a82a491cfc5 txnRef=TXN-NB-74UZR8 POST /nb/transfer/neft failed status=400 took=54ms: OTP verification failed: key not found in cache
+2026-11-20 14:32:54.221  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=39534e9e51ee91fe txnRef=TXN-NB-NZ82M2 debit posted amount=34783.58 acct=XXXX5957
+2026-11-20 14:32:54.504  INFO 7 --- [nio-8080-exec-21] c.b.nb.billpay.BillPayController         : traceId=39534e9e51ee91fe txnRef=TXN-NB-NZ82M2 POST /nb/billpay status=200 took=472ms
+2026-11-20 14:32:55.046  WARN 7 --- [nio-8080-exec-21] c.b.nb.account.AccountService            : traceId=1ca6f50f964d147d GET /nb/accounts failed status=401 took=88ms: HTTP session expired: attribute store returned null
+2026-11-20 14:33:00.299  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=2a5c302fe9606d5e txnRef=TXN-NB-Q4FCXQ debit posted amount=36306.93 acct=XXXX2720
+2026-11-20 14:33:00.605  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=2a5c302fe9606d5e txnRef=TXN-NB-Q4FCXQ POST /nb/transfer/neft status=200 took=510ms
+2026-11-20 14:33:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=886MiB heapMax=2048MiB gcPauseMax=19ms threads=210
+2026-11-20 14:33:02.290  WARN 7 --- [nio-8080-exec-26] c.b.nb.cards.CardPaymentService          : traceId=ce7f6f590ad552fd txnRef=TXN-NB-CKU48V POST /nb/cards/pay failed status=400 took=138ms: OTP verification failed: key not found in cache
+2026-11-20 14:33:07.388  INFO 7 --- [nio-8080-exec-26] c.b.nb.auth.LoginController              : traceId=57decb8668b0a5a6 POST /nb/login status=200 took=236ms
+2026-11-20 14:33:10.454  INFO 7 --- [nio-8080-exec-19] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:p5y2dzri sizeKb=1882 ttl=86400s
+2026-11-20 14:33:15.892  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=b0536200ff3b9f59 txnRef=TXN-NB-5UUS96 debit posted amount=32500.35 acct=XXXX1724
+2026-11-20 14:33:16.342  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=b0536200ff3b9f59 txnRef=TXN-NB-5UUS96 POST /nb/transfer/neft status=200 took=751ms
+2026-11-20 14:33:19.479  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=8fc27a6d028abf4f txnRef=TXN-NB-BU2F4F debit posted amount=14116.72 acct=XXXX9897
+2026-11-20 14:33:20.004  INFO 7 --- [nio-8080-exec-32] c.b.nb.billpay.BillPayController         : traceId=8fc27a6d028abf4f txnRef=TXN-NB-BU2F4F POST /nb/billpay status=200 took=876ms
+2026-11-20 14:33:32.145  INFO 7 --- [nio-8080-exec-30] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:xcdm9y4j sizeKb=1804 ttl=86400s
+2026-11-20 14:33:33.464  WARN 7 --- [nio-8080-exec-40] c.b.nb.auth.OtpService                   : traceId=28b31c8ff93e55e0 POST /nb/otp/verify failed status=400 took=84ms: OTP verification failed: key not found in cache
+2026-11-20 14:33:44.092  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=80bdf474f21e24d1 txnRef=TXN-NB-9QGU5S debit posted amount=39055.49 acct=XXXX7635
+2026-11-20 14:33:44.308  WARN 7 --- [nio-8080-exec-39] c.b.nb.auth.LoginService                 : traceId=caf2a792e46358e3 POST /nb/login failed status=401 took=35ms: HTTP session expired: attribute store returned null
+2026-11-20 14:33:44.387  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=80bdf474f21e24d1 txnRef=TXN-NB-9QGU5S POST /nb/transfer/imps status=200 took=491ms
+2026-11-20 14:33:51.178  INFO 7 --- [ nio-8080-exec-9] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:5eax4oda sizeKb=1861 ttl=86400s
+2026-11-20 14:33:53.204  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=797495aaa0d8a303 txnRef=TXN-NB-26ELV2 debit posted amount=27405.27 acct=XXXX6085
+2026-11-20 14:33:53.351  WARN 7 --- [nio-8080-exec-12] c.b.nb.auth.LoginService                 : traceId=a8ebcc3f1a50bcef POST /nb/login failed status=401 took=63ms: HTTP session expired: attribute store returned null
+2026-11-20 14:33:53.690  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=797495aaa0d8a303 txnRef=TXN-NB-26ELV2 POST /nb/transfer/imps status=200 took=810ms
+2026-11-20 14:33:58.311  INFO 7 --- [ nio-8080-exec-3] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:qi4cup9n sizeKb=1117 ttl=86400s
+2026-11-20 14:34:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=893MiB heapMax=2048MiB gcPauseMax=57ms threads=198
+2026-11-20 14:34:06.298  WARN 7 --- [nio-8080-exec-28] c.b.nb.auth.LoginService                 : traceId=1f3b26307c6c8e71 POST /nb/login failed status=401 took=38ms: HTTP session expired: attribute store returned null
+2026-11-20 14:34:10.154  INFO 7 --- [nio-8080-exec-36] c.b.nb.payments.LedgerService            : traceId=741eafdd8eb597c4 txnRef=TXN-NB-JDTVVX debit posted amount=5231.20 acct=XXXX9683
+2026-11-20 14:34:10.623  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=741eafdd8eb597c4 txnRef=TXN-NB-JDTVVX POST /nb/transfer/imps status=200 took=781ms
+2026-11-20 14:34:11.578  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=25d988cd88222ab5 txnRef=TXN-NB-ZGFXAT debit posted amount=20669.29 acct=XXXX4962
+2026-11-20 14:34:12.030  INFO 7 --- [nio-8080-exec-35] c.b.nb.cards.CardPaymentController       : traceId=25d988cd88222ab5 txnRef=TXN-NB-ZGFXAT POST /nb/cards/pay status=200 took=754ms
+2026-11-20 14:34:15.809  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.LoginController              : traceId=c3453f13b6e0b7eb POST /nb/login status=200 took=182ms
+2026-11-20 14:34:29.317  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=867cb2356cecd41f txnRef=TXN-NB-8JM87V debit posted amount=16841.70 acct=XXXX2629
+2026-11-20 14:34:29.595  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=867cb2356cecd41f txnRef=TXN-NB-8JM87V POST /nb/transfer/imps status=200 took=463ms
+2026-11-20 14:34:33.926  WARN 7 --- [nio-8080-exec-20] c.b.nb.auth.OtpService                   : traceId=136b0d2c14014b2b POST /nb/otp/verify failed status=400 took=110ms: OTP verification failed: key not found in cache
+2026-11-20 14:34:34.705  INFO 7 --- [nio-8080-exec-20] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:fl16tjgu sizeKb=2038 ttl=86400s
+2026-11-20 14:34:39.119  WARN 7 --- [nio-8080-exec-29] c.b.nb.account.AccountService            : traceId=3fa7ba9732fcc329 GET /nb/accounts failed status=401 took=66ms: HTTP session expired: attribute store returned null
+2026-11-20 14:34:39.266  WARN 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferService          : traceId=f0406ee1af582105 txnRef=TXN-NB-GYBXYS POST /nb/transfer/imps failed status=400 took=139ms: OTP verification failed: key not found in cache
+2026-11-20 14:34:41.905  INFO 7 --- [nio-8080-exec-35] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:cz7czlk3 sizeKb=1096 ttl=86400s
+2026-11-20 14:34:44.342  INFO 7 --- [nio-8080-exec-27] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:v0bitbhs sizeKb=1128 ttl=86400s
+2026-11-20 14:34:51.060  INFO 7 --- [nio-8080-exec-22] c.b.nb.statement.StatementCache          : cached statement pdf key=stmtcache:i1j12nv0 sizeKb=1447 ttl=86400s
+2026-11-20 14:34:51.895  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=70042d2bfbd76d2b txnRef=TXN-NB-TSY58Y debit posted amount=21343.49 acct=XXXX3190
+2026-11-20 14:34:52.290  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=70042d2bfbd76d2b txnRef=TXN-NB-TSY58Y POST /nb/transfer/imps status=200 took=659ms
+2026-11-20 14:34:53.175  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=976102b845859aaa txnRef=TXN-NB-C4DJ3V debit posted amount=35266.65 acct=XXXX1388
+2026-11-20 14:34:53.475  INFO 7 --- [nio-8080-exec-24] c.b.nb.transfer.TransferController       : traceId=976102b845859aaa txnRef=TXN-NB-C4DJ3V POST /nb/transfer/neft status=200 took=499ms
+2026-11-20 14:35:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=796MiB heapMax=2048MiB gcPauseMax=60ms threads=214
+2026-11-20 14:35:03.465  WARN 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferService          : traceId=4abe1753ec40fd98 txnRef=TXN-NB-ADKL39 POST /nb/transfer/neft failed status=400 took=108ms: OTP verification failed: key not found in cache
+2026-11-20 14:35:09.209  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=1af7a434e5eb57e3 txnRef=TXN-NB-TVQY7E debit posted amount=37515.46 acct=XXXX8403
+2026-11-20 14:35:09.568  INFO 7 --- [nio-8080-exec-28] c.b.nb.transfer.TransferController       : traceId=1af7a434e5eb57e3 txnRef=TXN-NB-TVQY7E POST /nb/transfer/imps status=200 took=599ms
+2026-11-20 14:35:15.859  INFO 7 --- [ nio-8080-exec-1] c.b.nb.payments.LedgerService            : traceId=524c9c02337f1bf1 txnRef=TXN-NB-WM7HKX debit posted amount=27386.89 acct=XXXX4300
+2026-11-20 14:35:16.348  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=524c9c02337f1bf1 txnRef=TXN-NB-WM7HKX POST /nb/transfer/neft status=200 took=815ms
+2026-11-20 14:35:19.858  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=83b381ac4c176bbe txnRef=TXN-NB-YENLLH debit posted amount=5956.53 acct=XXXX7208
+2026-11-20 14:35:20.680  INFO 7 --- [nio-8080-exec-26] c.b.nb.cards.CardPaymentController       : traceId=83b381ac4c176bbe txnRef=TXN-NB-YENLLH POST /nb/cards/pay status=200 took=1370ms
+2026-11-20 14:35:26.239  WARN 7 --- [nio-8080-exec-23] c.b.nb.transfer.TransferService          : traceId=63d269183346dc59 txnRef=TXN-NB-KH3KR5 POST /nb/transfer/neft failed status=400 took=106ms: OTP verification failed: key not found in cache
+2026-11-20 14:35:29.212  WARN 7 --- [nio-8080-exec-19] c.b.nb.cards.CardPaymentService          : traceId=50115a531a90cc0e txnRef=TXN-NB-UL9QEX POST /nb/cards/pay failed status=400 took=63ms: OTP verification failed: key not found in cache
+2026-11-20 14:35:33.922  INFO 7 --- [nio-8080-exec-37] c.b.nb.account.AccountController         : traceId=89d26cc56cf1a15a GET /nb/accounts status=200 took=113ms
+2026-11-20 14:35:51.171  WARN 7 --- [nio-8080-exec-37] c.b.nb.billpay.BillPayService            : traceId=3280a9dc31b9eec0 txnRef=TXN-NB-QKPQHF POST /nb/billpay failed status=400 took=71ms: OTP verification failed: key not found in cache
+2026-11-20 14:35:58.253  WARN 7 --- [nio-8080-exec-24] c.b.nb.auth.OtpService                   : traceId=66b93b403175a43a POST /nb/otp/verify failed status=400 took=126ms: OTP verification failed: key not found in cache
+2026-11-20 14:35:58.468  WARN 7 --- [nio-8080-exec-22] c.b.nb.auth.LoginService                 : traceId=38114ecb1b3ecacc POST /nb/login failed status=401 took=44ms: HTTP session expired: attribute store returned null
+2026-11-20 14:36:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=889MiB heapMax=2048MiB gcPauseMax=41ms threads=201
+2026-11-20 14:36:21.954  INFO 7 --- [nio-8080-exec-36] c.b.nb.payments.LedgerService            : traceId=724912c466319de3 txnRef=TXN-NB-FCDAFM debit posted amount=24681.47 acct=XXXX6794
+2026-11-20 14:36:22.314  INFO 7 --- [nio-8080-exec-40] c.b.nb.billpay.BillPayController         : traceId=724912c466319de3 txnRef=TXN-NB-FCDAFM POST /nb/billpay status=200 took=600ms
+2026-11-20 14:36:24.250  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=e5a9783f13a0a856 txnRef=TXN-NB-WZGMJU debit posted amount=9375.39 acct=XXXX9258
+2026-11-20 14:36:24.470  INFO 7 --- [nio-8080-exec-30] c.b.nb.transfer.TransferController       : traceId=e5a9783f13a0a856 txnRef=TXN-NB-WZGMJU POST /nb/transfer/neft status=200 took=365ms
+2026-11-20 14:36:26.628  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=3e01562e37f54903 txnRef=TXN-NB-8X74WB debit posted amount=12964.84 acct=XXXX4668
+2026-11-20 14:36:26.930  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=3e01562e37f54903 txnRef=TXN-NB-8X74WB POST /nb/transfer/neft status=200 took=502ms
+2026-11-20 14:36:30.264  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=af11c05a6dd12d4a txnRef=TXN-NB-CPEUZW debit posted amount=5848.96 acct=XXXX9916
+2026-11-20 14:36:30.533  INFO 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferController       : traceId=af11c05a6dd12d4a txnRef=TXN-NB-CPEUZW POST /nb/transfer/neft status=200 took=449ms
+2026-11-20 14:36:33.506  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=0a70ad915e22624c txnRef=TXN-NB-9YYFUP debit posted amount=26354.88 acct=XXXX9458
+2026-11-20 14:36:34.130  INFO 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferController       : traceId=0a70ad915e22624c txnRef=TXN-NB-9YYFUP POST /nb/transfer/imps status=200 took=1040ms
+2026-11-20 14:36:39.025  INFO 7 --- [nio-8080-exec-25] c.b.nb.account.AccountController         : traceId=01a7141db471033c GET /nb/accounts status=200 took=239ms
+2026-11-20 14:36:42.404  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=c7ae4758b9c7083f txnRef=TXN-NB-VG9XBB debit posted amount=15047.56 acct=XXXX6247
+2026-11-20 14:36:42.920  INFO 7 --- [nio-8080-exec-15] c.b.nb.transfer.TransferController       : traceId=c7ae4758b9c7083f txnRef=TXN-NB-VG9XBB POST /nb/transfer/neft status=200 took=859ms
+2026-11-20 14:36:44.148  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=aa1013020cb29db0 txnRef=TXN-NB-KKVSD6 debit posted amount=8869.90 acct=XXXX7377
+2026-11-20 14:36:44.557  INFO 7 --- [nio-8080-exec-28] c.b.nb.transfer.TransferController       : traceId=aa1013020cb29db0 txnRef=TXN-NB-KKVSD6 POST /nb/transfer/neft status=200 took=681ms
+2026-11-20 14:36:45.262  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=3b469a6230e8ba54 txnRef=TXN-NB-V7NUF7 debit posted amount=18444.25 acct=XXXX7133
+2026-11-20 14:36:45.849  INFO 7 --- [ nio-8080-exec-7] c.b.nb.transfer.TransferController       : traceId=3b469a6230e8ba54 txnRef=TXN-NB-V7NUF7 POST /nb/transfer/imps status=200 took=977ms
+2026-11-20 14:36:53.678  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=d129ad3d78b8043a txnRef=TXN-NB-XTF7V6 debit posted amount=37065.38 acct=XXXX6447
+2026-11-20 14:36:53.970  INFO 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferController       : traceId=d129ad3d78b8043a txnRef=TXN-NB-XTF7V6 POST /nb/transfer/imps status=200 took=486ms
+2026-11-20 14:36:57.598  INFO 7 --- [nio-8080-exec-11] c.b.nb.statement.StatementController     : traceId=86a2876f80d91265 GET /nb/statement/export status=200 took=2476ms
+2026-11-20 14:37:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=805MiB heapMax=2048MiB gcPauseMax=53ms threads=201
+2026-11-20 14:37:02.423  INFO 7 --- [nio-8080-exec-30] c.b.nb.payments.LedgerService            : traceId=c02a143aac98cdcf txnRef=TXN-NB-ZJP5T8 debit posted amount=3734.17 acct=XXXX1435
+2026-11-20 14:37:02.950  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=c02a143aac98cdcf txnRef=TXN-NB-ZJP5T8 POST /nb/transfer/imps status=200 took=879ms
+2026-11-20 14:37:20.150  INFO 7 --- [nio-8080-exec-13] c.b.nb.statement.StatementController     : traceId=710b9bba254aff6b GET /nb/statement/export status=200 took=2106ms
+2026-11-20 14:37:29.080  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=39cc0c42253780e7 txnRef=TXN-NB-65DXZE debit posted amount=15331.28 acct=XXXX1017
+2026-11-20 14:37:29.397  INFO 7 --- [nio-8080-exec-11] c.b.nb.cards.CardPaymentController       : traceId=39cc0c42253780e7 txnRef=TXN-NB-65DXZE POST /nb/cards/pay status=200 took=528ms
+2026-11-20 14:37:30.338  WARN 7 --- [nio-8080-exec-15] c.b.nb.auth.LoginService                 : traceId=02720e6b328e188b POST /nb/login failed status=422 took=213ms: invalid credentials
+2026-11-20 14:37:32.994  INFO 7 --- [nio-8080-exec-12] c.b.nb.account.AccountController         : traceId=e9a58d3bcbfb9085 GET /nb/accounts status=200 took=123ms
+2026-11-20 14:37:37.463  INFO 7 --- [ nio-8080-exec-1] c.b.nb.auth.OtpController                : traceId=e5adc7773f72524c POST /nb/otp/verify status=200 took=123ms
+2026-11-20 14:38:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=869MiB heapMax=2048MiB gcPauseMax=43ms threads=210
+2026-11-20 14:38:07.332  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=9203b3b52a7fda8d txnRef=TXN-NB-FFY44L debit posted amount=11162.04 acct=XXXX8158
+2026-11-20 14:38:07.926  INFO 7 --- [nio-8080-exec-39] c.b.nb.transfer.TransferController       : traceId=9203b3b52a7fda8d txnRef=TXN-NB-FFY44L POST /nb/transfer/imps status=200 took=990ms
+2026-11-20 14:38:16.760  INFO 7 --- [ nio-8080-exec-1] c.b.nb.payments.LedgerService            : traceId=393d800e02ce20cc txnRef=TXN-NB-TGPZ3W debit posted amount=31834.54 acct=XXXX8372
+2026-11-20 14:38:17.175  INFO 7 --- [nio-8080-exec-21] c.b.nb.cards.CardPaymentController       : traceId=393d800e02ce20cc txnRef=TXN-NB-TGPZ3W POST /nb/cards/pay status=200 took=691ms
+2026-11-20 14:38:19.176  INFO 7 --- [nio-8080-exec-27] c.b.nb.account.AccountController         : traceId=d70a7e9324da2663 GET /nb/accounts status=200 took=132ms
+2026-11-20 14:38:19.276  INFO 7 --- [nio-8080-exec-17] c.b.nb.auth.OtpController                : traceId=2c12dbdf0ee7f92c POST /nb/otp/verify status=200 took=116ms
+2026-11-20 14:38:20.270  INFO 7 --- [nio-8080-exec-33] c.b.nb.statement.StatementController     : traceId=acf6c8479c78ebc8 GET /nb/statement/export status=200 took=2388ms
+2026-11-20 14:38:20.974  INFO 7 --- [nio-8080-exec-24] c.b.nb.auth.OtpController                : traceId=32666eb5bad87e5e POST /nb/otp/verify status=200 took=72ms
+2026-11-20 14:38:21.653  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=d0a2a0a59dfed2e4 txnRef=TXN-NB-J9UWWD debit posted amount=20424.90 acct=XXXX6188
+2026-11-20 14:38:22.131  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=d0a2a0a59dfed2e4 txnRef=TXN-NB-J9UWWD POST /nb/transfer/imps status=200 took=797ms
+2026-11-20 14:38:23.584  INFO 7 --- [nio-8080-exec-13] c.b.nb.auth.LoginController              : traceId=1aed7db3a01e154b POST /nb/login status=200 took=123ms
+2026-11-20 14:38:43.249  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=8dcc480d48ccd73c txnRef=TXN-NB-UPYFSX debit posted amount=6959.54 acct=XXXX6751
+2026-11-20 14:38:43.673  INFO 7 --- [ nio-8080-exec-9] c.b.nb.billpay.BillPayController         : traceId=8dcc480d48ccd73c txnRef=TXN-NB-UPYFSX POST /nb/billpay status=200 took=706ms
+2026-11-20 14:38:51.031  INFO 7 --- [nio-8080-exec-27] c.b.nb.auth.LoginController              : traceId=57be19574e502b38 POST /nb/login status=200 took=232ms
+2026-11-20 14:38:55.794  INFO 7 --- [nio-8080-exec-27] c.b.nb.account.AccountController         : traceId=3c77b46a19aadb2c GET /nb/accounts status=200 took=118ms
+2026-11-20 14:39:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=840MiB heapMax=2048MiB gcPauseMax=55ms threads=206
+2026-11-20 14:39:09.954  INFO 7 --- [ nio-8080-exec-6] c.b.nb.account.AccountController         : traceId=b8721803068b739b GET /nb/accounts status=200 took=249ms
+2026-11-20 14:39:11.329  INFO 7 --- [ nio-8080-exec-9] c.b.nb.account.AccountController         : traceId=e589d0f521717bdb GET /nb/accounts status=200 took=170ms
+2026-11-20 14:39:12.405  INFO 7 --- [nio-8080-exec-21] c.b.nb.account.AccountController         : traceId=c3a92d1d80efb821 GET /nb/accounts status=200 took=114ms
+2026-11-20 14:39:16.266  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=dd0bf11723397985 txnRef=TXN-NB-L6JX32 debit posted amount=19933.44 acct=XXXX9762
+2026-11-20 14:39:16.532  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=dd0bf11723397985 txnRef=TXN-NB-L6JX32 POST /nb/transfer/neft status=200 took=443ms
+2026-11-20 14:39:25.791  INFO 7 --- [nio-8080-exec-19] c.b.nb.account.AccountController         : traceId=92ec618ac28ded60 GET /nb/accounts status=200 took=212ms
+2026-11-20 14:39:30.029  INFO 7 --- [nio-8080-exec-23] c.b.nb.auth.OtpController                : traceId=c6af24305500fed1 POST /nb/otp/verify status=200 took=108ms
+2026-11-20 14:39:31.595  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=2323f15d19bfa514 txnRef=TXN-NB-RAATV6 debit posted amount=11637.74 acct=XXXX4395
+2026-11-20 14:39:31.972  INFO 7 --- [nio-8080-exec-39] c.b.nb.transfer.TransferController       : traceId=2323f15d19bfa514 txnRef=TXN-NB-RAATV6 POST /nb/transfer/imps status=200 took=629ms
+2026-11-20 14:39:34.873  INFO 7 --- [nio-8080-exec-12] c.b.nb.payments.LedgerService            : traceId=af0cfcd18936662c txnRef=TXN-NB-Z6EN3S debit posted amount=31897.87 acct=XXXX9919
+2026-11-20 14:39:35.163  INFO 7 --- [nio-8080-exec-21] c.b.nb.transfer.TransferController       : traceId=af0cfcd18936662c txnRef=TXN-NB-Z6EN3S POST /nb/transfer/neft status=200 took=482ms
+2026-11-20 14:39:45.858  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=b4db46e842fba295 txnRef=TXN-NB-NXAKYZ debit posted amount=23914.97 acct=XXXX4802
+2026-11-20 14:39:46.342  INFO 7 --- [nio-8080-exec-40] c.b.nb.transfer.TransferController       : traceId=b4db46e842fba295 txnRef=TXN-NB-NXAKYZ POST /nb/transfer/neft status=200 took=805ms
+2026-11-20 14:39:47.690  INFO 7 --- [nio-8080-exec-24] c.b.nb.account.AccountController         : traceId=6656064a2b473765 GET /nb/accounts status=200 took=237ms
+2026-11-20 14:39:48.207  INFO 7 --- [nio-8080-exec-39] c.b.nb.payments.LedgerService            : traceId=91fd49b424b34497 txnRef=TXN-NB-USYP7B debit posted amount=2693.37 acct=XXXX1969
+2026-11-20 14:39:48.672  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=91fd49b424b34497 txnRef=TXN-NB-USYP7B POST /nb/transfer/imps status=200 took=776ms
+2026-11-20 14:39:56.781  INFO 7 --- [nio-8080-exec-37] c.b.nb.payments.LedgerService            : traceId=31c4d82b0f5e8f68 txnRef=TXN-NB-LXWLEM debit posted amount=5379.69 acct=XXXX1766
+2026-11-20 14:39:57.083  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=31c4d82b0f5e8f68 txnRef=TXN-NB-LXWLEM POST /nb/transfer/neft status=200 took=502ms
+2026-11-20 14:40:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=837MiB heapMax=2048MiB gcPauseMax=30ms threads=206
+2026-11-20 14:40:02.458  INFO 7 --- [ nio-8080-exec-5] c.b.nb.account.AccountController         : traceId=217e948a05805e93 GET /nb/accounts status=200 took=222ms
+2026-11-20 14:40:06.063  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=4ba739b16ed800f8 txnRef=TXN-NB-22HCGU debit posted amount=8731.36 acct=XXXX7685
+2026-11-20 14:40:06.448  INFO 7 --- [nio-8080-exec-40] c.b.nb.transfer.TransferController       : traceId=4ba739b16ed800f8 txnRef=TXN-NB-22HCGU POST /nb/transfer/neft status=200 took=642ms
+2026-11-20 14:40:08.629  INFO 7 --- [nio-8080-exec-31] c.b.nb.payments.LedgerService            : traceId=b67d282f3d1433ad txnRef=TXN-NB-ZXYY9C debit posted amount=29604.56 acct=XXXX2626
+2026-11-20 14:40:09.077  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=b67d282f3d1433ad txnRef=TXN-NB-ZXYY9C POST /nb/transfer/neft status=200 took=746ms
+2026-11-20 14:40:10.749  INFO 7 --- [nio-8080-exec-11] c.b.nb.statement.StatementController     : traceId=6f893f017318218b GET /nb/statement/export status=200 took=2410ms
+2026-11-20 14:40:24.741  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=6b2288fa57247449 txnRef=TXN-NB-43YKUQ debit posted amount=3099.47 acct=XXXX5338
+2026-11-20 14:40:25.140  INFO 7 --- [ nio-8080-exec-3] c.b.nb.billpay.BillPayController         : traceId=6b2288fa57247449 txnRef=TXN-NB-43YKUQ POST /nb/billpay status=200 took=666ms
+2026-11-20 14:40:30.518  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=f6c4c9bc104bc6bc txnRef=TXN-NB-EZMXFY debit posted amount=13173.69 acct=XXXX9318
+2026-11-20 14:40:30.999  INFO 7 --- [nio-8080-exec-25] c.b.nb.transfer.TransferController       : traceId=f6c4c9bc104bc6bc txnRef=TXN-NB-EZMXFY POST /nb/transfer/imps status=200 took=801ms
+2026-11-20 14:40:32.180  INFO 7 --- [nio-8080-exec-36] c.b.nb.payments.LedgerService            : traceId=03a78c4c10627c12 txnRef=TXN-NB-FK4BWZ debit posted amount=10996.74 acct=XXXX3410
+2026-11-20 14:40:32.619  INFO 7 --- [nio-8080-exec-10] c.b.nb.transfer.TransferController       : traceId=03a78c4c10627c12 txnRef=TXN-NB-FK4BWZ POST /nb/transfer/imps status=200 took=731ms
+2026-11-20 14:40:33.039  INFO 7 --- [ nio-8080-exec-1] c.b.nb.statement.StatementController     : traceId=c1abf947803fc7a6 GET /nb/statement/export status=200 took=1838ms
+2026-11-20 14:40:36.703  INFO 7 --- [nio-8080-exec-18] c.b.nb.auth.LoginController              : traceId=ddda2bf7acab78a9 POST /nb/login status=200 took=130ms
+2026-11-20 14:41:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=834MiB heapMax=2048MiB gcPauseMax=20ms threads=188
+2026-11-20 14:41:14.602  INFO 7 --- [nio-8080-exec-35] c.b.nb.account.AccountController         : traceId=b0f47597bf5485e1 GET /nb/accounts status=200 took=216ms
+2026-11-20 14:41:19.978  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=cd6ebf0575a15454 txnRef=TXN-NB-C3GMBS debit posted amount=23086.67 acct=XXXX3292
+2026-11-20 14:41:20.523  INFO 7 --- [nio-8080-exec-24] c.b.nb.transfer.TransferController       : traceId=cd6ebf0575a15454 txnRef=TXN-NB-C3GMBS POST /nb/transfer/imps status=200 took=908ms
+2026-11-20 14:41:23.276  INFO 7 --- [nio-8080-exec-35] c.b.nb.payments.LedgerService            : traceId=5e8db634658f5103 txnRef=TXN-NB-ZJV76K debit posted amount=24515.88 acct=XXXX6460
+2026-11-20 14:41:23.636  INFO 7 --- [nio-8080-exec-17] c.b.nb.cards.CardPaymentController       : traceId=5e8db634658f5103 txnRef=TXN-NB-ZJV76K POST /nb/cards/pay status=200 took=600ms
+2026-11-20 14:41:25.095  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=a288fea133cb428c txnRef=TXN-NB-VW5NZ2 debit posted amount=7761.44 acct=XXXX9590
+2026-11-20 14:41:25.712  INFO 7 --- [nio-8080-exec-28] c.b.nb.transfer.TransferController       : traceId=a288fea133cb428c txnRef=TXN-NB-VW5NZ2 POST /nb/transfer/imps status=200 took=1029ms
+2026-11-20 14:41:31.818  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementController     : traceId=b1fcd073734ddd6c GET /nb/statement/export status=200 took=4017ms
+2026-11-20 14:41:35.923  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=7c3df7a255bdb089 txnRef=TXN-NB-X88BMJ debit posted amount=39361.93 acct=XXXX7471
+2026-11-20 14:41:36.607  INFO 7 --- [ nio-8080-exec-5] c.b.nb.billpay.BillPayController         : traceId=7c3df7a255bdb089 txnRef=TXN-NB-X88BMJ POST /nb/billpay status=200 took=1140ms
+2026-11-20 14:41:38.617  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=6c184c9464f7b18e txnRef=TXN-NB-QQVM5F debit posted amount=6996.78 acct=XXXX6121
+2026-11-20 14:41:38.939  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=6c184c9464f7b18e txnRef=TXN-NB-QQVM5F POST /nb/transfer/neft status=200 took=537ms
+2026-11-20 14:41:42.406  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=5fc9708e5b735a5a txnRef=TXN-NB-MVXZPP debit posted amount=12630.06 acct=XXXX1575
+2026-11-20 14:41:42.652  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=5fc9708e5b735a5a txnRef=TXN-NB-MVXZPP POST /nb/transfer/neft status=200 took=410ms
+2026-11-20 14:41:55.903  INFO 7 --- [nio-8080-exec-36] c.b.nb.payments.LedgerService            : traceId=650556d0c0c93dc9 txnRef=TXN-NB-VYGY95 debit posted amount=1976.87 acct=XXXX8881
+2026-11-20 14:41:56.428  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=650556d0c0c93dc9 txnRef=TXN-NB-VYGY95 POST /nb/transfer/neft status=200 took=875ms
+2026-11-20 14:41:59.080  INFO 7 --- [nio-8080-exec-17] c.b.nb.auth.LoginController              : traceId=bf1798569027c288 POST /nb/login status=200 took=325ms
+2026-11-20 14:41:59.977  INFO 7 --- [nio-8080-exec-24] c.b.nb.auth.LoginController              : traceId=08bb4414516dfc1d POST /nb/login status=200 took=162ms
+2026-11-20 14:42:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=832MiB heapMax=2048MiB gcPauseMax=57ms threads=209
+2026-11-20 14:42:05.290  INFO 7 --- [nio-8080-exec-37] c.b.nb.account.AccountController         : traceId=7bc9a58d64c56c97 GET /nb/accounts status=200 took=216ms
+2026-11-20 14:42:17.905  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=712f0078ae3a7310 txnRef=TXN-NB-G7QJCF debit posted amount=19582.97 acct=XXXX5508
+2026-11-20 14:42:18.423  INFO 7 --- [nio-8080-exec-16] c.b.nb.transfer.TransferController       : traceId=712f0078ae3a7310 txnRef=TXN-NB-G7QJCF POST /nb/transfer/imps status=200 took=862ms
+2026-11-20 14:42:22.550  INFO 7 --- [nio-8080-exec-34] c.b.nb.account.AccountController         : traceId=a10b98b75ab1df24 GET /nb/accounts status=200 took=88ms
+2026-11-20 14:42:26.533  INFO 7 --- [ nio-8080-exec-6] c.b.nb.statement.StatementController     : traceId=c12b0b4e0ddd4e99 GET /nb/statement/export status=200 took=3039ms
+2026-11-20 14:42:39.230  INFO 7 --- [ nio-8080-exec-1] c.b.nb.auth.OtpController                : traceId=79263dac6e9905b7 POST /nb/otp/verify status=200 took=137ms
+2026-11-20 14:42:47.298  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=b8726def62681b80 txnRef=TXN-NB-THV2Z9 debit posted amount=27750.27 acct=XXXX8500
+2026-11-20 14:42:47.543  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=b8726def62681b80 txnRef=TXN-NB-THV2Z9 POST /nb/transfer/neft status=200 took=409ms
+2026-11-20 14:42:53.680  INFO 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginController              : traceId=0c598bf3c7f3333a POST /nb/login status=200 took=296ms
+2026-11-20 14:43:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=851MiB heapMax=2048MiB gcPauseMax=43ms threads=189
+2026-11-20 14:43:01.325  INFO 7 --- [ nio-8080-exec-1] c.b.nb.payments.LedgerService            : traceId=9b53f61a60ee07a6 txnRef=TXN-NB-HDFFAR debit posted amount=18566.28 acct=XXXX4246
+2026-11-20 14:43:01.764  INFO 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferController       : traceId=9b53f61a60ee07a6 txnRef=TXN-NB-HDFFAR POST /nb/transfer/neft status=200 took=732ms
+2026-11-20 14:43:08.926  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=6711911e97eecdfc txnRef=TXN-NB-CYFXN2 debit posted amount=20113.82 acct=XXXX5547
+2026-11-20 14:43:09.232  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=6711911e97eecdfc txnRef=TXN-NB-CYFXN2 POST /nb/transfer/neft status=200 took=510ms
+2026-11-20 14:43:14.485  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=35c563aa7f5d9f73 txnRef=TXN-NB-CMTQPR debit posted amount=6813.39 acct=XXXX8241
+2026-11-20 14:43:14.724  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=35c563aa7f5d9f73 txnRef=TXN-NB-CMTQPR POST /nb/transfer/neft status=200 took=399ms
+2026-11-20 14:43:18.324  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=e7758c59737cb85b txnRef=TXN-NB-8SV4NB debit posted amount=18648.70 acct=XXXX7252
+2026-11-20 14:43:18.981  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=e7758c59737cb85b txnRef=TXN-NB-8SV4NB POST /nb/transfer/imps status=200 took=1095ms
+2026-11-20 14:43:23.898  INFO 7 --- [ nio-8080-exec-4] c.b.nb.auth.LoginController              : traceId=fea7172d409d0c67 POST /nb/login status=200 took=158ms
+2026-11-20 14:43:35.980  INFO 7 --- [nio-8080-exec-26] c.b.nb.statement.StatementController     : traceId=ed6b33f78ecb115a GET /nb/statement/export status=200 took=3794ms
+2026-11-20 14:43:38.729  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=2dd3099f98085486 txnRef=TXN-NB-5FNDL5 debit posted amount=10497.81 acct=XXXX2196
+2026-11-20 14:43:38.972  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=2dd3099f98085486 txnRef=TXN-NB-5FNDL5 POST /nb/transfer/neft status=200 took=405ms
+2026-11-20 14:43:42.292  INFO 7 --- [ nio-8080-exec-8] c.b.nb.payments.LedgerService            : traceId=68979f0e49edba6a txnRef=TXN-NB-FKJ89H debit posted amount=38918.93 acct=XXXX6542
+2026-11-20 14:43:42.713  INFO 7 --- [nio-8080-exec-12] c.b.nb.transfer.TransferController       : traceId=68979f0e49edba6a txnRef=TXN-NB-FKJ89H POST /nb/transfer/neft status=200 took=702ms
+2026-11-20 14:43:55.172  INFO 7 --- [ nio-8080-exec-7] c.b.nb.account.AccountController         : traceId=3f5a1c4576438381 GET /nb/accounts status=200 took=249ms
+2026-11-20 14:43:55.658  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=273e931b1467b204 txnRef=TXN-NB-GQSW3P debit posted amount=33580.07 acct=XXXX9679
+2026-11-20 14:43:56.059  INFO 7 --- [nio-8080-exec-10] c.b.nb.transfer.TransferController       : traceId=273e931b1467b204 txnRef=TXN-NB-GQSW3P POST /nb/transfer/neft status=200 took=669ms
+2026-11-20 14:43:56.593  INFO 7 --- [nio-8080-exec-39] c.b.nb.auth.LoginController              : traceId=f7a9cebf3171744e POST /nb/login status=200 took=293ms
+2026-11-20 14:44:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=806MiB heapMax=2048MiB gcPauseMax=18ms threads=202
+2026-11-20 14:44:01.773  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.OtpController                : traceId=2d03045679fcf120 POST /nb/otp/verify status=200 took=160ms
+2026-11-20 14:44:13.186  INFO 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginController              : traceId=107592f3553e350b POST /nb/login status=200 took=336ms
+2026-11-20 14:44:21.498  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=a7e4b4fdace34942 txnRef=TXN-NB-7RX9ZY debit posted amount=22315.56 acct=XXXX1057
+2026-11-20 14:44:21.668  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=2d019e707747d9c2 txnRef=TXN-NB-8UWXWW debit posted amount=1110.40 acct=XXXX8587
+2026-11-20 14:44:22.037  INFO 7 --- [ nio-8080-exec-6] c.b.nb.cards.CardPaymentController       : traceId=a7e4b4fdace34942 txnRef=TXN-NB-7RX9ZY POST /nb/cards/pay status=200 took=899ms
+2026-11-20 14:44:22.353  INFO 7 --- [ nio-8080-exec-4] c.b.nb.cards.CardPaymentController       : traceId=2d019e707747d9c2 txnRef=TXN-NB-8UWXWW POST /nb/cards/pay status=200 took=1142ms
+2026-11-20 14:44:23.704  INFO 7 --- [nio-8080-exec-12] c.b.nb.auth.LoginController              : traceId=37e1af6c30b62dab POST /nb/login status=200 took=294ms
+2026-11-20 14:44:29.061  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=c810daacf672dc43 txnRef=TXN-NB-CBFP3S debit posted amount=31263.86 acct=XXXX1136
+2026-11-20 14:44:29.391  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=c810daacf672dc43 txnRef=TXN-NB-CBFP3S POST /nb/transfer/neft status=200 took=549ms
+2026-11-20 14:44:42.229  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=590afdbc99c1aece txnRef=TXN-NB-Y3KFEY debit posted amount=18215.56 acct=XXXX4448
+2026-11-20 14:44:42.474  INFO 7 --- [nio-8080-exec-16] c.b.nb.transfer.TransferController       : traceId=590afdbc99c1aece txnRef=TXN-NB-Y3KFEY POST /nb/transfer/imps status=200 took=408ms
+2026-11-20 14:44:43.682  INFO 7 --- [nio-8080-exec-35] c.b.nb.auth.LoginController              : traceId=7f676dc529858d0a POST /nb/login status=200 took=336ms
+2026-11-20 14:44:50.218  INFO 7 --- [nio-8080-exec-19] c.b.nb.account.AccountController         : traceId=f679a6b7ac927bc1 GET /nb/accounts status=200 took=183ms
+2026-11-20 14:44:59.428  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=ce0a9df09a6a1c65 txnRef=TXN-NB-GWNAXY debit posted amount=12185.18 acct=XXXX6773
+2026-11-20 14:45:00.087  INFO 7 --- [nio-8080-exec-11] c.b.nb.billpay.BillPayController         : traceId=ce0a9df09a6a1c65 txnRef=TXN-NB-GWNAXY POST /nb/billpay status=200 took=1097ms

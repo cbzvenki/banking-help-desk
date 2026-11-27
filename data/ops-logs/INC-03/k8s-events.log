@@ -1,0 +1,31 @@
+2026-11-20T11:31:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-cpmfq Container image already present on machine
+2026-11-20T11:38:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-sgp7q Container image already present on machine
+2026-11-20T11:45:24+05:30 Warning OOMKilled              pod/netbanking-6f8d9c-fq78c container netbanking exceeded memory limit 2Gi (restartCount=1)
+2026-11-20T11:45:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-nvjkn Container image already present on machine
+2026-11-20T11:46:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-04 Node status is now: MemoryPressure
+2026-11-20T11:46:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-a0rco The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T11:49:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-03 Node status is now: MemoryPressure
+2026-11-20T11:49:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-nvjkn The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T11:51:24+05:30 Warning OOMKilled              pod/netbanking-6f8d9c-fq78c container netbanking exceeded memory limit 2Gi (restartCount=2)
+2026-11-20T11:51:40+05:30 Warning BackOff                pod/netbanking-6f8d9c-fq78c Back-off restarting failed container netbanking
+2026-11-20T11:52:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-03 Node status is now: MemoryPressure
+2026-11-20T11:52:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-nvjkn Container image already present on machine
+2026-11-20T11:52:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-a0rco The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T11:55:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-04 Node status is now: MemoryPressure
+2026-11-20T11:55:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-sgp7q The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T11:57:24+05:30 Warning OOMKilled              pod/netbanking-6f8d9c-fq78c container netbanking exceeded memory limit 2Gi (restartCount=3)
+2026-11-20T11:57:40+05:30 Warning BackOff                pod/netbanking-6f8d9c-fq78c Back-off restarting failed container netbanking
+2026-11-20T11:58:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-02 Node status is now: MemoryPressure
+2026-11-20T11:58:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-nvjkn The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T11:59:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-nvjkn Container image already present on machine
+2026-11-20T12:01:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-03 Node status is now: MemoryPressure
+2026-11-20T12:01:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-a0rco The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T12:03:24+05:30 Warning OOMKilled              pod/netbanking-6f8d9c-fq78c container netbanking exceeded memory limit 2Gi (restartCount=4)
+2026-11-20T12:03:40+05:30 Warning BackOff                pod/netbanking-6f8d9c-fq78c Back-off restarting failed container netbanking
+2026-11-20T12:04:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-04 Node status is now: MemoryPressure
+2026-11-20T12:04:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-a0rco The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T12:06:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-7zk04 Container image already present on machine
+2026-11-20T12:07:26+05:30 Warning NodeHasInsufficientMemory node/aks-pool1-02 Node status is now: MemoryPressure
+2026-11-20T12:07:31+05:30 Warning Evicted                pod/mobile-bff-5d9c7-hzi5s The node was low on resource: memory. Container mobile-bff was using 410Mi, request is 256Mi.
+2026-11-20T12:07:40+05:30 Normal  Killing                deployment/netbanking rolling restart by ops; heap dump saved to /dumps/nb-heap.hprof
+2026-11-20T12:13:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-hzi5s Container image already present on machine

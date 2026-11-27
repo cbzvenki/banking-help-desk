@@ -1,0 +1,7 @@
+2026-11-20T15:21:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-tbv0v Container image already present on machine
+2026-11-20T15:28:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-dx1wi Container image already present on machine
+2026-11-20T15:35:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-e5n6c Container image already present on machine
+2026-11-20T15:42:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-dx1wi Container image already present on machine
+2026-11-20T15:49:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-9nj11 Container image already present on machine
+2026-11-20T15:56:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-ui1ae Container image already present on machine
+2026-11-20T16:03:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-tbv0v Container image already present on machine

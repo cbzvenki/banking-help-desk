@@ -1,0 +1,47 @@
+{
+ "root_service": "postgres",
+ "category": "db_lock_contention",
+ "origin": "netbanking",
+ "summary": "The Netbanking interest-posting batch job held row locks on the accounts table during business hours, causing lock waits and deadlocks for transfers from both apps.",
+ "id": "INC-02",
+ "start": "2026-11-20T10:30:00",
+ "end": "2026-11-20T10:52:00",
+ "channels": [
+  "mobile",
+  "netbanking"
+ ],
+ "journeys": [
+  "IMPS",
+  "NEFT",
+  "UPI"
+ ],
+ "refs": {
+  "TXN-NB-DXPY47": {
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "10:42:29",
+   "status": 500,
+   "debits": 0,
+   "pending": false,
+   "amount": 35723.47
+  },
+  "TXN-MB-MWKPA9": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "10:49:14",
+   "status": 500,
+   "debits": 0,
+   "pending": false,
+   "amount": 22426.64
+  },
+  "TXN-MB-AF2WGU": {
+   "channel": "mobile",
+   "journey": "Bill payment",
+   "time": "10:18:51",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 36762.88
+  }
+ }
+}

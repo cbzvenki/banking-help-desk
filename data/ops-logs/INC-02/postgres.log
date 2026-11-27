@@ -1,0 +1,576 @@
+2026-11-20 10:18:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:18:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1803 buffers (3.1%); write=25.888 s
+2026-11-20 10:23:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:23:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1369 buffers (2.7%); write=25.977 s
+2026-11-20 10:24:52.876 IST [43917] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2220.664 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:28:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:28:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2812 buffers (1.7%); write=28.642 s
+2026-11-20 10:30:28.572 IST [47443] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2014.065 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:30:38.289 IST [50987] user=nb_app,db=corebank,app=netbanking LOG:  process 45885 still waiting for ShareLock on transaction 997353 after 1542.655 ms
+2026-11-20 10:30:38.289 IST [50987] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 36.
+2026-11-20 10:30:38.289 IST [50987] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:30:42.350 IST [48532] user=mb_app,db=corebank,app=mobile-bff LOG:  process 54397 still waiting for ShareLock on transaction 994105 after 1169.375 ms
+2026-11-20 10:30:42.350 IST [48532] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 32.
+2026-11-20 10:30:42.350 IST [48532] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:31:00.268 IST [53455] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2192.491 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:31:01.890 IST [50531] user=nb_app,db=corebank,app=netbanking LOG:  process 40515 still waiting for ShareLock on transaction 994712 after 1482.032 ms
+2026-11-20 10:31:01.890 IST [50531] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 13.
+2026-11-20 10:31:01.890 IST [50531] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:31:07.299 IST [45065] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:31:07.299 IST [45065] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 42677 waits for ShareLock on transaction 990144; blocked by process 51877.
+2026-11-20 10:31:07.299 IST [45065] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:31:07.299 IST [45065] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:31:37.907 IST [55442] user=mb_app,db=corebank,app=mobile-bff LOG:  process 53737 still waiting for ShareLock on transaction 998394 after 2380.170 ms
+2026-11-20 10:31:37.907 IST [55442] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 4.
+2026-11-20 10:31:37.907 IST [55442] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:31:38.115 IST [47344] user=nb_app,db=corebank,app=netbanking LOG:  process 48811 still waiting for ShareLock on transaction 999861 after 2927.365 ms
+2026-11-20 10:31:38.115 IST [47344] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 21.
+2026-11-20 10:31:38.115 IST [47344] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:31:57.187 IST [58360] user=nb_app,db=corebank,app=netbanking LOG:  process 49777 still waiting for ShareLock on transaction 993968 after 1687.968 ms
+2026-11-20 10:31:57.187 IST [58360] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 18.
+2026-11-20 10:31:57.187 IST [58360] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:32:00.020 IST [50903] user=nb_app,db=corebank,app=netbanking LOG:  process 42448 still waiting for ShareLock on transaction 994569 after 1341.815 ms
+2026-11-20 10:32:00.020 IST [50903] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:32:00.020 IST [50903] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:32:25.532 IST [41351] user=nb_app,db=corebank,app=netbanking LOG:  process 43417 still waiting for ShareLock on transaction 990285 after 1164.504 ms
+2026-11-20 10:32:25.532 IST [41351] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 6.
+2026-11-20 10:32:25.532 IST [41351] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:32:38.406 IST [41553] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:32:38.406 IST [41553] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 55885 waits for ShareLock on transaction 999330; blocked by process 51877.
+2026-11-20 10:32:38.406 IST [41553] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:32:38.406 IST [41553] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:32:51.334 IST [40660] user=nb_app,db=corebank,app=netbanking LOG:  process 42557 still waiting for ShareLock on transaction 998972 after 1590.817 ms
+2026-11-20 10:32:51.334 IST [40660] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 30.
+2026-11-20 10:32:51.334 IST [40660] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:32:55.662 IST [52585] user=mb_app,db=corebank,app=mobile-bff LOG:  process 44372 still waiting for ShareLock on transaction 990262 after 1636.756 ms
+2026-11-20 10:32:55.662 IST [52585] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:32:55.662 IST [52585] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:32:58.135 IST [54680] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:32:58.135 IST [54680] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 52714 waits for ShareLock on transaction 999683; blocked by process 51877.
+2026-11-20 10:32:58.135 IST [54680] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:32:58.135 IST [54680] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:32:58.203 IST [45028] user=mb_app,db=corebank,app=mobile-bff LOG:  process 48126 still waiting for ShareLock on transaction 992310 after 1637.604 ms
+2026-11-20 10:32:58.203 IST [45028] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 40.
+2026-11-20 10:32:58.203 IST [45028] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:32:58.558 IST [57324] user=mb_app,db=corebank,app=mobile-bff LOG:  process 50178 still waiting for ShareLock on transaction 995071 after 1321.473 ms
+2026-11-20 10:32:58.558 IST [57324] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 5.
+2026-11-20 10:32:58.558 IST [57324] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:03.764 IST [47255] user=nb_app,db=corebank,app=netbanking LOG:  process 56670 still waiting for ShareLock on transaction 990379 after 2054.130 ms
+2026-11-20 10:33:03.764 IST [47255] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:33:03.764 IST [47255] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:33:09.532 IST [43253] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:33:09.532 IST [43253] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 55776 waits for ShareLock on transaction 994819; blocked by process 51877.
+2026-11-20 10:33:09.532 IST [43253] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:33:09.532 IST [43253] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:33:12.336 IST [42174] user=mb_app,db=corebank,app=mobile-bff LOG:  process 55776 still waiting for ShareLock on transaction 992201 after 1461.548 ms
+2026-11-20 10:33:12.336 IST [42174] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 31.
+2026-11-20 10:33:12.336 IST [42174] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1890 buffers (3.1%); write=20.905 s
+2026-11-20 10:33:41.409 IST [58833] user=mb_app,db=corebank,app=mobile-bff LOG:  process 46608 still waiting for ShareLock on transaction 997543 after 2336.593 ms
+2026-11-20 10:33:41.409 IST [58833] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 28.
+2026-11-20 10:33:41.409 IST [58833] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:44.822 IST [55911] user=mb_app,db=corebank,app=mobile-bff LOG:  process 47259 still waiting for ShareLock on transaction 998523 after 2270.034 ms
+2026-11-20 10:33:44.822 IST [55911] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 12.
+2026-11-20 10:33:44.822 IST [55911] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:50.169 IST [42781] user=nb_app,db=corebank,app=netbanking LOG:  process 59858 still waiting for ShareLock on transaction 993847 after 1538.645 ms
+2026-11-20 10:33:50.169 IST [42781] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 38.
+2026-11-20 10:33:50.169 IST [42781] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:51.165 IST [40714] user=mb_app,db=corebank,app=mobile-bff LOG:  process 54721 still waiting for ShareLock on transaction 990999 after 2476.763 ms
+2026-11-20 10:33:51.165 IST [40714] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 29.
+2026-11-20 10:33:51.165 IST [40714] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:33:54.924 IST [42703] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:33:54.924 IST [42703] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 58154 waits for ShareLock on transaction 996792; blocked by process 51877.
+2026-11-20 10:33:54.924 IST [42703] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:33:54.924 IST [42703] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:34:00.195 IST [50305] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56909 still waiting for ShareLock on transaction 995875 after 1506.378 ms
+2026-11-20 10:34:00.195 IST [50305] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 35.
+2026-11-20 10:34:00.195 IST [50305] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:34:09.157 IST [49262] user=nb_app,db=corebank,app=netbanking LOG:  process 58127 still waiting for ShareLock on transaction 993394 after 1697.391 ms
+2026-11-20 10:34:09.157 IST [49262] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 29.
+2026-11-20 10:34:09.157 IST [49262] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:34:12.481 IST [50286] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57842 still waiting for ShareLock on transaction 994915 after 1241.187 ms
+2026-11-20 10:34:12.481 IST [50286] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 36.
+2026-11-20 10:34:12.481 IST [50286] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:34:23.823 IST [50634] user=mb_app,db=corebank,app=mobile-bff LOG:  process 52719 still waiting for ShareLock on transaction 996870 after 2377.330 ms
+2026-11-20 10:34:23.823 IST [50634] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 17.
+2026-11-20 10:34:23.823 IST [50634] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:34:28.196 IST [44371] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56069 still waiting for ShareLock on transaction 996352 after 2201.952 ms
+2026-11-20 10:34:28.196 IST [44371] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 28.
+2026-11-20 10:34:28.196 IST [44371] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:34:33.114 IST [48098] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57003 still waiting for ShareLock on transaction 993197 after 2990.800 ms
+2026-11-20 10:34:33.114 IST [48098] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 18.
+2026-11-20 10:34:33.114 IST [48098] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:34:46.774 IST [53995] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:34:46.774 IST [53995] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 50714 waits for ShareLock on transaction 993878; blocked by process 51877.
+2026-11-20 10:34:46.774 IST [53995] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:34:46.774 IST [53995] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:34:54.722 IST [54216] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:34:54.722 IST [54216] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 56699 waits for ShareLock on transaction 998189; blocked by process 51877.
+2026-11-20 10:34:54.722 IST [54216] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:34:54.722 IST [54216] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:35:10.821 IST [47478] user=nb_app,db=corebank,app=netbanking LOG:  process 53427 still waiting for ShareLock on transaction 990443 after 2928.018 ms
+2026-11-20 10:35:10.821 IST [47478] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 18.
+2026-11-20 10:35:10.821 IST [47478] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:35:14.807 IST [45842] user=mb_app,db=corebank,app=mobile-bff LOG:  process 40445 still waiting for ShareLock on transaction 998627 after 2701.136 ms
+2026-11-20 10:35:14.807 IST [45842] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 11.
+2026-11-20 10:35:14.807 IST [45842] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:35:20.867 IST [55677] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:35:20.867 IST [55677] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 46701 waits for ShareLock on transaction 993227; blocked by process 51877.
+2026-11-20 10:35:20.867 IST [55677] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:35:20.867 IST [55677] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:35:23.732 IST [42137] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:35:23.732 IST [42137] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 46285 waits for ShareLock on transaction 993229; blocked by process 51877.
+2026-11-20 10:35:23.732 IST [42137] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:35:23.732 IST [42137] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:35:28.403 IST [52033] user=mb_app,db=corebank,app=mobile-bff LOG:  process 54003 still waiting for ShareLock on transaction 995867 after 2869.632 ms
+2026-11-20 10:35:28.403 IST [52033] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 9.
+2026-11-20 10:35:28.403 IST [52033] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:35:43.553 IST [46969] user=nb_app,db=corebank,app=netbanking LOG:  process 56795 still waiting for ShareLock on transaction 995736 after 1427.574 ms
+2026-11-20 10:35:43.553 IST [46969] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 25.
+2026-11-20 10:35:43.553 IST [46969] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:35:44.572 IST [52922] user=mb_app,db=corebank,app=mobile-bff LOG:  process 49096 still waiting for ShareLock on transaction 990369 after 2592.942 ms
+2026-11-20 10:35:44.572 IST [52922] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 39.
+2026-11-20 10:35:44.572 IST [52922] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:35:52.041 IST [43417] user=mb_app,db=corebank,app=mobile-bff LOG:  process 58130 still waiting for ShareLock on transaction 992146 after 2257.052 ms
+2026-11-20 10:35:52.041 IST [43417] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 17.
+2026-11-20 10:35:52.041 IST [43417] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:36:06.370 IST [59675] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:36:06.370 IST [59675] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 59743 waits for ShareLock on transaction 994748; blocked by process 51877.
+2026-11-20 10:36:06.370 IST [59675] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:36:06.370 IST [59675] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:36:12.632 IST [58395] user=nb_app,db=corebank,app=netbanking LOG:  process 58202 still waiting for ShareLock on transaction 996798 after 2090.433 ms
+2026-11-20 10:36:12.632 IST [58395] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 8.
+2026-11-20 10:36:12.632 IST [58395] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:36:39.992 IST [44496] user=mb_app,db=corebank,app=mobile-bff LOG:  process 45589 still waiting for ShareLock on transaction 997010 after 2298.589 ms
+2026-11-20 10:36:39.992 IST [44496] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 23.
+2026-11-20 10:36:39.992 IST [44496] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:36:43.192 IST [45556] user=nb_app,db=corebank,app=netbanking LOG:  process 44057 still waiting for ShareLock on transaction 996419 after 2449.149 ms
+2026-11-20 10:36:43.192 IST [45556] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 20.
+2026-11-20 10:36:43.192 IST [45556] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:36:44.394 IST [50366] user=mb_app,db=corebank,app=mobile-bff LOG:  process 59523 still waiting for ShareLock on transaction 993637 after 2829.125 ms
+2026-11-20 10:36:44.394 IST [50366] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 15.
+2026-11-20 10:36:44.394 IST [50366] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:36:50.699 IST [50587] user=nb_app,db=corebank,app=netbanking LOG:  process 45648 still waiting for ShareLock on transaction 990937 after 1921.577 ms
+2026-11-20 10:36:50.699 IST [50587] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 17.
+2026-11-20 10:36:50.699 IST [50587] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:36:50.874 IST [59883] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:36:50.874 IST [59883] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 54565 waits for ShareLock on transaction 997374; blocked by process 51877.
+2026-11-20 10:36:50.874 IST [59883] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:36:50.874 IST [59883] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:36:56.555 IST [58287] user=nb_app,db=corebank,app=netbanking LOG:  process 48129 still waiting for ShareLock on transaction 996412 after 2945.846 ms
+2026-11-20 10:36:56.555 IST [58287] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 11.
+2026-11-20 10:36:56.555 IST [58287] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:15.416 IST [50486] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:37:15.416 IST [50486] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 53060 waits for ShareLock on transaction 996083; blocked by process 51877.
+2026-11-20 10:37:15.416 IST [50486] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:37:15.416 IST [50486] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:37:19.968 IST [53290] user=nb_app,db=corebank,app=netbanking LOG:  process 48458 still waiting for ShareLock on transaction 996985 after 1387.035 ms
+2026-11-20 10:37:19.968 IST [53290] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 12.
+2026-11-20 10:37:19.968 IST [53290] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:21.758 IST [55726] user=nb_app,db=corebank,app=netbanking LOG:  process 42293 still waiting for ShareLock on transaction 991131 after 2278.076 ms
+2026-11-20 10:37:21.758 IST [55726] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 39.
+2026-11-20 10:37:21.758 IST [55726] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:24.523 IST [40292] user=mb_app,db=corebank,app=mobile-bff LOG:  process 45552 still waiting for ShareLock on transaction 992440 after 2326.077 ms
+2026-11-20 10:37:24.523 IST [40292] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 16.
+2026-11-20 10:37:24.523 IST [40292] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:29.795 IST [53017] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56884 still waiting for ShareLock on transaction 998426 after 2507.353 ms
+2026-11-20 10:37:29.795 IST [53017] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 20.
+2026-11-20 10:37:29.795 IST [53017] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:31.430 IST [50826] user=mb_app,db=corebank,app=mobile-bff LOG:  process 55951 still waiting for ShareLock on transaction 995388 after 1307.823 ms
+2026-11-20 10:37:31.430 IST [50826] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 6.
+2026-11-20 10:37:31.430 IST [50826] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:45.539 IST [50333] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56996 still waiting for ShareLock on transaction 991846 after 1120.947 ms
+2026-11-20 10:37:45.539 IST [50333] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 16.
+2026-11-20 10:37:45.539 IST [50333] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:37:51.276 IST [52360] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:37:51.276 IST [52360] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 45198 waits for ShareLock on transaction 996667; blocked by process 51877.
+2026-11-20 10:37:51.276 IST [52360] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:37:51.276 IST [52360] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:38:01.617 IST [41805] user=nb_app,db=corebank,app=netbanking LOG:  process 48377 still waiting for ShareLock on transaction 998465 after 2631.671 ms
+2026-11-20 10:38:01.617 IST [41805] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 40.
+2026-11-20 10:38:01.617 IST [41805] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:38:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:38:13.967 IST [40024] user=nb_app,db=corebank,app=netbanking LOG:  process 58057 still waiting for ShareLock on transaction 996119 after 2932.254 ms
+2026-11-20 10:38:13.967 IST [40024] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:38:13.967 IST [40024] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:38:16.115 IST [58434] user=mb_app,db=corebank,app=mobile-bff LOG:  process 51721 still waiting for ShareLock on transaction 991894 after 1487.104 ms
+2026-11-20 10:38:16.115 IST [58434] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 34.
+2026-11-20 10:38:16.115 IST [58434] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:38:24.970 IST [58237] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:38:24.970 IST [58237] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 49717 waits for ShareLock on transaction 998594; blocked by process 51877.
+2026-11-20 10:38:24.970 IST [58237] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:38:24.970 IST [58237] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:38:25.083 IST [46524] user=nb_app,db=corebank,app=netbanking LOG:  process 44353 still waiting for ShareLock on transaction 992333 after 2432.209 ms
+2026-11-20 10:38:25.083 IST [46524] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 37.
+2026-11-20 10:38:25.083 IST [46524] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:38:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3530 buffers (3.6%); write=28.165 s
+2026-11-20 10:38:47.103 IST [59668] user=nb_app,db=corebank,app=netbanking LOG:  process 55259 still waiting for ShareLock on transaction 998210 after 1582.283 ms
+2026-11-20 10:38:47.103 IST [59668] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 5.
+2026-11-20 10:38:47.103 IST [59668] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:38:51.250 IST [49329] user=mb_app,db=corebank,app=mobile-bff LOG:  process 58185 still waiting for ShareLock on transaction 995497 after 1772.004 ms
+2026-11-20 10:38:51.250 IST [49329] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 31.
+2026-11-20 10:38:51.250 IST [49329] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:38:51.419 IST [45419] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:38:51.419 IST [45419] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 56871 waits for ShareLock on transaction 990765; blocked by process 51877.
+2026-11-20 10:38:51.419 IST [45419] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:38:51.419 IST [45419] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:38:56.348 IST [53709] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2331.838 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:39:00.938 IST [41292] user=nb_app,db=corebank,app=netbanking LOG:  process 58892 still waiting for ShareLock on transaction 992965 after 1435.388 ms
+2026-11-20 10:39:00.938 IST [41292] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 29.
+2026-11-20 10:39:00.938 IST [41292] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:39:01.966 IST [49436] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:39:01.966 IST [49436] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 50215 waits for ShareLock on transaction 997767; blocked by process 51877.
+2026-11-20 10:39:01.966 IST [49436] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:39:01.966 IST [49436] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:39:07.414 IST [44307] user=nb_app,db=corebank,app=netbanking LOG:  process 46414 still waiting for ShareLock on transaction 993753 after 2395.411 ms
+2026-11-20 10:39:07.414 IST [44307] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 24.
+2026-11-20 10:39:07.414 IST [44307] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:39:13.908 IST [55598] user=mb_app,db=corebank,app=mobile-bff LOG:  process 44116 still waiting for ShareLock on transaction 993478 after 2278.551 ms
+2026-11-20 10:39:13.908 IST [55598] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 21.
+2026-11-20 10:39:13.908 IST [55598] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:39:23.644 IST [46134] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:39:23.644 IST [46134] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 51119 waits for ShareLock on transaction 993499; blocked by process 51877.
+2026-11-20 10:39:23.644 IST [46134] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:39:23.644 IST [46134] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:39:49.425 IST [47219] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1441.044 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:39:52.037 IST [49557] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57969 still waiting for ShareLock on transaction 995241 after 2284.535 ms
+2026-11-20 10:39:52.037 IST [49557] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 26.
+2026-11-20 10:39:52.037 IST [49557] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:39:53.708 IST [40838] user=nb_app,db=corebank,app=netbanking LOG:  process 44306 still waiting for ShareLock on transaction 995430 after 1989.549 ms
+2026-11-20 10:39:53.708 IST [40838] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 17.
+2026-11-20 10:39:53.708 IST [40838] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:39:58.255 IST [49406] user=nb_app,db=corebank,app=netbanking LOG:  process 57829 still waiting for ShareLock on transaction 996521 after 2588.864 ms
+2026-11-20 10:39:58.255 IST [49406] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 17.
+2026-11-20 10:39:58.255 IST [49406] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:05.793 IST [50425] user=mb_app,db=corebank,app=mobile-bff LOG:  process 54627 still waiting for ShareLock on transaction 993924 after 1147.503 ms
+2026-11-20 10:40:05.793 IST [50425] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 26.
+2026-11-20 10:40:05.793 IST [50425] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:11.974 IST [55826] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:40:11.974 IST [55826] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 56116 waits for ShareLock on transaction 999047; blocked by process 51877.
+2026-11-20 10:40:11.974 IST [55826] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:40:11.974 IST [55826] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:40:14.614 IST [58629] user=nb_app,db=corebank,app=netbanking LOG:  process 55368 still waiting for ShareLock on transaction 996376 after 2473.467 ms
+2026-11-20 10:40:14.614 IST [58629] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 7.
+2026-11-20 10:40:14.614 IST [58629] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:16.261 IST [53175] user=mb_app,db=corebank,app=mobile-bff LOG:  process 45225 still waiting for ShareLock on transaction 993954 after 1413.860 ms
+2026-11-20 10:40:16.261 IST [53175] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 26.
+2026-11-20 10:40:16.261 IST [53175] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:30.398 IST [58062] user=mb_app,db=corebank,app=mobile-bff LOG:  process 50845 still waiting for ShareLock on transaction 999916 after 2155.971 ms
+2026-11-20 10:40:30.398 IST [58062] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 23.
+2026-11-20 10:40:30.398 IST [58062] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:43.290 IST [57988] user=mb_app,db=corebank,app=mobile-bff LOG:  process 52968 still waiting for ShareLock on transaction 994050 after 2800.085 ms
+2026-11-20 10:40:43.290 IST [57988] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 5.
+2026-11-20 10:40:43.290 IST [57988] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:58.866 IST [51840] user=mb_app,db=corebank,app=mobile-bff LOG:  process 46331 still waiting for ShareLock on transaction 994528 after 2937.478 ms
+2026-11-20 10:40:58.866 IST [51840] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 18.
+2026-11-20 10:40:58.866 IST [51840] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:40:58.901 IST [50622] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:40:58.901 IST [50622] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 46373 waits for ShareLock on transaction 995911; blocked by process 51877.
+2026-11-20 10:40:58.901 IST [50622] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:40:58.901 IST [50622] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:41:00.629 IST [49741] user=nb_app,db=corebank,app=netbanking LOG:  process 52831 still waiting for ShareLock on transaction 999827 after 2774.390 ms
+2026-11-20 10:41:00.629 IST [49741] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 12.
+2026-11-20 10:41:00.629 IST [49741] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:41:13.569 IST [52375] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:41:13.569 IST [52375] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 47155 waits for ShareLock on transaction 998419; blocked by process 51877.
+2026-11-20 10:41:13.569 IST [52375] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:41:13.569 IST [52375] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:41:14.582 IST [43131] user=mb_app,db=corebank,app=mobile-bff LOG:  process 41004 still waiting for ShareLock on transaction 997293 after 1738.159 ms
+2026-11-20 10:41:14.582 IST [43131] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 5.
+2026-11-20 10:41:14.582 IST [43131] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:41:19.914 IST [59324] user=nb_app,db=corebank,app=netbanking LOG:  process 51627 still waiting for ShareLock on transaction 991223 after 1651.856 ms
+2026-11-20 10:41:19.914 IST [59324] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 11.
+2026-11-20 10:41:19.914 IST [59324] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:41:27.963 IST [47493] user=nb_app,db=corebank,app=netbanking LOG:  process 47599 still waiting for ShareLock on transaction 999774 after 2116.935 ms
+2026-11-20 10:41:27.963 IST [47493] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 37.
+2026-11-20 10:41:27.963 IST [47493] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:41:33.086 IST [57507] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:41:33.086 IST [57507] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 45419 waits for ShareLock on transaction 997560; blocked by process 51877.
+2026-11-20 10:41:33.086 IST [57507] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:41:33.086 IST [57507] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:41:38.433 IST [53435] user=mb_app,db=corebank,app=mobile-bff LOG:  process 59895 still waiting for ShareLock on transaction 995948 after 2088.143 ms
+2026-11-20 10:41:38.433 IST [53435] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 27.
+2026-11-20 10:41:38.433 IST [53435] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:41:53.957 IST [47847] user=nb_app,db=corebank,app=netbanking LOG:  process 54832 still waiting for ShareLock on transaction 993059 after 1879.688 ms
+2026-11-20 10:41:53.957 IST [47847] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 25.
+2026-11-20 10:41:53.957 IST [47847] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:42:01.300 IST [49397] user=nb_app,db=corebank,app=netbanking LOG:  process 54809 still waiting for ShareLock on transaction 990897 after 2015.878 ms
+2026-11-20 10:42:01.300 IST [49397] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 15.
+2026-11-20 10:42:01.300 IST [49397] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:42:01.487 IST [59462] user=nb_app,db=corebank,app=netbanking LOG:  process 57155 still waiting for ShareLock on transaction 990663 after 2478.819 ms
+2026-11-20 10:42:01.487 IST [59462] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 34.
+2026-11-20 10:42:01.487 IST [59462] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:42:16.782 IST [41151] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56239 still waiting for ShareLock on transaction 996959 after 1983.683 ms
+2026-11-20 10:42:16.782 IST [41151] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 11.
+2026-11-20 10:42:16.782 IST [41151] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:42:18.331 IST [41729] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1754.228 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:42:24.655 IST [50715] user=mb_app,db=corebank,app=mobile-bff LOG:  process 49630 still waiting for ShareLock on transaction 990296 after 1335.496 ms
+2026-11-20 10:42:24.655 IST [50715] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 30.
+2026-11-20 10:42:24.655 IST [50715] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:42:35.820 IST [54570] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:42:35.820 IST [54570] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 42680 waits for ShareLock on transaction 996218; blocked by process 51877.
+2026-11-20 10:42:35.820 IST [54570] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:42:35.820 IST [54570] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:42:39.124 IST [44613] user=nb_app,db=corebank,app=netbanking LOG:  process 41274 still waiting for ShareLock on transaction 998022 after 1617.708 ms
+2026-11-20 10:42:39.124 IST [44613] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 30.
+2026-11-20 10:42:39.124 IST [44613] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:42:50.820 IST [57859] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:42:50.820 IST [57859] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 41842 waits for ShareLock on transaction 998284; blocked by process 51877.
+2026-11-20 10:42:50.820 IST [57859] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:42:50.820 IST [57859] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:42:53.301 IST [55197] user=mb_app,db=corebank,app=mobile-bff LOG:  process 45884 still waiting for ShareLock on transaction 993871 after 1221.911 ms
+2026-11-20 10:42:53.301 IST [55197] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 18.
+2026-11-20 10:42:53.301 IST [55197] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:43:07.939 IST [59679] user=mb_app,db=corebank,app=mobile-bff LOG:  process 45503 still waiting for ShareLock on transaction 994841 after 2259.314 ms
+2026-11-20 10:43:07.939 IST [59679] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 29.
+2026-11-20 10:43:07.939 IST [59679] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:10.297 IST [59728] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:43:10.297 IST [59728] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 53658 waits for ShareLock on transaction 999709; blocked by process 51877.
+2026-11-20 10:43:10.297 IST [59728] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:43:10.297 IST [59728] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:43:15.245 IST [48573] user=nb_app,db=corebank,app=netbanking LOG:  process 56982 still waiting for ShareLock on transaction 999853 after 2206.858 ms
+2026-11-20 10:43:15.245 IST [48573] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 21.
+2026-11-20 10:43:15.245 IST [48573] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:26.591 IST [46546] user=nb_app,db=corebank,app=netbanking LOG:  process 59883 still waiting for ShareLock on transaction 999605 after 1981.213 ms
+2026-11-20 10:43:26.591 IST [46546] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 18.
+2026-11-20 10:43:26.591 IST [46546] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:34.000 IST [52755] user=mb_app,db=corebank,app=mobile-bff LOG:  process 55140 still waiting for ShareLock on transaction 996841 after 1358.014 ms
+2026-11-20 10:43:34.000 IST [52755] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 38.
+2026-11-20 10:43:34.000 IST [52755] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1878 buffers (2.5%); write=25.311 s
+2026-11-20 10:43:36.116 IST [46809] user=nb_app,db=corebank,app=netbanking LOG:  process 49248 still waiting for ShareLock on transaction 991151 after 1477.406 ms
+2026-11-20 10:43:36.116 IST [46809] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 14.
+2026-11-20 10:43:36.116 IST [46809] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:39.559 IST [54385] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57673 still waiting for ShareLock on transaction 992892 after 2094.774 ms
+2026-11-20 10:43:39.559 IST [54385] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 11.
+2026-11-20 10:43:39.559 IST [54385] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:43:41.550 IST [41301] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:43:41.550 IST [41301] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 48712 waits for ShareLock on transaction 990081; blocked by process 51877.
+2026-11-20 10:43:41.550 IST [41301] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:43:41.550 IST [41301] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:44:04.073 IST [59596] user=mb_app,db=corebank,app=mobile-bff LOG:  process 52978 still waiting for ShareLock on transaction 996293 after 2885.533 ms
+2026-11-20 10:44:04.073 IST [59596] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 33.
+2026-11-20 10:44:04.073 IST [59596] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:44:04.197 IST [54538] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57055 still waiting for ShareLock on transaction 994061 after 1491.497 ms
+2026-11-20 10:44:04.197 IST [54538] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:44:04.197 IST [54538] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:44:17.818 IST [43718] user=nb_app,db=corebank,app=netbanking LOG:  process 40802 still waiting for ShareLock on transaction 996183 after 2392.623 ms
+2026-11-20 10:44:17.818 IST [43718] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 35.
+2026-11-20 10:44:17.818 IST [43718] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:44:24.037 IST [49615] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:44:24.037 IST [49615] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 52940 waits for ShareLock on transaction 996399; blocked by process 51877.
+2026-11-20 10:44:24.037 IST [49615] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:44:24.037 IST [49615] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:44:24.563 IST [49611] user=mb_app,db=corebank,app=mobile-bff LOG:  process 59449 still waiting for ShareLock on transaction 999297 after 1472.078 ms
+2026-11-20 10:44:24.563 IST [49611] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 26.
+2026-11-20 10:44:24.563 IST [49611] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:44:47.875 IST [53523] user=mb_app,db=corebank,app=mobile-bff LOG:  process 44635 still waiting for ShareLock on transaction 997397 after 2079.930 ms
+2026-11-20 10:44:47.875 IST [53523] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 7.
+2026-11-20 10:44:47.875 IST [53523] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:44:50.132 IST [50506] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:44:50.132 IST [50506] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 45910 waits for ShareLock on transaction 994191; blocked by process 51877.
+2026-11-20 10:44:50.132 IST [50506] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:44:50.132 IST [50506] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:44:53.167 IST [48389] user=mb_app,db=corebank,app=mobile-bff LOG:  process 53953 still waiting for ShareLock on transaction 991505 after 2411.158 ms
+2026-11-20 10:44:53.167 IST [48389] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 13.
+2026-11-20 10:44:53.167 IST [48389] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:45:14.615 IST [59615] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:45:14.615 IST [59615] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 51321 waits for ShareLock on transaction 992678; blocked by process 51877.
+2026-11-20 10:45:14.615 IST [59615] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:45:14.615 IST [59615] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:45:17.807 IST [54400] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2320.841 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:45:28.378 IST [54253] user=nb_app,db=corebank,app=netbanking LOG:  process 40691 still waiting for ShareLock on transaction 991513 after 2899.616 ms
+2026-11-20 10:45:28.378 IST [54253] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:45:28.378 IST [54253] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:45:31.974 IST [51993] user=mb_app,db=corebank,app=mobile-bff LOG:  process 56982 still waiting for ShareLock on transaction 996842 after 1739.463 ms
+2026-11-20 10:45:31.974 IST [51993] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 5.
+2026-11-20 10:45:31.974 IST [51993] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:45:39.995 IST [49028] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:45:39.995 IST [49028] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 41823 waits for ShareLock on transaction 998209; blocked by process 51877.
+2026-11-20 10:45:39.995 IST [49028] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:45:39.995 IST [49028] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:45:44.013 IST [46290] user=nb_app,db=corebank,app=netbanking LOG:  process 45345 still waiting for ShareLock on transaction 995890 after 2512.892 ms
+2026-11-20 10:45:44.013 IST [46290] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 28.
+2026-11-20 10:45:44.013 IST [46290] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:45:47.407 IST [52321] user=mb_app,db=corebank,app=mobile-bff LOG:  process 42894 still waiting for ShareLock on transaction 994500 after 1260.610 ms
+2026-11-20 10:45:47.407 IST [52321] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 4.
+2026-11-20 10:45:47.407 IST [52321] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:45:54.088 IST [53936] user=nb_app,db=corebank,app=netbanking LOG:  process 56323 still waiting for ShareLock on transaction 994692 after 2266.965 ms
+2026-11-20 10:45:54.088 IST [53936] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 33.
+2026-11-20 10:45:54.088 IST [53936] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:45:58.776 IST [45685] user=mb_app,db=corebank,app=mobile-bff LOG:  process 54716 still waiting for ShareLock on transaction 995215 after 1006.307 ms
+2026-11-20 10:45:58.776 IST [45685] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 29.
+2026-11-20 10:45:58.776 IST [45685] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:46:02.034 IST [55865] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:46:02.034 IST [55865] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 58242 waits for ShareLock on transaction 990572; blocked by process 51877.
+2026-11-20 10:46:02.034 IST [55865] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:46:02.034 IST [55865] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:46:04.135 IST [54337] user=mb_app,db=corebank,app=mobile-bff LOG:  process 46635 still waiting for ShareLock on transaction 999744 after 1410.150 ms
+2026-11-20 10:46:04.135 IST [54337] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 32.
+2026-11-20 10:46:04.135 IST [54337] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:46:13.260 IST [48461] user=mb_app,db=corebank,app=mobile-bff LOG:  process 55851 still waiting for ShareLock on transaction 990270 after 1667.625 ms
+2026-11-20 10:46:13.260 IST [48461] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 31.
+2026-11-20 10:46:13.260 IST [48461] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:46:15.259 IST [53900] user=mb_app,db=corebank,app=mobile-bff LOG:  process 47228 still waiting for ShareLock on transaction 993897 after 1883.851 ms
+2026-11-20 10:46:15.259 IST [53900] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 35.
+2026-11-20 10:46:15.259 IST [53900] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:46:17.519 IST [53280] user=mb_app,db=corebank,app=mobile-bff LOG:  process 49471 still waiting for ShareLock on transaction 993168 after 1394.017 ms
+2026-11-20 10:46:17.519 IST [53280] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 25.
+2026-11-20 10:46:17.519 IST [53280] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:46:28.203 IST [42682] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:46:28.203 IST [42682] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 57591 waits for ShareLock on transaction 997018; blocked by process 51877.
+2026-11-20 10:46:28.203 IST [42682] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:46:28.203 IST [42682] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:46:36.890 IST [47112] user=nb_app,db=corebank,app=netbanking LOG:  process 54619 still waiting for ShareLock on transaction 994855 after 2836.890 ms
+2026-11-20 10:46:36.890 IST [47112] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 12.
+2026-11-20 10:46:36.890 IST [47112] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:46:57.612 IST [46525] user=mb_app,db=corebank,app=mobile-bff LOG:  process 50061 still waiting for ShareLock on transaction 998495 after 2339.585 ms
+2026-11-20 10:46:57.612 IST [46525] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 6.
+2026-11-20 10:46:57.612 IST [46525] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:47:06.965 IST [43312] user=nb_app,db=corebank,app=netbanking LOG:  process 40146 still waiting for ShareLock on transaction 999488 after 1994.428 ms
+2026-11-20 10:47:06.965 IST [43312] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 36.
+2026-11-20 10:47:06.965 IST [43312] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:47:11.931 IST [58636] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:47:11.931 IST [58636] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 49490 waits for ShareLock on transaction 996754; blocked by process 51877.
+2026-11-20 10:47:11.931 IST [58636] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:47:11.931 IST [58636] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:47:14.533 IST [57086] user=mb_app,db=corebank,app=mobile-bff LOG:  process 55903 still waiting for ShareLock on transaction 993014 after 2203.388 ms
+2026-11-20 10:47:14.533 IST [57086] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 7.
+2026-11-20 10:47:14.533 IST [57086] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:47:19.068 IST [41263] user=nb_app,db=corebank,app=netbanking LOG:  process 59754 still waiting for ShareLock on transaction 997960 after 2433.774 ms
+2026-11-20 10:47:19.068 IST [41263] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 24.
+2026-11-20 10:47:19.068 IST [41263] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:47:30.444 IST [48144] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:47:30.444 IST [48144] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 44145 waits for ShareLock on transaction 996151; blocked by process 51877.
+2026-11-20 10:47:30.444 IST [48144] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:47:30.444 IST [48144] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:47:43.408 IST [45281] user=nb_app,db=corebank,app=netbanking LOG:  process 50081 still waiting for ShareLock on transaction 994711 after 2217.662 ms
+2026-11-20 10:47:43.408 IST [45281] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 6.
+2026-11-20 10:47:43.408 IST [45281] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:47:43.853 IST [57025] user=mb_app,db=corebank,app=mobile-bff LOG:  process 52222 still waiting for ShareLock on transaction 993229 after 1303.084 ms
+2026-11-20 10:47:43.853 IST [57025] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 26.
+2026-11-20 10:47:43.853 IST [57025] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:47:45.561 IST [42180] user=mb_app,db=corebank,app=mobile-bff LOG:  process 50091 still waiting for ShareLock on transaction 995683 after 1451.899 ms
+2026-11-20 10:47:45.561 IST [42180] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:47:45.561 IST [42180] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:48:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:48:22.897 IST [54591] user=nb_app,db=corebank,app=netbanking LOG:  process 41616 still waiting for ShareLock on transaction 990023 after 1794.010 ms
+2026-11-20 10:48:22.897 IST [54591] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 10.
+2026-11-20 10:48:22.897 IST [54591] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:48:22.990 IST [43783] user=mb_app,db=corebank,app=mobile-bff LOG:  process 44577 still waiting for ShareLock on transaction 994346 after 1765.551 ms
+2026-11-20 10:48:22.990 IST [43783] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 40.
+2026-11-20 10:48:22.990 IST [43783] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:48:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3936 buffers (3.9%); write=23.916 s
+2026-11-20 10:48:42.017 IST [55199] user=nb_app,db=corebank,app=netbanking LOG:  process 40733 still waiting for ShareLock on transaction 993590 after 1419.693 ms
+2026-11-20 10:48:42.017 IST [55199] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 16.
+2026-11-20 10:48:42.017 IST [55199] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:48:46.713 IST [53858] user=mb_app,db=corebank,app=mobile-bff LOG:  process 59033 still waiting for ShareLock on transaction 997914 after 1592.334 ms
+2026-11-20 10:48:46.713 IST [53858] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 23.
+2026-11-20 10:48:46.713 IST [53858] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:48:52.787 IST [53268] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:48:52.787 IST [53268] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 56019 waits for ShareLock on transaction 993376; blocked by process 51877.
+2026-11-20 10:48:52.787 IST [53268] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:48:52.787 IST [53268] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:48:53.176 IST [47142] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:48:53.176 IST [47142] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 58248 waits for ShareLock on transaction 991101; blocked by process 51877.
+2026-11-20 10:48:53.176 IST [47142] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:48:53.176 IST [47142] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:48:53.582 IST [40514] user=nb_app,db=corebank,app=netbanking LOG:  process 51005 still waiting for ShareLock on transaction 995029 after 1527.331 ms
+2026-11-20 10:48:53.582 IST [40514] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 25.
+2026-11-20 10:48:53.582 IST [40514] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:48:55.727 IST [46679] user=mb_app,db=corebank,app=mobile-bff LOG:  process 55046 still waiting for ShareLock on transaction 991374 after 2006.426 ms
+2026-11-20 10:48:55.727 IST [46679] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 36.
+2026-11-20 10:48:55.727 IST [46679] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:49:02.504 IST [50551] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:49:02.504 IST [50551] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 42997 waits for ShareLock on transaction 991076; blocked by process 51877.
+2026-11-20 10:49:02.504 IST [50551] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:49:02.504 IST [50551] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:49:05.220 IST [45246] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57212 still waiting for ShareLock on transaction 998017 after 1619.238 ms
+2026-11-20 10:49:05.220 IST [45246] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 32.
+2026-11-20 10:49:05.220 IST [45246] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:49:05.372 IST [48258] user=nb_app,db=corebank,app=netbanking LOG:  process 41991 still waiting for ShareLock on transaction 998917 after 1353.466 ms
+2026-11-20 10:49:05.372 IST [48258] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 7.
+2026-11-20 10:49:05.372 IST [48258] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:49:24.328 IST [45684] user=mb_app,db=corebank,app=mobile-bff LOG:  process 40092 still waiting for ShareLock on transaction 990253 after 1193.535 ms
+2026-11-20 10:49:24.328 IST [45684] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 25.
+2026-11-20 10:49:24.328 IST [45684] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:49:33.294 IST [40186] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:49:33.294 IST [40186] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 42852 waits for ShareLock on transaction 998592; blocked by process 51877.
+2026-11-20 10:49:33.294 IST [40186] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:49:33.294 IST [40186] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:49:40.585 IST [42802] user=nb_app,db=corebank,app=netbanking LOG:  process 48399 still waiting for ShareLock on transaction 995044 after 2867.736 ms
+2026-11-20 10:49:40.585 IST [42802] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 39.
+2026-11-20 10:49:40.585 IST [42802] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:49:51.622 IST [49639] user=mb_app,db=corebank,app=mobile-bff LOG:  process 42618 still waiting for ShareLock on transaction 994429 after 1578.551 ms
+2026-11-20 10:49:51.622 IST [49639] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 30.
+2026-11-20 10:49:51.622 IST [49639] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:49:57.905 IST [41563] user=nb_app,db=corebank,app=netbanking LOG:  process 53784 still waiting for ShareLock on transaction 992813 after 1882.163 ms
+2026-11-20 10:49:57.905 IST [41563] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 31.
+2026-11-20 10:49:57.905 IST [41563] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:50:10.265 IST [42389] user=mb_app,db=corebank,app=mobile-bff LOG:  process 43201 still waiting for ShareLock on transaction 996582 after 2113.083 ms
+2026-11-20 10:50:10.265 IST [42389] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 31.
+2026-11-20 10:50:10.265 IST [42389] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:50:12.481 IST [44619] user=mb_app,db=corebank,app=mobile-bff LOG:  process 47077 still waiting for ShareLock on transaction 993286 after 2055.222 ms
+2026-11-20 10:50:12.481 IST [44619] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 33.
+2026-11-20 10:50:12.481 IST [44619] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:50:24.344 IST [48020] user=nb_app,db=corebank,app=netbanking LOG:  process 59851 still waiting for ShareLock on transaction 992578 after 1443.658 ms
+2026-11-20 10:50:24.344 IST [48020] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 19.
+2026-11-20 10:50:24.344 IST [48020] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:50:29.810 IST [42140] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:50:29.810 IST [42140] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 56923 waits for ShareLock on transaction 994910; blocked by process 51877.
+2026-11-20 10:50:29.810 IST [42140] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:50:29.810 IST [42140] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:50:34.037 IST [54092] user=mb_app,db=corebank,app=mobile-bff LOG:  process 49681 still waiting for ShareLock on transaction 990313 after 1622.432 ms
+2026-11-20 10:50:34.037 IST [54092] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 12.
+2026-11-20 10:50:34.037 IST [54092] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:50:36.670 IST [46267] user=mb_app,db=corebank,app=mobile-bff LOG:  process 53716 still waiting for ShareLock on transaction 992073 after 1912.296 ms
+2026-11-20 10:50:36.670 IST [46267] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 15.
+2026-11-20 10:50:36.670 IST [46267] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:50:42.779 IST [58296] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:50:42.779 IST [58296] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 41103 waits for ShareLock on transaction 997467; blocked by process 51877.
+2026-11-20 10:50:42.779 IST [58296] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:50:42.779 IST [58296] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:50:44.968 IST [56989] user=nb_app,db=corebank,app=netbanking LOG:  process 46217 still waiting for ShareLock on transaction 996608 after 1970.583 ms
+2026-11-20 10:50:44.968 IST [56989] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 13.
+2026-11-20 10:50:44.968 IST [56989] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:51:01.706 IST [40462] user=nb_app,db=corebank,app=netbanking LOG:  process 57198 still waiting for ShareLock on transaction 992059 after 2140.454 ms
+2026-11-20 10:51:01.706 IST [40462] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 10.
+2026-11-20 10:51:01.706 IST [40462] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:51:03.764 IST [41006] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:51:03.764 IST [41006] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 40234 waits for ShareLock on transaction 995746; blocked by process 51877.
+2026-11-20 10:51:03.764 IST [41006] user=nb_app,db=corebank,app=netbanking Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:51:03.764 IST [41006] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:51:10.859 IST [53803] user=nb_app,db=corebank,app=netbanking LOG:  process 43979 still waiting for ShareLock on transaction 993382 after 2357.992 ms
+2026-11-20 10:51:10.859 IST [53803] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 14.
+2026-11-20 10:51:10.859 IST [53803] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:51:16.250 IST [59163] user=nb_app,db=corebank,app=netbanking LOG:  process 42667 still waiting for ShareLock on transaction 996614 after 2138.633 ms
+2026-11-20 10:51:16.250 IST [59163] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 27.
+2026-11-20 10:51:16.250 IST [59163] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:51:32.894 IST [49878] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1744.251 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:51:39.868 IST [59647] user=nb_app,db=corebank,app=netbanking LOG:  process 57976 still waiting for ShareLock on transaction 999625 after 2208.049 ms
+2026-11-20 10:51:39.868 IST [59647] user=nb_app,db=corebank,app=netbanking DETAIL:  Process holding the lock: 51877. Wait queue: 9.
+2026-11-20 10:51:39.868 IST [59647] user=nb_app,db=corebank,app=netbanking STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:51:39.909 IST [54358] user=mb_app,db=corebank,app=mobile-bff ERROR:  deadlock detected
+2026-11-20 10:51:39.909 IST [54358] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process 47615 waits for ShareLock on transaction 998888; blocked by process 51877.
+2026-11-20 10:51:39.909 IST [54358] user=mb_app,db=corebank,app=mobile-bff Process 51877 waits for ShareLock on transaction 998812; blocked by process 51877.
+2026-11-20 10:51:39.909 IST [54358] user=mb_app,db=corebank,app=mobile-bff HINT:  See server log for query details.
+2026-11-20 10:51:42.679 IST [52007] user=mb_app,db=corebank,app=mobile-bff LOG:  process 57725 still waiting for ShareLock on transaction 995555 after 1459.951 ms
+2026-11-20 10:51:42.679 IST [52007] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 27.
+2026-11-20 10:51:42.679 IST [52007] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:51:49.610 IST [52766] user=mb_app,db=corebank,app=mobile-bff LOG:  process 58056 still waiting for ShareLock on transaction 993249 after 1814.841 ms
+2026-11-20 10:51:49.610 IST [52766] user=mb_app,db=corebank,app=mobile-bff DETAIL:  Process holding the lock: 51877. Wait queue: 16.
+2026-11-20 10:51:49.610 IST [52766] user=mb_app,db=corebank,app=mobile-bff STATEMENT:  UPDATE accounts SET available_balance = available_balance - $1 WHERE account_id = $2
+2026-11-20 10:53:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:53:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3312 buffers (3.8%); write=23.745 s
+2026-11-20 10:55:36.729 IST [41487] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 10:55:36.729 IST [41487] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 40126 waits for ShareLock on transaction 969557.
+2026-11-20 10:55:36.729 IST [41487] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 10:55:38.313 IST [57491] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2124.808 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 10:56:03.895 IST [52794] user=nb_app,db=corebank,app=netbanking LOG:  duration: 11133.979 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 10:58:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 10:58:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3809 buffers (2.8%); write=25.584 s
+2026-11-20 10:59:24.540 IST [48590] user=nb_app,db=corebank,app=netbanking LOG:  duration: 12484.751 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 11:00:37.268 IST [54022] user=nb_app,db=corebank,app=netbanking LOG:  duration: 11939.341 ms  statement: SELECT count(*) FROM audit_log WHERE created_at > $1
+2026-11-20 11:01:01.910 IST [55732] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1178.139 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1

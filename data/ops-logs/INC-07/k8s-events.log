@@ -1,0 +1,8 @@
+2026-11-20T16:36:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-h53ce Container image already present on machine
+2026-11-20T16:43:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-r32p9 Container image already present on machine
+2026-11-20T16:44:50+05:30 Normal  UPDATE                 configmap/ingress-nginx-controller ConfigMap ingress-nginx/ingress-nginx-controller updated: limit-rps 50 -> 5, limit-burst-multiplier 5 -> 1
+2026-11-20T16:44:52+05:30 Normal  RELOAD                 pod/ingress-nginx-controller-6c9f7 NGINX reload triggered due to a change in configuration
+2026-11-20T16:50:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-g03f3 Container image already present on machine
+2026-11-20T16:57:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-r32p9 Container image already present on machine
+2026-11-20T16:59:40+05:30 Normal  UPDATE                 configmap/ingress-nginx-controller ConfigMap ingress-nginx/ingress-nginx-controller updated: limit-rps 5 -> 50 (revert)
+2026-11-20T17:04:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-g03f3 Container image already present on machine

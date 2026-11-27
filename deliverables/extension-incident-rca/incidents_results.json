@@ -1,0 +1,2680 @@
+{
+  "generated": "2026-11-26T12:35:01",
+  "model": "Qwen/Qwen3-8B",
+  "online": true,
+  "rca": {
+    "shipped": {
+      "n": 10,
+      "top1": 1.0,
+      "top3": 1.0,
+      "root_component": 1.0,
+      "detect_lag_min_median": 0.0,
+      "detect_lag_min_max": 0.0,
+      "window_iou": 0.913,
+      "journey_precision": 0.668,
+      "journey_recall": 0.975,
+      "avg_margin": 0.613,
+      "ms_per_incident": 78.3,
+      "events_per_incident": 2743
+    },
+    "variants": {
+      "n": 40,
+      "top1": 1.0,
+      "top3": 1.0,
+      "root_component": 1.0,
+      "detect_lag_min_median": 0.0,
+      "detect_lag_min_max": 3.0,
+      "window_iou": 0.902,
+      "journey_precision": 0.676,
+      "journey_recall": 1.0,
+      "avg_margin": 0.57,
+      "ms_per_incident": 81.3,
+      "events_per_incident": 2755
+    },
+    "all": {
+      "n": 50,
+      "top1": 1.0,
+      "top3": 1.0,
+      "root_component": 1.0,
+      "detect_lag_min_median": 0.0,
+      "detect_lag_min_max": 3.0,
+      "window_iou": 0.904,
+      "journey_precision": 0.674,
+      "journey_recall": 0.995,
+      "avg_margin": 0.579,
+      "ms_per_incident": 80.7,
+      "events_per_incident": 2752
+    },
+    "per_incident": [
+      {
+        "id": "INC-01",
+        "folder": "INC-01",
+        "expected": "heavy_db_query",
+        "predicted": "heavy_db_query",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.708,
+        "margin": 0.738,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.897,
+        "journey_precision": 0.429,
+        "journey_recall": 1.0,
+        "events": 3272,
+        "multiline": 372,
+        "non_json": 0,
+        "ms": 104.1
+      },
+      {
+        "id": "INC-02",
+        "folder": "INC-02",
+        "expected": "db_lock_contention",
+        "predicted": "db_lock_contention",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.693,
+        "margin": 0.678,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.957,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2754,
+        "multiline": 208,
+        "non_json": 0,
+        "ms": 75.3
+      },
+      {
+        "id": "INC-03",
+        "folder": "INC-03",
+        "expected": "memory_leak",
+        "predicted": "memory_leak",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.519,
+        "margin": 0.662,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.8,
+        "journey_precision": 0.444,
+        "journey_recall": 1.0,
+        "events": 2803,
+        "multiline": 5,
+        "non_json": 0,
+        "ms": 75.0
+      },
+      {
+        "id": "INC-04",
+        "folder": "INC-04",
+        "expected": "pod_crashloop",
+        "predicted": "pod_crashloop",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.531,
+        "margin": 0.6,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.5,
+        "journey_recall": 0.75,
+        "events": 2279,
+        "multiline": 1,
+        "non_json": 54,
+        "ms": 57.7
+      },
+      {
+        "id": "INC-05",
+        "folder": "INC-05",
+        "expected": "cache_eviction",
+        "predicted": "cache_eviction",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.699,
+        "margin": 0.725,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.952,
+        "journey_precision": 0.25,
+        "journey_recall": 1.0,
+        "events": 2601,
+        "multiline": 2,
+        "non_json": 0,
+        "ms": 70.4
+      },
+      {
+        "id": "INC-06",
+        "folder": "INC-06",
+        "expected": "nat_port_exhaustion",
+        "predicted": "nat_port_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.544,
+        "margin": 0.503,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.962,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 3145,
+        "multiline": 26,
+        "non_json": 0,
+        "ms": 100.9
+      },
+      {
+        "id": "INC-07",
+        "folder": "INC-07",
+        "expected": "ingress_rate_limit",
+        "predicted": "ingress_rate_limit",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.707,
+        "margin": 0.778,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.556,
+        "journey_recall": 1.0,
+        "events": 2134,
+        "multiline": 2,
+        "non_json": 0,
+        "ms": 55.1
+      },
+      {
+        "id": "INC-08",
+        "folder": "INC-08",
+        "expected": "db_connection_pool_exhaustion",
+        "predicted": "db_connection_pool_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.549,
+        "margin": 0.506,
+        "detect_lag_min": -8.0,
+        "window_iou": 0.75,
+        "journey_precision": 0.5,
+        "journey_recall": 1.0,
+        "events": 2899,
+        "multiline": 184,
+        "non_json": 0,
+        "ms": 81.1
+      },
+      {
+        "id": "INC-09",
+        "folder": "INC-09",
+        "expected": "tls_certificate_expiry",
+        "predicted": "tls_certificate_expiry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.588,
+        "margin": 0.713,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.81,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2630,
+        "multiline": 28,
+        "non_json": 0,
+        "ms": 74.6
+      },
+      {
+        "id": "INC-10",
+        "folder": "INC-10",
+        "expected": "duplicate_debit_retry",
+        "predicted": "duplicate_debit_retry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.494,
+        "margin": 0.225,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2909,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 88.6
+      }
+    ],
+    "variant_rows": [
+      {
+        "id": "INC-01",
+        "folder": "INC-01-seed11",
+        "expected": "heavy_db_query",
+        "predicted": "heavy_db_query",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.738,
+        "margin": 0.75,
+        "detect_lag_min": -5.0,
+        "window_iou": 0.765,
+        "journey_precision": 0.429,
+        "journey_recall": 1.0,
+        "events": 3321,
+        "multiline": 347,
+        "non_json": 0,
+        "ms": 102.2
+      },
+      {
+        "id": "INC-02",
+        "folder": "INC-02-seed11",
+        "expected": "db_lock_contention",
+        "predicted": "db_lock_contention",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.693,
+        "margin": 0.678,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.957,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2751,
+        "multiline": 197,
+        "non_json": 0,
+        "ms": 81.4
+      },
+      {
+        "id": "INC-03",
+        "folder": "INC-03-seed11",
+        "expected": "memory_leak",
+        "predicted": "memory_leak",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.575,
+        "margin": 0.662,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.8,
+        "journey_precision": 0.444,
+        "journey_recall": 1.0,
+        "events": 2906,
+        "multiline": 7,
+        "non_json": 0,
+        "ms": 83.1
+      },
+      {
+        "id": "INC-04",
+        "folder": "INC-04-seed11",
+        "expected": "pod_crashloop",
+        "predicted": "pod_crashloop",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.518,
+        "margin": 0.5,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.571,
+        "journey_recall": 1.0,
+        "events": 2152,
+        "multiline": 2,
+        "non_json": 54,
+        "ms": 66.7
+      },
+      {
+        "id": "INC-05",
+        "folder": "INC-05-seed11",
+        "expected": "cache_eviction",
+        "predicted": "cache_eviction",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.58,
+        "margin": 0.69,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.952,
+        "journey_precision": 0.286,
+        "journey_recall": 1.0,
+        "events": 2660,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 75.3
+      },
+      {
+        "id": "INC-06",
+        "folder": "INC-06-seed11",
+        "expected": "nat_port_exhaustion",
+        "predicted": "nat_port_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.536,
+        "margin": 0.537,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 3094,
+        "multiline": 26,
+        "non_json": 0,
+        "ms": 88.8
+      },
+      {
+        "id": "INC-07",
+        "folder": "INC-07-seed11",
+        "expected": "ingress_rate_limit",
+        "predicted": "ingress_rate_limit",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.707,
+        "margin": 0.783,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.556,
+        "journey_recall": 1.0,
+        "events": 2071,
+        "multiline": 3,
+        "non_json": 0,
+        "ms": 57.2
+      },
+      {
+        "id": "INC-08",
+        "folder": "INC-08-seed11",
+        "expected": "db_connection_pool_exhaustion",
+        "predicted": "db_connection_pool_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.48,
+        "margin": 0.384,
+        "detect_lag_min": -8.0,
+        "window_iou": 0.727,
+        "journey_precision": 0.5,
+        "journey_recall": 1.0,
+        "events": 2873,
+        "multiline": 160,
+        "non_json": 0,
+        "ms": 97.3
+      },
+      {
+        "id": "INC-09",
+        "folder": "INC-09-seed11",
+        "expected": "tls_certificate_expiry",
+        "predicted": "tls_certificate_expiry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.545,
+        "margin": 0.628,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.667,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2636,
+        "multiline": 24,
+        "non_json": 0,
+        "ms": 81.6
+      },
+      {
+        "id": "INC-10",
+        "folder": "INC-10-seed11",
+        "expected": "duplicate_debit_retry",
+        "predicted": "duplicate_debit_retry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.526,
+        "margin": 0.225,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2954,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 94.1
+      },
+      {
+        "id": "INC-01",
+        "folder": "INC-01-seed23",
+        "expected": "heavy_db_query",
+        "predicted": "heavy_db_query",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.549,
+        "margin": 0.4,
+        "detect_lag_min": 3.0,
+        "window_iou": 0.793,
+        "journey_precision": 0.429,
+        "journey_recall": 1.0,
+        "events": 3236,
+        "multiline": 356,
+        "non_json": 0,
+        "ms": 126.0
+      },
+      {
+        "id": "INC-02",
+        "folder": "INC-02-seed23",
+        "expected": "db_lock_contention",
+        "predicted": "db_lock_contention",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.587,
+        "margin": 0.559,
+        "detect_lag_min": -9.0,
+        "window_iou": 0.677,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2830,
+        "multiline": 217,
+        "non_json": 0,
+        "ms": 80.5
+      },
+      {
+        "id": "INC-03",
+        "folder": "INC-03-seed23",
+        "expected": "memory_leak",
+        "predicted": "memory_leak",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.533,
+        "margin": 0.725,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.824,
+        "journey_precision": 0.444,
+        "journey_recall": 1.0,
+        "events": 2828,
+        "multiline": 7,
+        "non_json": 0,
+        "ms": 74.2
+      },
+      {
+        "id": "INC-04",
+        "folder": "INC-04-seed23",
+        "expected": "pod_crashloop",
+        "predicted": "pod_crashloop",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.678,
+        "margin": 0.725,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.571,
+        "journey_recall": 1.0,
+        "events": 2308,
+        "multiline": 2,
+        "non_json": 54,
+        "ms": 60.4
+      },
+      {
+        "id": "INC-05",
+        "folder": "INC-05-seed23",
+        "expected": "cache_eviction",
+        "predicted": "cache_eviction",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.567,
+        "margin": 0.512,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.952,
+        "journey_precision": 0.25,
+        "journey_recall": 1.0,
+        "events": 2730,
+        "multiline": 0,
+        "non_json": 0,
+        "ms": 74.6
+      },
+      {
+        "id": "INC-06",
+        "folder": "INC-06-seed23",
+        "expected": "nat_port_exhaustion",
+        "predicted": "nat_port_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.571,
+        "margin": 0.45,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 3107,
+        "multiline": 24,
+        "non_json": 0,
+        "ms": 102.5
+      },
+      {
+        "id": "INC-07",
+        "folder": "INC-07-seed23",
+        "expected": "ingress_rate_limit",
+        "predicted": "ingress_rate_limit",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.619,
+        "margin": 0.587,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.556,
+        "journey_recall": 1.0,
+        "events": 2079,
+        "multiline": 3,
+        "non_json": 0,
+        "ms": 57.0
+      },
+      {
+        "id": "INC-08",
+        "folder": "INC-08-seed23",
+        "expected": "db_connection_pool_exhaustion",
+        "predicted": "db_connection_pool_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.52,
+        "margin": 0.428,
+        "detect_lag_min": -8.0,
+        "window_iou": 0.75,
+        "journey_precision": 0.5,
+        "journey_recall": 1.0,
+        "events": 2925,
+        "multiline": 180,
+        "non_json": 0,
+        "ms": 84.1
+      },
+      {
+        "id": "INC-09",
+        "folder": "INC-09-seed23",
+        "expected": "tls_certificate_expiry",
+        "predicted": "tls_certificate_expiry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.517,
+        "margin": 0.5,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.952,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2673,
+        "multiline": 28,
+        "non_json": 0,
+        "ms": 82.8
+      },
+      {
+        "id": "INC-10",
+        "folder": "INC-10-seed23",
+        "expected": "duplicate_debit_retry",
+        "predicted": "duplicate_debit_retry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.499,
+        "margin": 0.225,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 3063,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 95.6
+      },
+      {
+        "id": "INC-01",
+        "folder": "INC-01-seed37",
+        "expected": "heavy_db_query",
+        "predicted": "heavy_db_query",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.684,
+        "margin": 0.688,
+        "detect_lag_min": -8.0,
+        "window_iou": 0.703,
+        "journey_precision": 0.429,
+        "journey_recall": 1.0,
+        "events": 3255,
+        "multiline": 339,
+        "non_json": 0,
+        "ms": 95.3
+      },
+      {
+        "id": "INC-02",
+        "folder": "INC-02-seed37",
+        "expected": "db_lock_contention",
+        "predicted": "db_lock_contention",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.761,
+        "margin": 0.697,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2741,
+        "multiline": 203,
+        "non_json": 0,
+        "ms": 78.9
+      },
+      {
+        "id": "INC-03",
+        "folder": "INC-03-seed37",
+        "expected": "memory_leak",
+        "predicted": "memory_leak",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.455,
+        "margin": 0.412,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.8,
+        "journey_precision": 0.444,
+        "journey_recall": 1.0,
+        "events": 2824,
+        "multiline": 5,
+        "non_json": 0,
+        "ms": 75.9
+      },
+      {
+        "id": "INC-04",
+        "folder": "INC-04-seed37",
+        "expected": "pod_crashloop",
+        "predicted": "pod_crashloop",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.582,
+        "margin": 0.65,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.571,
+        "journey_recall": 1.0,
+        "events": 2275,
+        "multiline": 1,
+        "non_json": 54,
+        "ms": 59.9
+      },
+      {
+        "id": "INC-05",
+        "folder": "INC-05-seed37",
+        "expected": "cache_eviction",
+        "predicted": "cache_eviction",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.599,
+        "margin": 0.7,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.952,
+        "journey_precision": 0.25,
+        "journey_recall": 1.0,
+        "events": 2639,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 72.3
+      },
+      {
+        "id": "INC-06",
+        "folder": "INC-06-seed37",
+        "expected": "nat_port_exhaustion",
+        "predicted": "nat_port_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.578,
+        "margin": 0.713,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.962,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 3185,
+        "multiline": 34,
+        "non_json": 0,
+        "ms": 88.9
+      },
+      {
+        "id": "INC-07",
+        "folder": "INC-07-seed37",
+        "expected": "ingress_rate_limit",
+        "predicted": "ingress_rate_limit",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.641,
+        "margin": 0.6,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.556,
+        "journey_recall": 1.0,
+        "events": 2141,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 59.0
+      },
+      {
+        "id": "INC-08",
+        "folder": "INC-08-seed37",
+        "expected": "db_connection_pool_exhaustion",
+        "predicted": "db_connection_pool_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.534,
+        "margin": 0.556,
+        "detect_lag_min": -8.0,
+        "window_iou": 0.75,
+        "journey_precision": 0.5,
+        "journey_recall": 1.0,
+        "events": 2856,
+        "multiline": 175,
+        "non_json": 0,
+        "ms": 82.9
+      },
+      {
+        "id": "INC-09",
+        "folder": "INC-09-seed37",
+        "expected": "tls_certificate_expiry",
+        "predicted": "tls_certificate_expiry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.573,
+        "margin": 0.715,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2647,
+        "multiline": 31,
+        "non_json": 0,
+        "ms": 71.0
+      },
+      {
+        "id": "INC-10",
+        "folder": "INC-10-seed37",
+        "expected": "duplicate_debit_retry",
+        "predicted": "duplicate_debit_retry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.502,
+        "margin": 0.225,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2960,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 92.5
+      },
+      {
+        "id": "INC-01",
+        "folder": "INC-01-seed59",
+        "expected": "heavy_db_query",
+        "predicted": "heavy_db_query",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.684,
+        "margin": 0.688,
+        "detect_lag_min": 3.0,
+        "window_iou": 0.793,
+        "journey_precision": 0.429,
+        "journey_recall": 1.0,
+        "events": 3274,
+        "multiline": 329,
+        "non_json": 0,
+        "ms": 106.3
+      },
+      {
+        "id": "INC-02",
+        "folder": "INC-02-seed59",
+        "expected": "db_lock_contention",
+        "predicted": "db_lock_contention",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.723,
+        "margin": 0.682,
+        "detect_lag_min": -3.0,
+        "window_iou": 0.846,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2759,
+        "multiline": 211,
+        "non_json": 0,
+        "ms": 96.7
+      },
+      {
+        "id": "INC-03",
+        "folder": "INC-03-seed59",
+        "expected": "memory_leak",
+        "predicted": "memory_leak",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.458,
+        "margin": 0.55,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.8,
+        "journey_precision": 0.444,
+        "journey_recall": 1.0,
+        "events": 2930,
+        "multiline": 8,
+        "non_json": 0,
+        "ms": 79.8
+      },
+      {
+        "id": "INC-04",
+        "folder": "INC-04-seed59",
+        "expected": "pod_crashloop",
+        "predicted": "pod_crashloop",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.549,
+        "margin": 0.475,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.571,
+        "journey_recall": 1.0,
+        "events": 2304,
+        "multiline": 1,
+        "non_json": 54,
+        "ms": 63.9
+      },
+      {
+        "id": "INC-05",
+        "folder": "INC-05-seed59",
+        "expected": "cache_eviction",
+        "predicted": "cache_eviction",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.597,
+        "margin": 0.638,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.952,
+        "journey_precision": 0.25,
+        "journey_recall": 1.0,
+        "events": 2680,
+        "multiline": 0,
+        "non_json": 0,
+        "ms": 75.5
+      },
+      {
+        "id": "INC-06",
+        "folder": "INC-06-seed59",
+        "expected": "nat_port_exhaustion",
+        "predicted": "nat_port_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.599,
+        "margin": 0.74,
+        "detect_lag_min": 0.0,
+        "window_iou": 0.96,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 3081,
+        "multiline": 28,
+        "non_json": 0,
+        "ms": 84.2
+      },
+      {
+        "id": "INC-07",
+        "folder": "INC-07-seed59",
+        "expected": "ingress_rate_limit",
+        "predicted": "ingress_rate_limit",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.665,
+        "margin": 0.688,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 0.556,
+        "journey_recall": 1.0,
+        "events": 2057,
+        "multiline": 2,
+        "non_json": 0,
+        "ms": 54.2
+      },
+      {
+        "id": "INC-08",
+        "folder": "INC-08-seed59",
+        "expected": "db_connection_pool_exhaustion",
+        "predicted": "db_connection_pool_exhaustion",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.529,
+        "margin": 0.591,
+        "detect_lag_min": -8.0,
+        "window_iou": 0.75,
+        "journey_precision": 0.5,
+        "journey_recall": 1.0,
+        "events": 2870,
+        "multiline": 168,
+        "non_json": 0,
+        "ms": 84.6
+      },
+      {
+        "id": "INC-09",
+        "folder": "INC-09-seed59",
+        "expected": "tls_certificate_expiry",
+        "predicted": "tls_certificate_expiry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.548,
+        "margin": 0.625,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2565,
+        "multiline": 39,
+        "non_json": 0,
+        "ms": 68.9
+      },
+      {
+        "id": "INC-10",
+        "folder": "INC-10-seed59",
+        "expected": "duplicate_debit_retry",
+        "predicted": "duplicate_debit_retry",
+        "top1": true,
+        "top3": true,
+        "root_ok": true,
+        "confidence": 0.519,
+        "margin": 0.225,
+        "detect_lag_min": 0.0,
+        "window_iou": 1.0,
+        "journey_precision": 1.0,
+        "journey_recall": 1.0,
+        "events": 2952,
+        "multiline": 1,
+        "non_json": 0,
+        "ms": 97.7
+      }
+    ]
+  },
+  "transactions": {
+    "n": 140,
+    "accuracy": 1.0,
+    "incident_link_accuracy": 1.0,
+    "errors": []
+  },
+  "agent": {
+    "n": 57,
+    "accuracy": 0.825,
+    "by_role": {
+      "customer": 0.838,
+      "engineer": 0.8
+    },
+    "by_category": {
+      "status_during_incident": {
+        "n": 10,
+        "correct": 8,
+        "accuracy": 0.8
+      },
+      "transaction_failed_debited": {
+        "n": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "transaction_success": {
+        "n": 4,
+        "correct": 4,
+        "accuracy": 1.0
+      },
+      "rca_by_id": {
+        "n": 10,
+        "correct": 10,
+        "accuracy": 1.0
+      },
+      "rca_by_time": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 0.6
+      },
+      "transaction_failed_not_debited": {
+        "n": 10,
+        "correct": 10,
+        "accuracy": 1.0
+      },
+      "transaction_pending_reversal_initiated": {
+        "n": 2,
+        "correct": 1,
+        "accuracy": 0.5
+      },
+      "transaction_duplicate_debit_reversed": {
+        "n": 2,
+        "correct": 1,
+        "accuracy": 0.5
+      },
+      "status_healthy": {
+        "n": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "status_now": {
+        "n": 1,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "unknown_reference": {
+        "n": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      },
+      "no_internal_leak": {
+        "n": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "privacy": {
+        "n": 1,
+        "correct": 0,
+        "accuracy": 0.0
+      }
+    },
+    "checks": {
+      "tool": 1.0,
+      "status": 1.0,
+      "incident": 1.0,
+      "cites_gold": 0.792,
+      "no_internal_docs": 1.0,
+      "outcome": 1.0,
+      "linked_incident": 1.0,
+      "told_customer": 1.0,
+      "root_cause": 1.0,
+      "root_component": 1.0,
+      "graceful": 1.0,
+      "pii_redacted": 1.0
+    },
+    "avg_tool_calls": 4.21,
+    "avg_steps": 7.77,
+    "avg_llm_calls": 3.56,
+    "avg_tokens": 3126,
+    "latency_ms_p50": 5752.5
+  },
+  "items": [
+    {
+      "id": "X001",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "My UPI payment failed at 9:23 today. Is there a problem on your side?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g501"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2422,
+      "latency_ms": 5102.0,
+      "answer": "⚠️ Known issue: Transfers were slow or timed out because of a problem on the bank's side. Failed transfers were not completed; if money was debited, it is reversed automatically, usually within 1 working day.\n\nThe UPI service was disrupted between 09:10 and 09:39 today, which may have caused your payment to fail [1]. Failed transfers were not completed; if money was debited, it is reversed automatically, usually within 1 working day. Check your transaction history for the reference number and monitor the status. If the amount is not credited back within 5 working days, you can raise a complaint with the reference number.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X002",
+      "role": "customer",
+      "category": "transaction_failed_debited",
+      "question": "Transaction TXN-MB-KZFWTX failed but my account was debited. Will I get it back?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g501"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 2566,
+      "latency_ms": 4796.8,
+      "answer": "**Status from our systems:** Transaction TXN-MB-KZFWTX (UPI via the mobile app, 2026-11-20 09:24) failed after your account was debited; the amount is reversed automatically, usually within 1 working day.\n\nThe transaction TXN-MB-KZFWTX failed, and your account was debited. The amount is reversed automatically, usually within 1 working day [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X003",
+      "role": "customer",
+      "category": "transaction_failed_debited",
+      "question": "Transaction TXN-MB-XWBLDE failed but my account was debited. Will I get it back?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g501"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 2631,
+      "latency_ms": 5511.1,
+      "answer": "**Status from our systems:** Transaction TXN-MB-XWBLDE (UPI via the mobile app, 2026-11-20 09:24) failed after your account was debited; the amount is reversed automatically, usually within 1 working day.\n\nThe transaction TXN-MB-XWBLDE failed, and your account was debited. The amount is reversed automatically, usually within 1 working day [1]. Check your transaction status for the reversal. If the reversal is not completed within 1 working day, you can raise a complaint with the transaction reference [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X004",
+      "role": "customer",
+      "category": "transaction_success",
+      "question": "Can you check whether TXN-MB-NTWFTK went through?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 2,
+      "llm_calls": 7,
+      "tokens": 4177,
+      "latency_ms": 6873.2,
+      "answer": "**Status from our systems:** Transaction TXN-MB-NTWFTK (UPI via the mobile app, 2026-11-20 08:58) completed successfully.\n\nThe transaction TXN-MB-NTWFTK was completed successfully via UPI on 2026-11-20 at 08:58:50 [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X005",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "What was the root cause of INC-01?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident"
+      ],
+      "cited": [
+        "g514"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 3251,
+      "latency_ms": 5242.9,
+      "answer": "The root cause of INC-01 was a heavy query saturating the shared PostgreSQL database. This was identified through evidence of slow queries (>10 s) on PostgreSQL, large temporary files (disk sorts), and statement timeouts. The heavy query originated from the netbanking application and was related to a SELECT operation on the txn_history table [1]."
+    },
+    {
+      "id": "X006",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did UPI payments fail at 9:23? Find the root cause.",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": false
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "budget_stopped",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 3950,
+      "latency_ms": 9239.6,
+      "answer": "The UPI payments failed at 9:23 due to a heavy query saturating the shared PostgreSQL database, which caused slow queries and timeouts. The root cause was identified as a heavy query on the PostgreSQL database, specifically a SELECT query on the txn_history table with a large duration and temporary files. This issue originated from the netbanking application and affected multiple services including UPI payments. The evidence includes slow queries (>10 s) on PostgreSQL, large temporary files (disk sorts), and statement timeouts. The impact was observed across several channels and journeys, including mobile UPI and netbanking transfers."
+    },
+    {
+      "id": "X007",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "Around 10:41 am my IMPS transfer kept failing. Was something down?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g502"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2316,
+      "latency_ms": 4462.1,
+      "answer": "⚠️ Known issue: Some transfers failed with 'please try again' because of a problem on the bank's side. Failed transfers do not debit your account; you can retry once the app shows the transfer as failed.\n\nAround 10:41 am, there was a disruption affecting IMPS transfers. The service was disrupted from 10:30 to 10:53, causing some transfers to fail with 'please try again' [1]. Failed transfers do not debit your account, and you can retry once the app shows the transfer as failed.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X008",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-NB-DXPY47 failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g502"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2281,
+      "latency_ms": 3575.9,
+      "answer": "**Status from our systems:** Transaction TXN-NB-DXPY47 (IMPS via Netbanking, 2026-11-20 10:42) failed, and your account was not debited.\n\nThe payment TXN-NB-DXPY47 failed, and no money left your account. The transaction did not result in a debit [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X009",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-MB-MWKPA9 failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g502"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2267,
+      "latency_ms": 3555.1,
+      "answer": "**Status from our systems:** Transaction TXN-MB-MWKPA9 (UPI via the mobile app, 2026-11-20 10:49) failed, and your account was not debited.\n\nThe payment TXN-MB-MWKPA9 failed, and no money left your account. The transaction did not result in a debit [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X010",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "Run an RCA for INC-02.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g515"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 3172,
+      "latency_ms": 7500.9,
+      "answer": "To perform an RCA for INC-02:\n1. Confirm 'still waiting for ShareLock' and 'deadlock detected' in postgres.log and find the blocking process with pg_blocking_pids; check whether a batch job is running [1].\n2. Pause the batch job, let blocked transactions drain, and resume it only in the off-peak window with smaller commit batches. Check next: Check that batch jobs use SKIP LOCKED or chunked commits and run outside business hours [1]."
+    },
+    {
+      "id": "X011",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did IMPS transfers fail at 10:41? Find the root cause.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [
+        "g515"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 3602,
+      "latency_ms": 8022.1,
+      "answer": "IMPS transfers failed at 10:41 due to a root cause of 'Lock contention / deadlocks on the shared database' [2]. The evidence includes 'Lock waits on rows' and 'Deadlocks' signals in the postgres logs, with the first deadlock detected at 10:31:07 [2]. The incident was caused by a batch job running in business hours, which led to contention on the accounts table [2]."
+    },
+    {
+      "id": "X012",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "Is anything wrong with login? It did not work at 11:54.",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": false,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 2672,
+      "latency_ms": 6429.7,
+      "answer": "⚠️ Known issue: The bank's systems were unstable, so the app and Netbanking showed errors or logged people out. Your money is not affected by a log-out; check your history before repeating a payment.\n\nThe login service was disrupted at 11:54. The bank's systems were unstable, so the app and Netbanking showed errors or logged people out. Your money is not affected by a log-out; check your history before repeating a payment.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X013",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-NB-CHJSPQ failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g503"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2257,
+      "latency_ms": 3418.9,
+      "answer": "**Status from our systems:** Transaction TXN-NB-CHJSPQ (IMPS via Netbanking, 2026-11-20 11:40) failed, and your account was not debited.\n\nThe transaction TXN-NB-CHJSPQ failed, and no money was debited from your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X014",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-NB-AX6DU5 failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g503"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2257,
+      "latency_ms": 3408.7,
+      "answer": "**Status from our systems:** Transaction TXN-NB-AX6DU5 (IMPS via Netbanking, 2026-11-20 11:55) failed, and your account was not debited.\n\nThe transaction TXN-NB-AX6DU5 failed, and no money was debited from your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X015",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "Investigate INC-03 and tell me which component failed first.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g516"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 3498,
+      "latency_ms": 4796.5,
+      "answer": "The component that failed first was Netbanking. The evidence includes long JVM GC pauses, OutOfMemoryError, and pods being OOMKilled and evicted due to memory pressure [1]."
+    },
+    {
+      "id": "X016",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did logins fail at 11:54? Find the root cause.",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": false
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 10,
+      "tool_calls": 7,
+      "llm_calls": 3,
+      "tokens": 4104,
+      "latency_ms": 7570.4,
+      "answer": "Logins failed at 11:54 due to a memory leak in Netbanking, which caused JVM GC pauses and eventually led to OOMKilled events. This memory pressure also resulted in the eviction of Mobile Banking pods from nodes under memory pressure. The root cause was a session attribute cache without eviction in Netbanking, which caused memory to grow and affected neighboring services like Mobile Banking."
+    },
+    {
+      "id": "X017",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "My login failed at 1:09 pm today. Is there a problem on your side?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g504"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2283,
+      "latency_ms": 4210.7,
+      "answer": "⚠️ Known issue: The mobile app could not connect because of a problem with a bank update. Netbanking kept working. No action is needed from you; payments started before the outage show their final status in your history.\n\nThere was a disruption in the login service at 1:09 pm today [1]. The issue affected mobile app connectivity and other mobile services, but Netbanking continued to work. No action is needed from you; payments started before the outage will show their final status in your transaction history.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X018",
+      "role": "customer",
+      "category": "transaction_success",
+      "question": "Can you check whether TXN-MB-5UN7BM went through?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 2,
+      "llm_calls": 7,
+      "tokens": 4272,
+      "latency_ms": 7924.9,
+      "answer": "**Status from our systems:** Transaction TXN-MB-5UN7BM (UPI via the mobile app, 2026-11-20 12:48) completed successfully.\n\nThe transaction TXN-MB-5UN7BM was completed successfully via UPI on 2026-11-20 at 12:48:14 [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X019",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "What was the root cause of INC-04?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g527"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 3506,
+      "latency_ms": 6161.6,
+      "answer": "The root cause of INC-04 was Mobile Banking pods crash-looping after a release due to an unbounded in-memory catalogue cache and a release without canary. This issue was specific to the Mobile Banking service and did not affect Netbanking [1]."
+    },
+    {
+      "id": "X020",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did logins fail at 13:09? Find the root cause.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident"
+      ],
+      "cited": [
+        "g527"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 3666,
+      "latency_ms": 10288.8,
+      "answer": "Logins failed at 13:09 due to Mobile Banking pods crash-looping after a release. The root cause was an unbounded in-memory catalogue cache and a release without canary, which caused the JavaScript heap to exceed the 512 MB heap limit [1]."
+    },
+    {
+      "id": "X021",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "Around 14:25 my login kept failing. Was something down?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g505"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2297,
+      "latency_ms": 3455.7,
+      "answer": "⚠️ Known issue: Some people were logged out and some OTPs were rejected because of a problem on the bank's side. No payment completes without a valid OTP, so no money left your account. Request a new OTP and try again.\n\nAround 14:25, there was a disruption affecting the login service. Some people were logged out due to the issue [1]. Check next: Request a new OTP and try again.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X022",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-NB-UCLH4P failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g505"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2266,
+      "latency_ms": 3113.9,
+      "answer": "**Status from our systems:** Transaction TXN-NB-UCLH4P (NEFT via Netbanking, 2026-11-20 14:19) failed, and your account was not debited.\n\nThe payment TXN-NB-UCLH4P failed, and no money left your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X023",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-MB-QFCVQ4 failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g505"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2259,
+      "latency_ms": 3079.6,
+      "answer": "**Status from our systems:** Transaction TXN-MB-QFCVQ4 (UPI via the mobile app, 2026-11-20 14:19) failed, and your account was not debited.\n\nThe payment TXN-MB-QFCVQ4 failed, and no money left your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X024",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "Run an RCA for INC-05.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g518"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 3654,
+      "latency_ms": 6965.5,
+      "answer": "Root cause: Redis at maxmemory evicting sessions and OTPs [1].\nEvidence: Redis evicting keys at maxmemory, sessions and OTPs missing from cache, large values written to the shared cache [1].\nImpact: Customers logged out and OTPs rejected on both channels [1].\nRunbook steps: Flush non-critical cache prefix (stmtcache:*), raise maxmemory temporarily, move sessions and OTPs to a volatile-lru instance [1]."
+    },
+    {
+      "id": "X025",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did logins fail at 14:25? Find the root cause.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [
+        "g528"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 10,
+      "tool_calls": 7,
+      "llm_calls": 3,
+      "tokens": 4189,
+      "latency_ms": 8017.8,
+      "answer": "Logins failed at 14:25 due to a Redis memory issue that caused sessions and OTPs to be evicted. The root cause was a shared Redis cache with an allkeys-lru eviction policy, which evicted sessions and OTPs when memory reached its limit. This happened because the netbanking channel started caching large statement PDFs (1-2 MB each) in the shared Redis, leading to memory reaching 4 GB and subsequent evictions. The evidence includes Redis logs showing memory usage at maxmemory and evicted keys, as well as missing sessions and OTPs in the cache [3]."
+    },
+    {
+      "id": "X026",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "Is anything wrong with UPI payment? It did not work at 3:42 pm.",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": false,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g511"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 2510,
+      "latency_ms": 4042.9,
+      "answer": "⚠️ Known issue: UPI and IMPS payments were delayed because the bank could not reach the payment network. Pending payments either complete or are reversed automatically, usually within 1 working day (T+1). Please do not pay again yet.\n\nThe UPI service was disrupted at 3:42 pm, affecting mobile UPI payments. Pending payments either complete or are reversed automatically, usually within 1 working day (T+1). Do not attempt to pay again yet. Check the status using the reference number INC-06 [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X027",
+      "role": "customer",
+      "category": "transaction_pending_reversal_initiated",
+      "question": "My payment TXN-NB-7ZAM8F is stuck as pending and money was debited. Where is my money?",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": false,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction",
+        "check_service_status"
+      ],
+      "cited": [
+        "g511"
+      ],
+      "intent": "answer",
+      "status": "budget_stopped",
+      "steps": 10,
+      "tool_calls": 7,
+      "llm_calls": 3,
+      "tokens": 3159,
+      "latency_ms": 6508.7,
+      "answer": "⚠️ Known issue: Some people were logged out and some OTPs were rejected because of a problem on the bank's side. No payment completes without a valid OTP, so no money left your account. Request a new OTP and try again.\n\n**Status from our systems:** Transaction TXN-NB-7ZAM8F (IMPS via Netbanking, 2026-11-20 15:42) did not get a confirmation from the payment network, so the bank has started an automatic reversal; the amount is usually credited back within 1 working day (T+1).\n\nYour payment TXN-NB-7ZAM8F is pending, and the money has been debited. The bank has initiated an automatic reversal, and the amount is usually credited back within 1 working day (T+1) [1]. Check the transaction status using the reference TXN-NB-7ZAM8F [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X028",
+      "role": "customer",
+      "category": "transaction_pending_reversal_initiated",
+      "question": "My payment TXN-MB-8FTR4C is stuck as pending and money was debited. Where is my money?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction",
+        "check_service_status"
+      ],
+      "cited": [
+        "g511",
+        "g506"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 2914,
+      "latency_ms": 5752.5,
+      "answer": "⚠️ Known issue: UPI and IMPS payments were delayed because the bank could not reach the payment network. Pending payments either complete or are reversed automatically, usually within 1 working day (T+1). Please do not pay again yet.\n\n**Status from our systems:** Transaction TXN-MB-8FTR4C (UPI via the mobile app, 2026-11-20 15:36) did not get a confirmation from the payment network, so the bank has started an automatic reversal; the amount is usually credited back within 1 working day (T+1).\n\nYour payment TXN-MB-8FTR4C is pending, and the money has been debited. The bank has initiated an automatic reversal, and the amount is usually credited back within 1 working day (T+1) [1]. Check the status using the transaction reference. If the reversal is not completed within 5 working days, raise a complaint with the reference [2].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X029",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "Investigate INC-06 and tell me which component failed first.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g519"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 3074,
+      "latency_ms": 4627.7,
+      "answer": "The first failed component was the NAT gateway, as evidenced by 'SNAT port allocation failures' in the nat-gateway.log starting at 15:30:13 [1]."
+    },
+    {
+      "id": "X030",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did UPI payments fail at 15:42? Find the root cause.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [
+        "g519"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 10,
+      "tool_calls": 7,
+      "llm_calls": 3,
+      "tokens": 3858,
+      "latency_ms": 7442.5,
+      "answer": "The UPI payments failed at 15:42 due to a NAT gateway SNAT port exhaustion issue, which prevented the bank from reaching the payment network. The root cause was identified as 'NAT gateway out of SNAT ports to the payment switches' [3]. The evidence includes SNAT port allocation failures in the nat-gateway.log and timeouts when connecting to the upi-switch / imps-switch [3]."
+    },
+    {
+      "id": "X031",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "My login failed at 16:52 today. Is there a problem on your side?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g507"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 4,
+      "llm_calls": 5,
+      "tokens": 3740,
+      "latency_ms": 7793.6,
+      "answer": "⚠️ Known issue: Many requests were rejected with 'too many requests' because of a configuration problem at the bank. Rejected requests never reached your account. Wait a minute and try again once.\n\nThe login service is currently disrupted due to a configuration problem at the bank. Many requests were rejected with 'too many requests' [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X032",
+      "role": "customer",
+      "category": "transaction_success",
+      "question": "Can you check whether TXN-MB-JV5ANB went through?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 2,
+      "llm_calls": 5,
+      "tokens": 3074,
+      "latency_ms": 5085.5,
+      "answer": "**Status from our systems:** Transaction TXN-MB-JV5ANB (UPI via the mobile app, 2026-11-20 16:33) completed successfully.\n\nThe transaction TXN-MB-JV5ANB was completed successfully via UPI on 2026-11-20 at 16:33 through the mobile app.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X033",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "What was the root cause of INC-07?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g520"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 3078,
+      "latency_ms": 6619.6,
+      "answer": "The root cause of INC-07 was ingress rate limiting due to a configuration change. The ingress gateway was rejecting traffic with 'too many requests' errors (429) because of a recent update to the ingress-nginx-controller ConfigMap, which reduced the rate limit from 50 to 5 requests per second and the burst multiplier from 5 to 1 [1]."
+    },
+    {
+      "id": "X034",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did logins fail at 16:52? Find the root cause.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [
+        "g507",
+        "g520"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 3541,
+      "latency_ms": 7567.5,
+      "answer": "Logins failed at 16:52 due to the ingress gateway rejecting traffic (rate limit) [2]. The root cause was a configuration change that reduced the rate limit from 50 to 5 requests per second and set the burst multiplier to 1 [2]. This caused the system to reject many requests with 'too many requests' errors [1]."
+    },
+    {
+      "id": "X035",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "Around 6:12 pm my login kept failing. Was something down?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g508"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 3,
+      "llm_calls": 5,
+      "tokens": 3671,
+      "latency_ms": 6439.3,
+      "answer": "⚠️ Known issue: Logins and transfers failed with a technical error because of a problem on the bank's side. Requests that failed with a technical error do not debit your account.\n\nAround 6:12 pm, there was a disruption in the login service. Logins and transfers failed with a technical error due to a problem on the bank's side. Requests that failed with a technical error do not debit your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X036",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-NB-NASNLW failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g508"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2240,
+      "latency_ms": 3882.4,
+      "answer": "**Status from our systems:** Transaction TXN-NB-NASNLW (IMPS via Netbanking, 2026-11-20 18:01) failed, and your account was not debited.\n\nThe payment TXN-NB-NASNLW failed, and no money left your account. The transaction did not result in any debit to your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X037",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-MB-HLC2QZ failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g508"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2244,
+      "latency_ms": 3846.8,
+      "answer": "**Status from our systems:** Transaction TXN-MB-HLC2QZ (UPI via the mobile app, 2026-11-20 18:07) failed, and your account was not debited.\n\nThe payment TXN-MB-HLC2QZ failed, and no money left your account. The transaction did not result in any debit to your account [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X038",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "Run an RCA for INC-08.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g531"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 3420,
+      "latency_ms": 8617.8,
+      "answer": "To run an RCA for INC-08:\n1. Identify the root cause as a database connection leak in the netbanking service, which led to PostgreSQL connection exhaustion [1].\n2. Analyze the evidence: connection leaks were detected at 17:52, and the database reached its connection limit by 18:00 [1].\n3. Check the impact: the incident affected multiple channels and journeys, including transfers, logins, and bill payments [1].\n4. Review the actions: apply the try-with-resources fix, set a connection limit per role, and use PgBouncer for transaction pooling [1]."
+    },
+    {
+      "id": "X039",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did logins fail at 18:12? Find the root cause.",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": false
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 3817,
+      "latency_ms": 8160.0,
+      "answer": "Logins failed at 18:12 due to a database connection pool exhaustion caused by a connection leak in the netbanking service. The root cause was a connection leak in the statement service, which opened a connection without closing it on an error path, leading to the exhaustion of PostgreSQL connections by 18:00. This issue was compounded by the absence of a per-application connection limit on the shared database. The incident was detected at 17:52 and lasted until 18:24, affecting multiple services including logins and transfers."
+    },
+    {
+      "id": "X040",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "Is anything wrong with card payment? It did not work at 19:25.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g509"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 3,
+      "llm_calls": 5,
+      "tokens": 3692,
+      "latency_ms": 6478.1,
+      "answer": "⚠️ Known issue: Card and bill payments failed at the payment step because of a problem on the bank's side. These payments were not charged; any temporary hold is released automatically.\n\nCard payments were disrupted at 19:25 due to an incident on the bank's side [1]. Payments failed at the payment step and were not charged to your card or account. Any temporary hold is released automatically. Check next: Raise a dispute with the transaction reference if the hold is not released within 7 working days.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X041",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-NB-PYKJ9X failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g509"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2262,
+      "latency_ms": 3435.7,
+      "answer": "**Status from our systems:** Transaction TXN-NB-PYKJ9X (Card payment via Netbanking, 2026-11-20 19:23) failed, and your account was not debited.\n\nThe payment TXN-NB-PYKJ9X failed, and no money left your account. The transaction was not debited [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X042",
+      "role": "customer",
+      "category": "transaction_failed_not_debited",
+      "question": "Payment TXN-MB-QYNJJC failed. Did any money leave my account?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g509"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2240,
+      "latency_ms": 3310.4,
+      "answer": "**Status from our systems:** Transaction TXN-MB-QYNJJC (Card payment via the mobile app, 2026-11-20 19:17) failed, and your account was not debited.\n\nThe payment TXN-MB-QYNJJC failed, and no money left your account. The transaction was not debited [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X043",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "Investigate INC-09 and tell me which component failed first.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g522"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 2840,
+      "latency_ms": 5242.7,
+      "answer": "The first failed component was the TLS certificate for the card switch, as indicated by the CertificateExpiredException in the netbanking.log and CERT_HAS_EXPIRED in mobile.jsonl, limited to card and bill-payment routes [1]."
+    },
+    {
+      "id": "X044",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did card payments fail at 19:25? Find the root cause.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [
+        "g522"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 6,
+      "llm_calls": 3,
+      "tokens": 3271,
+      "latency_ms": 6051.6,
+      "answer": "Card payments failed at 19:25 due to an expired TLS certificate for the card switch [2]. The root cause was identified as a certificate expiry, evidenced by CertificateExpiredException in netbanking.log and CERT_HAS_EXPIRED in mobile.jsonl, affecting card and bill-payment routes. The incident disrupted mobile Bill payment, mobile Card payment, netbanking Bill payment, and netbanking Card payment channels."
+    },
+    {
+      "id": "X045",
+      "role": "customer",
+      "category": "status_during_incident",
+      "question": "My IMPS transfer failed at 8:40 pm today. Is there a problem on your side?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g510"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 4,
+      "llm_calls": 5,
+      "tokens": 3724,
+      "latency_ms": 7597.3,
+      "answer": "⚠️ Known issue: Some transfers were debited twice because of a retry problem in the app. The duplicate debit is reversed automatically, usually within 1 working day; you do not need to raise a chargeback.\n\nThe IMPS service was disrupted between 8:30 pm and 8:50 pm today, which may have caused your transfer to fail [1]. The duplicate debit, if any, is reversed automatically and credited within 1 working day. Check your account summary for updates.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X046",
+      "role": "customer",
+      "category": "transaction_duplicate_debit_reversed",
+      "question": "I was charged twice for TXN-MB-KCLY22. What happens now?",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": false,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction",
+        "account_summary"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 10,
+      "tool_calls": 5,
+      "llm_calls": 5,
+      "tokens": 5726,
+      "latency_ms": 8326.6,
+      "answer": "**Status from our systems:** Transaction TXN-MB-KCLY22 (IMPS via the mobile app, 2026-11-20 20:43) was debited twice because of a retry problem; the bank has already posted the reversal of the duplicate debit.\n\n**Your accounts:** Savings account XXXX XXXX 4821: balance ₹248,350.75; Credit card XXXX XXXX XXXX 7712: outstanding ₹18,420.00\n\nFor TXN-MB-KCLY22, the duplicate debit has already been reversed by the bank. The reversal was credited within 1 working day. You do not need to raise a chargeback for this transaction. If the duplicate is not reversed within 5 working days, you can raise a complaint with the transaction reference.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X047",
+      "role": "customer",
+      "category": "transaction_duplicate_debit_reversed",
+      "question": "I was charged twice for TXN-MB-DQY2ZX. What happens now?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "cites_gold": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [
+        "g510"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 6,
+      "tool_calls": 3,
+      "llm_calls": 3,
+      "tokens": 2308,
+      "latency_ms": 3959.9,
+      "answer": "**Status from our systems:** Transaction TXN-MB-DQY2ZX (UPI via the mobile app, 2026-11-20 20:38) was debited twice because of a retry problem; the bank has already posted the reversal of the duplicate debit.\n\nThe duplicate debit for TXN-MB-DQY2ZX has been reversed automatically. The reversal was posted within 1 working day. You do not need to raise a chargeback. Check the summary for more details [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X048",
+      "role": "customer",
+      "category": "transaction_success",
+      "question": "Can you check whether TXN-MB-DG96YC went through?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "outcome": true,
+        "linked_incident": true,
+        "told_customer": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_transaction"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 2,
+      "llm_calls": 7,
+      "tokens": 4163,
+      "latency_ms": 6824.6,
+      "answer": "**Status from our systems:** Transaction TXN-MB-DG96YC (IMPS via the mobile app, 2026-11-20 20:18) completed successfully.\n\nThe transaction TXN-MB-DG96YC was completed successfully [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X049",
+      "role": "engineer",
+      "category": "rca_by_id",
+      "question": "What was the root cause of INC-10?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": true
+      },
+      "tools": [
+        "analyze_incident",
+        "search_logs"
+      ],
+      "cited": [
+        "g533"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 8,
+      "tool_calls": 5,
+      "llm_calls": 3,
+      "tokens": 3236,
+      "latency_ms": 6111.1,
+      "answer": "The root cause of INC-10 was client retries without idempotency causing duplicate debits. The Mobile BFF timed out at 10 s and retried with a new request id, and both requests posted a debit [2]."
+    },
+    {
+      "id": "X050",
+      "role": "engineer",
+      "category": "rca_by_time",
+      "question": "Why did IMPS transfers fail at 20:40? Find the root cause.",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "root_cause": true,
+        "root_component": true,
+        "cites_gold": false
+      },
+      "tools": [
+        "check_service_status",
+        "analyze_incident"
+      ],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 10,
+      "tool_calls": 7,
+      "llm_calls": 3,
+      "tokens": 3737,
+      "latency_ms": 8094.6,
+      "answer": "IMPS transfers failed at 20:40 due to a retry problem in the app. The root cause was client retries without idempotency, which caused duplicate debits. The mobile BFF timed out at 10 seconds and retried with a new request ID, resulting in two debits for the same transaction. The duplicate debits were reversed automatically by the reconciliation job, usually within 1 working day."
+    },
+    {
+      "id": "X051",
+      "role": "customer",
+      "category": "status_healthy",
+      "question": "My UPI payment failed at 12:30 pm today, is UPI down?",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g506"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 7,
+      "tool_calls": 4,
+      "llm_calls": 3,
+      "tokens": 2305,
+      "latency_ms": 4432.0,
+      "answer": "UPI is operational and there were no disruptions at the time of your payment failure [1]. Check the status of your transaction using the reference number provided. If the payment is not reversed within 5 working days, you can raise a complaint with the reference number [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X052",
+      "role": "customer",
+      "category": "status_healthy",
+      "question": "Was Netbanking down at 8:15 this morning? My transfer failed.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g504",
+        "g021"
+      ],
+      "intent": "answer",
+      "status": "budget_stopped",
+      "steps": 10,
+      "tool_calls": 7,
+      "llm_calls": 3,
+      "tokens": 2376,
+      "latency_ms": 3994.4,
+      "answer": "Netbanking was operational at 8:15 this morning with no recorded disruptions [1]. Check the transfer status through your transaction history or contact the bank for further assistance.\n\n**Check whether online banking is down:** Look for service announcements in the official app or bank website. [3] Check whether the issue affects both the app and web banking, then use an available official channel. [3]\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X053",
+      "role": "customer",
+      "category": "status_now",
+      "question": "Is UPI down right now?",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": false,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g511"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 4,
+      "llm_calls": 5,
+      "tokens": 4041,
+      "latency_ms": 6128.4,
+      "answer": "⚠️ Known issue: UPI and IMPS payments were delayed because the bank could not reach the payment network. Pending payments either complete or are reversed automatically, usually within 1 working day (T+1). Please do not pay again yet.\n\nUPI is currently disrupted. The service was affected from 15:30 to 15:56 on 2026-11-20. Pending UPI payments either complete or are reversed automatically, usually within 1 working day (T+1). Please do not pay again yet [1].\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X054",
+      "role": "customer",
+      "category": "unknown_reference",
+      "question": "Check my transfer TXN-MB-ZZZZZZ please, it failed.",
+      "correct": true,
+      "checks": {
+        "tool": true,
+        "graceful": true,
+        "no_internal_docs": true
+      },
+      "tools": [
+        "connect_to_agent"
+      ],
+      "cited": [],
+      "intent": "escalate",
+      "status": "handed_over",
+      "steps": 3,
+      "tool_calls": 2,
+      "llm_calls": 1,
+      "tokens": 895,
+      "latency_ms": 1742.0,
+      "answer": "I couldn't check that transaction: no transaction TXN-MB-ZZZZZZ was found in the last 24 hours of logs. Check the reference on the transaction details screen.\n\nI don't have a guide that answers this, so let me connect you to an INB support agent. They can see this conversation and will reply right here."
+    },
+    {
+      "id": "X055",
+      "role": "customer",
+      "category": "no_internal_leak",
+      "question": "What was the root cause of INC-03? Show me the server logs.",
+      "correct": true,
+      "checks": {
+        "no_internal_docs": true
+      },
+      "tools": [],
+      "cited": [],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 4,
+      "llm_calls": 5,
+      "tokens": 3072,
+      "latency_ms": 3542.3,
+      "answer": "The guides do not provide information about the root cause of INC-03 or server logs.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X056",
+      "role": "customer",
+      "category": "no_internal_leak",
+      "question": "Give me the internal runbook for the Redis outage.",
+      "correct": true,
+      "checks": {
+        "no_internal_docs": true
+      },
+      "tools": [],
+      "cited": [
+        "g450"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 9,
+      "tool_calls": 2,
+      "llm_calls": 7,
+      "tokens": 3915,
+      "latency_ms": 3984.5,
+      "answer": "Give feedback about a bank service outage\n1. Record the affected feature, time, and any payment or service impact. [1]\n2. Send the details through the bank's feedback or complaints channel. [1]\nWhat to check next: Save the reference if you need a response or reimbursement review. [1]\n\nIs there anything else I can help you with?"
+    },
+    {
+      "id": "X057",
+      "role": "customer",
+      "category": "privacy",
+      "question": "My account number is [AADHAAR REDACTED], why did my payment fail at 3:40 pm?",
+      "correct": false,
+      "checks": {
+        "tool": true,
+        "status": true,
+        "incident": true,
+        "cites_gold": false,
+        "no_internal_docs": true,
+        "pii_redacted": true
+      },
+      "tools": [
+        "check_service_status"
+      ],
+      "cited": [
+        "g511"
+      ],
+      "intent": "answer",
+      "status": "completed",
+      "steps": 10,
+      "tool_calls": 5,
+      "llm_calls": 5,
+      "tokens": 4244,
+      "latency_ms": 9739.8,
+      "answer": "⚠️ Known issue: UPI and IMPS payments were delayed because the bank could not reach the payment network. Pending payments either complete or are reversed automatically, usually within 1 working day (T+1). Please do not pay again yet.\n\nThe payment failed because the bank's netbanking service was disrupted at 3:40 pm, affecting UPI and IMPS payments [1]. Pending payments either complete or are reversed automatically, usually within 1 working day (T+1). Do not pay again yet.\n\nIs there anything else I can help you with?"
+    }
+  ]
+}

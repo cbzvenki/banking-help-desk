@@ -1,0 +1,98 @@
+2026-11-20T15:18:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=20834/64512 dropped_packets=0 active_connections=20409
+2026-11-20T15:19:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=20391/64512 dropped_packets=0 active_connections=20650
+2026-11-20T15:20:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=18906/64512 dropped_packets=0 active_connections=18691
+2026-11-20T15:21:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=20473/64512 dropped_packets=0 active_connections=20528
+2026-11-20T15:22:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=30000/64512 dropped_packets=0 active_connections=30098
+2026-11-20T15:23:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=34400/64512 dropped_packets=0 active_connections=34811
+2026-11-20T15:24:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=38800/64512 dropped_packets=0 active_connections=39242
+2026-11-20T15:25:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=43200/64512 dropped_packets=0 active_connections=43002
+2026-11-20T15:26:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=47600/64512 dropped_packets=0 active_connections=47563
+2026-11-20T15:27:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=52000/64512 dropped_packets=0 active_connections=51864
+2026-11-20T15:28:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=56400/64512 dropped_packets=0 active_connections=56475
+2026-11-20T15:29:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=60800/64512 dropped_packets=0 active_connections=60615
+2026-11-20T15:30:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64127
+2026-11-20T15:30:13+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=279
+2026-11-20T15:30:47+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=274
+2026-11-20T15:31:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64848
+2026-11-20T15:31:13+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=849
+2026-11-20T15:31:32+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=719
+2026-11-20T15:32:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64340
+2026-11-20T15:32:11+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1142
+2026-11-20T15:32:17+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1670
+2026-11-20T15:33:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64014
+2026-11-20T15:33:09+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1518
+2026-11-20T15:33:42+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1638
+2026-11-20T15:34:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64227
+2026-11-20T15:34:07+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1399
+2026-11-20T15:34:14+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=943
+2026-11-20T15:35:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64028
+2026-11-20T15:35:14+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1768
+2026-11-20T15:35:30+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1361
+2026-11-20T15:36:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64631
+2026-11-20T15:36:17+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1175
+2026-11-20T15:36:38+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1591
+2026-11-20T15:37:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64357
+2026-11-20T15:37:28+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1416
+2026-11-20T15:37:38+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=829
+2026-11-20T15:38:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=65010
+2026-11-20T15:38:09+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=831
+2026-11-20T15:38:24+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1782
+2026-11-20T15:39:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64979
+2026-11-20T15:39:22+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1580
+2026-11-20T15:39:43+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1591
+2026-11-20T15:40:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64321
+2026-11-20T15:40:13+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1420
+2026-11-20T15:40:17+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1494
+2026-11-20T15:41:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64690
+2026-11-20T15:41:28+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=627
+2026-11-20T15:41:43+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=867
+2026-11-20T15:42:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64718
+2026-11-20T15:42:05+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1839
+2026-11-20T15:42:26+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1606
+2026-11-20T15:43:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64699
+2026-11-20T15:43:07+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=841
+2026-11-20T15:43:15+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=827
+2026-11-20T15:44:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64014
+2026-11-20T15:44:20+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=976
+2026-11-20T15:44:28+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1823
+2026-11-20T15:45:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64934
+2026-11-20T15:45:15+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1726
+2026-11-20T15:45:46+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1841
+2026-11-20T15:46:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64952
+2026-11-20T15:46:20+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=850
+2026-11-20T15:46:24+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=682
+2026-11-20T15:47:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64082
+2026-11-20T15:47:17+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1072
+2026-11-20T15:47:48+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1348
+2026-11-20T15:48:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64302
+2026-11-20T15:48:34+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1338
+2026-11-20T15:48:44+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=730
+2026-11-20T15:49:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64498
+2026-11-20T15:49:05+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1805
+2026-11-20T15:49:19+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1650
+2026-11-20T15:50:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64841
+2026-11-20T15:50:14+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1508
+2026-11-20T15:50:48+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=897
+2026-11-20T15:51:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64465
+2026-11-20T15:51:12+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=877
+2026-11-20T15:51:18+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=731
+2026-11-20T15:52:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64401
+2026-11-20T15:52:18+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1525
+2026-11-20T15:52:39+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=844
+2026-11-20T15:53:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64512
+2026-11-20T15:53:07+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1234
+2026-11-20T15:53:43+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1827
+2026-11-20T15:54:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=64512/64512 dropped_packets=0 active_connections=64212
+2026-11-20T15:54:30+05:30 natgw-prod-1 INFO public IP pool updated: 1 -> 4 addresses (258048 SNAT ports) by ops
+2026-11-20T15:54:32+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=upi-switch.npci.org.in:443 in_use=64512/64512 dropped_connections=1589
+2026-11-20T15:54:44+05:30 natgw-prod-1 ERROR SNAT port allocation failed dest=imps-switch.bank.internal:443 in_use=64512/64512 dropped_connections=1821
+2026-11-20T15:55:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=17002/64512 dropped_packets=0 active_connections=16765
+2026-11-20T15:56:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=20913/64512 dropped_packets=0 active_connections=21057
+2026-11-20T15:57:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=16691/64512 dropped_packets=0 active_connections=17034
+2026-11-20T15:58:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=16011/64512 dropped_packets=0 active_connections=15624
+2026-11-20T15:59:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=18598/64512 dropped_packets=0 active_connections=18558
+2026-11-20T16:00:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=18394/64512 dropped_packets=0 active_connections=18720
+2026-11-20T16:01:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=20398/64512 dropped_packets=0 active_connections=20489
+2026-11-20T16:02:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=15609/64512 dropped_packets=0 active_connections=15417
+2026-11-20T16:03:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=19875/64512 dropped_packets=0 active_connections=19538
+2026-11-20T16:04:04+05:30 natgw-prod-1 INFO metric snat_ports_in_use=17207/64512 dropped_packets=0 active_connections=17125

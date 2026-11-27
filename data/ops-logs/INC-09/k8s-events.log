@@ -1,0 +1,8 @@
+2026-11-20T19:06:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-yoij7 Container image already present on machine
+2026-11-20T19:13:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-nznpa Container image already present on machine
+2026-11-20T19:20:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-yoij7 Container image already present on machine
+2026-11-20T19:27:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-p319e Container image already present on machine
+2026-11-20T19:34:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-nznpa Container image already present on machine
+2026-11-20T19:35:20+05:30 Normal  Updated                secret/card-switch-mtls Secret payments/card-switch-mtls updated (new client certificate, NotAfter 2027-11-20)
+2026-11-20T19:35:35+05:30 Normal  Killing                deployment/netbanking rolling restart to load the new certificate
+2026-11-20T19:41:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-sy065 Container image already present on machine

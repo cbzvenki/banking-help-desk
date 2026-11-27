@@ -1,0 +1,48 @@
+{
+ "root_service": "netbanking",
+ "category": "memory_leak",
+ "origin": "netbanking",
+ "summary": "A session-cache memory leak in Netbanking caused long GC pauses and OOMKills; node memory pressure then evicted Mobile Banking pods on the same nodes.",
+ "id": "INC-03",
+ "start": "2026-11-20T11:40:00",
+ "end": "2026-11-20T12:08:00",
+ "channels": [
+  "netbanking",
+  "mobile"
+ ],
+ "journeys": [
+  "Login",
+  "UPI",
+  "IMPS",
+  "NEFT"
+ ],
+ "refs": {
+  "TXN-NB-CHJSPQ": {
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "11:40:56",
+   "status": 503,
+   "debits": 0,
+   "pending": false,
+   "amount": 20893.76
+  },
+  "TXN-NB-AX6DU5": {
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "11:55:50",
+   "status": 503,
+   "debits": 0,
+   "pending": false,
+   "amount": 35565.39
+  },
+  "TXN-MB-Z7TCSQ": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "11:28:31",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 13500.11
+  }
+ }
+}

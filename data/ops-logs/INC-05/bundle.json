@@ -1,0 +1,38 @@
+{
+ "id": "INC-05",
+ "reported": "Customers logged out and OTPs rejected on both channels",
+ "day": "2026-11-20",
+ "window": {
+  "start": "2026-11-20T14:03:00",
+  "end": "2026-11-20T14:45:00"
+ },
+ "sources": [
+  "netbanking.log",
+  "mobile.jsonl",
+  "ingress.log",
+  "k8s-events.log",
+  "nat-gateway.log",
+  "postgres.log",
+  "redis.log"
+ ],
+ "featured_refs": [
+  {
+   "ref": "TXN-NB-UCLH4P",
+   "channel": "netbanking",
+   "journey": "NEFT",
+   "time": "14:19:34"
+  },
+  {
+   "ref": "TXN-MB-QFCVQ4",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "14:19:27"
+  },
+  {
+   "ref": "TXN-MB-A8N2E6",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "14:03:43"
+  }
+ ]
+}

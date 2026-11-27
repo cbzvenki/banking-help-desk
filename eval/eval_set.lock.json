@@ -1,0 +1,21 @@
+{
+  "note": "SHA-256 of each gold evaluation set. Checked by `python -m eval.freeze` and by the test suite. Added on 2026-11-26, after the agent was built: it proves the sets are unchanged from that date on, not that they were frozen before the agent code was written.",
+  "frozen_on": "2026-11-26",
+  "first_committed": {
+    "eval_set.jsonl": "e0f9fee (2026-11-24, together with the agent code)"
+  },
+  "files": {
+    "eval_set.jsonl": {
+      "sha256": "ec8ed73b98d9543e9283220af94d87e9bf834a10a33f78a81320ddb5a0e7ad54",
+      "items": 88
+    },
+    "eval_set_incidents.jsonl": {
+      "sha256": "e607fd3a7b881d95022f238da895f96909494536420e312013dffbbe03bb9254",
+      "items": 57
+    },
+    "eval_set_portal.jsonl": {
+      "sha256": "691f1c2860df5dcbab1848659cfc09713f0a93e02843b947808b2460707a6122",
+      "items": 50
+    }
+  }
+}

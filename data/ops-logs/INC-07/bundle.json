@@ -1,0 +1,26 @@
+{
+ "id": "INC-07",
+ "reported": "Many requests rejected with 'too many requests' on app and website",
+ "day": "2026-11-20",
+ "window": {
+  "start": "2026-11-20T16:33:00",
+  "end": "2026-11-20T17:10:00"
+ },
+ "sources": [
+  "netbanking.log",
+  "mobile.jsonl",
+  "ingress.log",
+  "k8s-events.log",
+  "nat-gateway.log",
+  "postgres.log",
+  "redis.log"
+ ],
+ "featured_refs": [
+  {
+   "ref": "TXN-MB-JV5ANB",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "16:33:39"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Only needed to regenerate the knowledge PDFs (python -m helpdesk.incidents.kb).
+-r requirements.txt
+reportlab==5.1.0
+# Pure-Python PDF fallback for the reports when neither Microsoft Word nor LibreOffice is available
+xhtml2pdf==0.2.29

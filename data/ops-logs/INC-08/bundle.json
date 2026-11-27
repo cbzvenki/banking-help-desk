@@ -1,0 +1,38 @@
+{
+ "id": "INC-08",
+ "reported": "Transfers and logins failing; database errors on both channels",
+ "day": "2026-11-20",
+ "window": {
+  "start": "2026-11-20T17:48:00",
+  "end": "2026-11-20T18:34:00"
+ },
+ "sources": [
+  "netbanking.log",
+  "mobile.jsonl",
+  "ingress.log",
+  "k8s-events.log",
+  "nat-gateway.log",
+  "postgres.log",
+  "redis.log"
+ ],
+ "featured_refs": [
+  {
+   "ref": "TXN-NB-NASNLW",
+   "channel": "netbanking",
+   "journey": "IMPS",
+   "time": "18:01:28"
+  },
+  {
+   "ref": "TXN-MB-HLC2QZ",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "18:07:59"
+  },
+  {
+   "ref": "TXN-MB-TYYJRX",
+   "channel": "mobile",
+   "journey": "IMPS",
+   "time": "17:48:32"
+  }
+ ]
+}

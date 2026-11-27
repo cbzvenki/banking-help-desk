@@ -1,0 +1,19 @@
+# docker compose up --build   ->  app on http://localhost:8765, Jaeger trace UI on http://localhost:16686
+services:
+  helpdesk:
+    build: .
+    ports: ["8765:8765"]
+    env_file: [.env]
+    environment:
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
+    volumes:
+      - helpdesk-state:/app/.state
+    depends_on: [jaeger]
+    restart: unless-stopped
+  jaeger:
+    image: jaegertracing/all-in-one:1.62.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports: ["16686:16686", "4318:4318"]
+volumes:
+  helpdesk-state:

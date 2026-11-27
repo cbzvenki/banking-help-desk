@@ -1,0 +1,74 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 612 792 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Banking Operations Knowledge  \267  Internal) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Incident postmortems) /Title (Postmortem INC-10: retries without idempotency caused double debits) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1122
+>>
+stream
+Gatm:9lo>Q%))O>i7RI.=cjms.=6(J-0n,HB,o04&%sA(ZW=+;f:nc)^FqjpNg%'1As0Dh">/O4"<KgL#k5afZYTZfEqnaZ!uI%`!gcSIIKO:J@8b-$jM4/-3KJ^p3`'f)lgL#I9m%F@KLY`B)gM9;@@UX3?p'T5LsSn1WAs-((BS'CS<&2Wd0IDD@lR)4Q3$%ur,ajAY%QE&bjX!!1nW%!HaqA`hepl#WtaJN&SZbuQD]XWHLirR^I/"b2&Opre9f!39jJW5@<eHi'!<rc?nk-O&n"liJUk]SSrR7l0smTQm%ajRs!o2'o?le8(*,PCPR&)K/3BJ0Ufe1OoDAH/^<"dXqnoXeQpots(^A$o..?9#+)K]8X_BLgkF[$=MH-tJg'mIMgL\.)0,+(i@,ZYkOmT0XVCT,P(7W->;"^<5`^")VC-*CVja@G6g)'54f4b`j*%pA,W^kDK=<^b,+Em+"&32+!`*+P83^JKOTgV@)XX_1p@Yggab)&_mJDp=+;U=VR,6hnE+Is91CL`YS^QappADB6'U\Yft3MGkc7ku:6ZmPRh-%s$a/k>d7!&t;YTR#@^VXDYWXGUk13fAA'<dcnL@tpk1_E-GC^kOLMQNh@)LDl)"G'OB09e/J$6".%/@=Y)QNqXh[jG@sAku]r,633X&6B?V6b[@-I:'^nBH@.UL35>kMNV\>V)LDQ(Ut2+G1?Pd]+QJ7b8]q,PBT%#jX-8JZNXSgD=(IDT,8;^7A>$'r/bW`E(`u*LWMN7_pdd1,5SnieI<V;MZ*A^]fXc/,A.*fUe`scmqak1D7F7]A^7\N[G@fU[BS3mPnpP6PPmpW*kE3p#2Lh,P%2@f'[95A0=]dKXmn-(O65<n)'g>3(:r8t7+l/H=H)O',>VipM)Zf_u_J>>l>3nt[TZIbT[3R+FTX+8Vm^50]P7A%AV/t".@HVg@U3O\&bK9=gSBr*P&AOTuk?l^0CWOq2o+*&OH3n(G/Z'g/G;t;olei;[*DV\7s.ISG^E.<K'.>dA^,0WTZh5PCQrrpd1e=\-/0VKbT,DuR5X"Ju_VT72#J3&\E*)n'=RH-T,fd)3J)XUDc+5DD^o"mgBXS=)C_Ae_mRT!u$Br4*M6&a3~>endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000514 00000 n 
+0000000582 00000 n 
+0000000946 00000 n 
+0000001005 00000 n 
+trailer
+<<
+/ID 
+[<e317d09e63843dff8b90b0145bbcea58><e317d09e63843dff8b90b0145bbcea58>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+2218
+%%EOF

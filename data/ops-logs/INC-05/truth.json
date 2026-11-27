@@ -1,0 +1,46 @@
+{
+ "root_service": "redis",
+ "category": "cache_eviction",
+ "origin": "netbanking",
+ "summary": "Redis reached maxmemory after Netbanking began caching statement PDFs; allkeys-lru evicted session and OTP keys used by both apps.",
+ "id": "INC-05",
+ "start": "2026-11-20T14:15:00",
+ "end": "2026-11-20T14:35:00",
+ "channels": [
+  "mobile",
+  "netbanking"
+ ],
+ "journeys": [
+  "Login",
+  "OTP"
+ ],
+ "refs": {
+  "TXN-NB-UCLH4P": {
+   "channel": "netbanking",
+   "journey": "NEFT",
+   "time": "14:19:34",
+   "status": 400,
+   "debits": 0,
+   "pending": false,
+   "amount": 16210.59
+  },
+  "TXN-MB-QFCVQ4": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "14:19:27",
+   "status": 400,
+   "debits": 0,
+   "pending": false,
+   "amount": 34958.35
+  },
+  "TXN-MB-A8N2E6": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "14:03:43",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 7754.15
+  }
+ }
+}

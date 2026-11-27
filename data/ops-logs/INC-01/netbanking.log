@@ -1,0 +1,1424 @@
+2026-11-20 08:58:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=865MiB heapMax=2048MiB gcPauseMax=35ms threads=205
+2026-11-20 08:58:17.344  INFO 7 --- [nio-8080-exec-37] c.b.nb.payments.LedgerService            : traceId=cfafc230237f7a61 txnRef=TXN-NB-AQDRT9 debit posted amount=10234.95 acct=XXXX3234
+2026-11-20 08:58:17.748  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=cfafc230237f7a61 txnRef=TXN-NB-AQDRT9 POST /nb/transfer/neft status=200 took=674ms
+2026-11-20 08:58:25.017  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=a05a73df5a8710b6 txnRef=TXN-NB-5GSM7A debit posted amount=29320.09 acct=XXXX2734
+2026-11-20 08:58:25.316  INFO 7 --- [ nio-8080-exec-9] c.b.nb.transfer.TransferController       : traceId=a05a73df5a8710b6 txnRef=TXN-NB-5GSM7A POST /nb/transfer/imps status=200 took=497ms
+2026-11-20 08:58:28.976  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=bf5a4394df8931f1 txnRef=TXN-NB-QZWQ7S debit posted amount=35907.17 acct=XXXX7162
+2026-11-20 08:58:29.367  INFO 7 --- [nio-8080-exec-28] c.b.nb.billpay.BillPayController         : traceId=bf5a4394df8931f1 txnRef=TXN-NB-QZWQ7S POST /nb/billpay status=200 took=651ms
+2026-11-20 08:58:33.612  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=b27a951e58201322 txnRef=TXN-NB-J3UDDJ debit posted amount=26074.83 acct=XXXX3525
+2026-11-20 08:58:33.858  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=b27a951e58201322 txnRef=TXN-NB-J3UDDJ POST /nb/transfer/neft status=200 took=411ms
+2026-11-20 08:58:34.762  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=05f270b88f27fed4 txnRef=TXN-NB-NT4XM4 debit posted amount=38375.20 acct=XXXX1430
+2026-11-20 08:58:35.336  INFO 7 --- [nio-8080-exec-28] c.b.nb.billpay.BillPayController         : traceId=05f270b88f27fed4 txnRef=TXN-NB-NT4XM4 POST /nb/billpay status=200 took=955ms
+2026-11-20 08:58:36.475  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementController     : traceId=7a45ed817615efa9 GET /nb/statement/export status=200 took=1803ms
+2026-11-20 08:58:46.803  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginController              : traceId=2dfc416535969d75 POST /nb/login status=200 took=137ms
+2026-11-20 08:58:48.176  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=bf65541b1bab334b txnRef=TXN-NB-JQM45A debit posted amount=27539.89 acct=XXXX7214
+2026-11-20 08:58:48.822  INFO 7 --- [nio-8080-exec-34] c.b.nb.cards.CardPaymentController       : traceId=bf65541b1bab334b txnRef=TXN-NB-JQM45A POST /nb/cards/pay status=200 took=1076ms
+2026-11-20 08:58:51.730  INFO 7 --- [ nio-8080-exec-1] c.b.nb.account.AccountController         : traceId=c2723b7d33aad527 GET /nb/accounts status=200 took=218ms
+2026-11-20 08:58:52.937  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=58b8f86f6d1d2e20 txnRef=TXN-NB-Z6X3QT debit posted amount=1269.54 acct=XXXX4643
+2026-11-20 08:58:53.273  INFO 7 --- [nio-8080-exec-38] c.b.nb.transfer.TransferController       : traceId=58b8f86f6d1d2e20 txnRef=TXN-NB-Z6X3QT POST /nb/transfer/imps status=200 took=559ms
+2026-11-20 08:58:58.209  INFO 7 --- [ nio-8080-exec-9] c.b.nb.auth.OtpController                : traceId=e6ee335eb15a3ec8 POST /nb/otp/verify status=200 took=173ms
+2026-11-20 08:59:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=864MiB heapMax=2048MiB gcPauseMax=23ms threads=210
+2026-11-20 08:59:01.365  INFO 7 --- [nio-8080-exec-25] c.b.nb.statement.StatementController     : traceId=799b373cc0b87462 GET /nb/statement/export status=200 took=2977ms
+2026-11-20 08:59:11.669  INFO 7 --- [ nio-8080-exec-6] c.b.nb.statement.StatementController     : traceId=7fceb4da6dfcbd20 GET /nb/statement/export status=200 took=4131ms
+2026-11-20 08:59:21.945  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.LoginController              : traceId=082a536b9b6803a3 POST /nb/login status=200 took=219ms
+2026-11-20 08:59:24.519  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=4ee81d2cb0ff9c5d txnRef=TXN-NB-KENCBL debit posted amount=21922.95 acct=XXXX8564
+2026-11-20 08:59:24.984  INFO 7 --- [ nio-8080-exec-7] c.b.nb.transfer.TransferController       : traceId=4ee81d2cb0ff9c5d txnRef=TXN-NB-KENCBL POST /nb/transfer/neft status=200 took=775ms
+2026-11-20 08:59:39.531  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=6bb532da4a789076 txnRef=TXN-NB-PFP9D2 debit posted amount=15577.68 acct=XXXX2731
+2026-11-20 08:59:40.064  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=6bb532da4a789076 txnRef=TXN-NB-PFP9D2 POST /nb/transfer/neft status=200 took=888ms
+2026-11-20 08:59:55.744  INFO 7 --- [nio-8080-exec-35] c.b.nb.payments.LedgerService            : traceId=01efb4343ddc0e81 txnRef=TXN-NB-JJ4T4X debit posted amount=12086.55 acct=XXXX7596
+2026-11-20 08:59:55.966  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=01efb4343ddc0e81 txnRef=TXN-NB-JJ4T4X POST /nb/transfer/neft status=200 took=370ms
+2026-11-20 08:59:58.184  INFO 7 --- [ nio-8080-exec-6] c.b.nb.account.AccountController         : traceId=2678307272f346cd GET /nb/accounts status=200 took=234ms
+2026-11-20 09:00:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=877MiB heapMax=2048MiB gcPauseMax=51ms threads=200
+2026-11-20 09:00:05.042  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=afb46509dec3ea5d txnRef=TXN-NB-X48MW6 debit posted amount=25221.04 acct=XXXX7015
+2026-11-20 09:00:05.442  INFO 7 --- [nio-8080-exec-30] c.b.nb.transfer.TransferController       : traceId=afb46509dec3ea5d txnRef=TXN-NB-X48MW6 POST /nb/transfer/imps status=200 took=667ms
+2026-11-20 09:00:09.116  INFO 7 --- [nio-8080-exec-31] c.b.nb.account.AccountController         : traceId=73a48a10440e7934 GET /nb/accounts status=200 took=174ms
+2026-11-20 09:00:10.356  INFO 7 --- [nio-8080-exec-26] c.b.nb.account.AccountController         : traceId=0a8f85109eacb5ff GET /nb/accounts status=200 took=174ms
+2026-11-20 09:00:28.734  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.LoginController              : traceId=7a509c17f9d69a3c POST /nb/login status=200 took=333ms
+2026-11-20 09:00:31.628  INFO 7 --- [nio-8080-exec-39] c.b.nb.payments.LedgerService            : traceId=45b4297e147e20cb txnRef=TXN-NB-3SVC9T debit posted amount=17833.85 acct=XXXX8291
+2026-11-20 09:00:32.040  INFO 7 --- [nio-8080-exec-35] c.b.nb.cards.CardPaymentController       : traceId=45b4297e147e20cb txnRef=TXN-NB-3SVC9T POST /nb/cards/pay status=200 took=686ms
+2026-11-20 09:00:33.055  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=9b3955b2af415d42 txnRef=TXN-NB-BSRE3P debit posted amount=19366.34 acct=XXXX9190
+2026-11-20 09:00:33.604  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=9b3955b2af415d42 txnRef=TXN-NB-BSRE3P POST /nb/transfer/imps status=200 took=915ms
+2026-11-20 09:00:58.919  INFO 7 --- [nio-8080-exec-27] c.b.nb.statement.StatementController     : traceId=cb32783f61aaa8d2 GET /nb/statement/export status=200 took=3353ms
+2026-11-20 09:01:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=823MiB heapMax=2048MiB gcPauseMax=57ms threads=212
+2026-11-20 09:01:01.542  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=1c7e9c7a7ac0edcb txnRef=TXN-NB-MY87F6 debit posted amount=26322.12 acct=XXXX5293
+2026-11-20 09:01:02.023  INFO 7 --- [nio-8080-exec-35] c.b.nb.cards.CardPaymentController       : traceId=1c7e9c7a7ac0edcb txnRef=TXN-NB-MY87F6 POST /nb/cards/pay status=200 took=803ms
+2026-11-20 09:01:04.054  INFO 7 --- [nio-8080-exec-17] c.b.nb.account.AccountController         : traceId=4c4cae209b4e6d8b GET /nb/accounts status=200 took=249ms
+2026-11-20 09:01:06.962  INFO 7 --- [nio-8080-exec-18] c.b.nb.account.AccountController         : traceId=9b28299d0ad3f82a GET /nb/accounts status=200 took=151ms
+2026-11-20 09:01:08.209  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=a5804804ea2b7af5 txnRef=TXN-NB-XTKT2Z debit posted amount=850.36 acct=XXXX5062
+2026-11-20 09:01:08.683  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=a5804804ea2b7af5 txnRef=TXN-NB-XTKT2Z POST /nb/transfer/neft status=200 took=791ms
+2026-11-20 09:01:09.529  INFO 7 --- [ nio-8080-exec-6] c.b.nb.account.AccountController         : traceId=d7e03bc55b3de09e GET /nb/accounts status=200 took=187ms
+2026-11-20 09:01:32.465  INFO 7 --- [ nio-8080-exec-1] c.b.nb.account.AccountController         : traceId=6c8e7e511e2a6ff6 GET /nb/accounts status=200 took=134ms
+2026-11-20 09:01:39.294  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=aad59ca5b4e58add txnRef=TXN-NB-J4DF6S debit posted amount=6199.50 acct=XXXX9036
+2026-11-20 09:01:39.754  INFO 7 --- [nio-8080-exec-24] c.b.nb.transfer.TransferController       : traceId=aad59ca5b4e58add txnRef=TXN-NB-J4DF6S POST /nb/transfer/imps status=200 took=768ms
+2026-11-20 09:01:41.457  INFO 7 --- [nio-8080-exec-24] c.b.nb.payments.LedgerService            : traceId=4de7fda681d050f7 txnRef=TXN-NB-6KTH6A debit posted amount=6601.56 acct=XXXX7512
+2026-11-20 09:01:41.753  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=4de7fda681d050f7 txnRef=TXN-NB-6KTH6A POST /nb/transfer/neft status=200 took=494ms
+2026-11-20 09:01:46.495  INFO 7 --- [nio-8080-exec-37] c.b.nb.payments.LedgerService            : traceId=2b740c82f3ea6536 txnRef=TXN-NB-UKB5X3 debit posted amount=30759.96 acct=XXXX8528
+2026-11-20 09:01:47.057  INFO 7 --- [nio-8080-exec-15] c.b.nb.transfer.TransferController       : traceId=2b740c82f3ea6536 txnRef=TXN-NB-UKB5X3 POST /nb/transfer/imps status=200 took=935ms
+2026-11-20 09:01:49.746  INFO 7 --- [nio-8080-exec-33] c.b.nb.account.AccountController         : traceId=7d8cb9e6f6e7a6d0 GET /nb/accounts status=200 took=105ms
+2026-11-20 09:01:50.123  INFO 7 --- [nio-8080-exec-32] c.b.nb.statement.StatementController     : traceId=a3d4dea0db96d859 GET /nb/statement/export status=200 took=3360ms
+2026-11-20 09:02:00.457  INFO 7 --- [nio-8080-exec-18] c.b.nb.account.AccountController         : traceId=d267e3e4fcaeca4e GET /nb/accounts status=200 took=162ms
+2026-11-20 09:02:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=826MiB heapMax=2048MiB gcPauseMax=19ms threads=193
+2026-11-20 09:02:03.491  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=ef5894829c4cecd2 txnRef=TXN-NB-W3FERB debit posted amount=37520.20 acct=XXXX4761
+2026-11-20 09:02:03.742  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=ef5894829c4cecd2 txnRef=TXN-NB-W3FERB POST /nb/transfer/imps status=200 took=418ms
+2026-11-20 09:02:20.256  INFO 7 --- [ nio-8080-exec-3] c.b.nb.account.AccountController         : traceId=952eb8ad81ffef71 GET /nb/accounts status=200 took=197ms
+2026-11-20 09:02:22.656  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=166dba25cc5bca8f txnRef=TXN-NB-7DJL25 debit posted amount=12406.69 acct=XXXX9835
+2026-11-20 09:02:22.927  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=166dba25cc5bca8f txnRef=TXN-NB-7DJL25 POST /nb/transfer/neft status=200 took=451ms
+2026-11-20 09:02:44.771  INFO 7 --- [nio-8080-exec-23] c.b.nb.auth.LoginController              : traceId=5e9a7c27d15f68c0 POST /nb/login status=200 took=345ms
+2026-11-20 09:02:54.703  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=0a594f413daff074 txnRef=TXN-NB-JXFCZY debit posted amount=23963.94 acct=XXXX7076
+2026-11-20 09:02:55.354  INFO 7 --- [nio-8080-exec-22] c.b.nb.cards.CardPaymentController       : traceId=0a594f413daff074 txnRef=TXN-NB-JXFCZY POST /nb/cards/pay status=200 took=1086ms
+2026-11-20 09:03:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=817MiB heapMax=2048MiB gcPauseMax=21ms threads=188
+2026-11-20 09:03:13.429  INFO 7 --- [nio-8080-exec-12] c.b.nb.account.AccountController         : traceId=3cd024b99b9d79b9 GET /nb/accounts status=200 took=219ms
+2026-11-20 09:03:14.831  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementController     : traceId=8f81e5c7ebfce3f6 GET /nb/statement/export status=200 took=1570ms
+2026-11-20 09:03:15.779  INFO 7 --- [nio-8080-exec-28] c.b.nb.statement.StatementController     : traceId=dd82a706206b46c9 GET /nb/statement/export status=200 took=2783ms
+2026-11-20 09:03:17.037  INFO 7 --- [ nio-8080-exec-1] c.b.nb.payments.LedgerService            : traceId=ceca24295da07975 txnRef=TXN-NB-BGFYAP debit posted amount=12267.69 acct=XXXX1343
+2026-11-20 09:03:17.294  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=ceca24295da07975 txnRef=TXN-NB-BGFYAP POST /nb/transfer/imps status=200 took=428ms
+2026-11-20 09:03:34.483  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=af0134565101c7b2 txnRef=TXN-NB-U7XLHZ debit posted amount=38195.41 acct=XXXX3656
+2026-11-20 09:03:34.767  INFO 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferController       : traceId=af0134565101c7b2 txnRef=TXN-NB-U7XLHZ POST /nb/transfer/imps status=200 took=473ms
+2026-11-20 09:03:43.265  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=38470594274538df txnRef=TXN-NB-KG6E7C debit posted amount=26689.14 acct=XXXX9261
+2026-11-20 09:03:44.016  INFO 7 --- [nio-8080-exec-13] c.b.nb.cards.CardPaymentController       : traceId=38470594274538df txnRef=TXN-NB-KG6E7C POST /nb/cards/pay status=200 took=1250ms
+2026-11-20 09:03:46.433  INFO 7 --- [nio-8080-exec-26] c.b.nb.payments.LedgerService            : traceId=a2443435492e4ef3 txnRef=TXN-NB-CT4M7B debit posted amount=4228.39 acct=XXXX1476
+2026-11-20 09:03:46.726  INFO 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferController       : traceId=a2443435492e4ef3 txnRef=TXN-NB-CT4M7B POST /nb/transfer/imps status=200 took=489ms
+2026-11-20 09:03:49.929  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=32c9902b7a5374c9 txnRef=TXN-NB-DS7PQP debit posted amount=28642.18 acct=XXXX6878
+2026-11-20 09:03:50.205  INFO 7 --- [nio-8080-exec-23] c.b.nb.billpay.BillPayController         : traceId=32c9902b7a5374c9 txnRef=TXN-NB-DS7PQP POST /nb/billpay status=200 took=460ms
+2026-11-20 09:03:56.176  INFO 7 --- [nio-8080-exec-29] c.b.nb.auth.LoginController              : traceId=cb05fd625286cf32 POST /nb/login status=200 took=336ms
+2026-11-20 09:04:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=825MiB heapMax=2048MiB gcPauseMax=29ms threads=214
+2026-11-20 09:04:01.854  INFO 7 --- [nio-8080-exec-23] c.b.nb.auth.LoginController              : traceId=abe727e4266fe083 POST /nb/login status=200 took=163ms
+2026-11-20 09:04:03.372  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=9599b414f7c97961 txnRef=TXN-NB-NFBUKG debit posted amount=31061.91 acct=XXXX7259
+2026-11-20 09:04:03.727  INFO 7 --- [ nio-8080-exec-5] c.b.nb.cards.CardPaymentController       : traceId=9599b414f7c97961 txnRef=TXN-NB-NFBUKG POST /nb/cards/pay status=200 took=592ms
+2026-11-20 09:04:28.302  INFO 7 --- [nio-8080-exec-22] c.b.nb.auth.OtpController                : traceId=28bd3167cfe96f96 POST /nb/otp/verify status=200 took=87ms
+2026-11-20 09:04:36.147  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=410100c870a607e5 txnRef=TXN-NB-7AVRPK debit posted amount=22868.64 acct=XXXX9326
+2026-11-20 09:04:36.601  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=410100c870a607e5 txnRef=TXN-NB-7AVRPK POST /nb/transfer/imps status=200 took=756ms
+2026-11-20 09:04:42.140  INFO 7 --- [nio-8080-exec-17] c.b.nb.statement.StatementController     : traceId=d1408e13fa119d68 GET /nb/statement/export status=200 took=1630ms
+2026-11-20 09:04:52.894  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=d351da00cf727b35 txnRef=TXN-NB-Y8SZ5G debit posted amount=13140.54 acct=XXXX4576
+2026-11-20 09:04:53.133  INFO 7 --- [nio-8080-exec-31] c.b.nb.payments.LedgerService            : traceId=e254159090bf7996 txnRef=TXN-NB-AV9AM5 debit posted amount=13299.37 acct=XXXX5752
+2026-11-20 09:04:53.413  INFO 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferController       : traceId=d351da00cf727b35 txnRef=TXN-NB-Y8SZ5G POST /nb/transfer/imps status=200 took=865ms
+2026-11-20 09:04:53.692  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=e254159090bf7996 txnRef=TXN-NB-AV9AM5 POST /nb/transfer/imps status=200 took=931ms
+2026-11-20 09:05:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=891MiB heapMax=2048MiB gcPauseMax=58ms threads=180
+2026-11-20 09:05:12.084  INFO 7 --- [nio-8080-exec-10] c.b.nb.auth.OtpController                : traceId=dc1f7f361db87ec8 POST /nb/otp/verify status=200 took=197ms
+2026-11-20 09:05:14.968  INFO 7 --- [ nio-8080-exec-5] c.b.nb.auth.LoginController              : traceId=7ef69637f6c56df0 POST /nb/login status=200 took=260ms
+2026-11-20 09:05:25.050  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=d1dc7cf56c45e2c0 txnRef=TXN-NB-LFD4MH debit posted amount=20581.43 acct=XXXX9319
+2026-11-20 09:05:25.592  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=d1dc7cf56c45e2c0 txnRef=TXN-NB-LFD4MH POST /nb/transfer/imps status=200 took=904ms
+2026-11-20 09:05:26.136  INFO 7 --- [ nio-8080-exec-5] c.b.nb.account.AccountController         : traceId=f6efac124af0ddde GET /nb/accounts status=200 took=123ms
+2026-11-20 09:05:26.211  INFO 7 --- [nio-8080-exec-34] c.b.nb.auth.LoginController              : traceId=417ecc7045989a03 POST /nb/login status=200 took=285ms
+2026-11-20 09:05:32.403  INFO 7 --- [nio-8080-exec-22] c.b.nb.auth.LoginController              : traceId=14ee00a3d03a7625 POST /nb/login status=200 took=186ms
+2026-11-20 09:05:38.470  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=ac4d2320c983db1b txnRef=TXN-NB-EUUBKR debit posted amount=17747.89 acct=XXXX7185
+2026-11-20 09:05:39.076  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=ac4d2320c983db1b txnRef=TXN-NB-EUUBKR POST /nb/transfer/imps status=200 took=1010ms
+2026-11-20 09:05:59.678  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=fc3d0ba3346670f7 txnRef=TXN-NB-94YS8F debit posted amount=1441.10 acct=XXXX4473
+2026-11-20 09:06:00.032  INFO 7 --- [nio-8080-exec-16] c.b.nb.transfer.TransferController       : traceId=fc3d0ba3346670f7 txnRef=TXN-NB-94YS8F POST /nb/transfer/neft status=200 took=590ms
+2026-11-20 09:06:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=794MiB heapMax=2048MiB gcPauseMax=56ms threads=201
+2026-11-20 09:06:05.827  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=ffc67169fc5f40f0 txnRef=TXN-NB-9DEARJ debit posted amount=19978.01 acct=XXXX6524
+2026-11-20 09:06:06.231  INFO 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferController       : traceId=ffc67169fc5f40f0 txnRef=TXN-NB-9DEARJ POST /nb/transfer/imps status=200 took=673ms
+2026-11-20 09:06:12.354  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=c97e2b214b974ecf txnRef=TXN-NB-Q2BVUP debit posted amount=12541.07 acct=XXXX7819
+2026-11-20 09:06:12.768  INFO 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferController       : traceId=c97e2b214b974ecf txnRef=TXN-NB-Q2BVUP POST /nb/transfer/neft status=200 took=690ms
+2026-11-20 09:06:13.215  INFO 7 --- [nio-8080-exec-34] c.b.nb.auth.LoginController              : traceId=21143a0232d34144 POST /nb/login status=200 took=172ms
+2026-11-20 09:06:18.074  INFO 7 --- [nio-8080-exec-13] c.b.nb.auth.OtpController                : traceId=ee683af34f8ed866 POST /nb/otp/verify status=200 took=140ms
+2026-11-20 09:06:19.462  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=8f6f01d14076e41c txnRef=TXN-NB-6Q2SR3 debit posted amount=10497.69 acct=XXXX5552
+2026-11-20 09:06:20.013  INFO 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferController       : traceId=8f6f01d14076e41c txnRef=TXN-NB-6Q2SR3 POST /nb/transfer/imps status=200 took=918ms
+2026-11-20 09:06:31.205  INFO 7 --- [nio-8080-exec-29] c.b.nb.auth.LoginController              : traceId=663f5b3cecd10dc8 POST /nb/login status=200 took=277ms
+2026-11-20 09:06:32.241  INFO 7 --- [ nio-8080-exec-8] c.b.nb.payments.LedgerService            : traceId=a3d73e021f3555af txnRef=TXN-NB-U75Y5Q debit posted amount=14254.31 acct=XXXX6281
+2026-11-20 09:06:32.568  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=a3d73e021f3555af txnRef=TXN-NB-U75Y5Q POST /nb/transfer/imps status=200 took=545ms
+2026-11-20 09:06:45.655  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=871cfacec5542417 txnRef=TXN-NB-J4FQEY debit posted amount=15501.37 acct=XXXX1343
+2026-11-20 09:06:45.885  INFO 7 --- [nio-8080-exec-21] c.b.nb.transfer.TransferController       : traceId=871cfacec5542417 txnRef=TXN-NB-J4FQEY POST /nb/transfer/neft status=200 took=384ms
+2026-11-20 09:06:47.946  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.OtpController                : traceId=0ad53dd4afedbfc2 POST /nb/otp/verify status=200 took=82ms
+2026-11-20 09:06:50.622  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=13a39e1ea620e79c txnRef=TXN-NB-ZW5XLW debit posted amount=20740.10 acct=XXXX8449
+2026-11-20 09:06:50.944  INFO 7 --- [nio-8080-exec-12] c.b.nb.transfer.TransferController       : traceId=13a39e1ea620e79c txnRef=TXN-NB-ZW5XLW POST /nb/transfer/neft status=200 took=536ms
+2026-11-20 09:06:57.827  INFO 7 --- [nio-8080-exec-25] c.b.nb.payments.LedgerService            : traceId=91db690854f82e58 txnRef=TXN-NB-DD66CZ debit posted amount=27996.74 acct=XXXX6048
+2026-11-20 09:06:58.148  INFO 7 --- [nio-8080-exec-17] c.b.nb.transfer.TransferController       : traceId=91db690854f82e58 txnRef=TXN-NB-DD66CZ POST /nb/transfer/imps status=200 took=535ms
+2026-11-20 09:06:58.765  INFO 7 --- [nio-8080-exec-38] c.b.nb.account.AccountController         : traceId=3327755a3601b13e GET /nb/accounts status=200 took=210ms
+2026-11-20 09:07:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=789MiB heapMax=2048MiB gcPauseMax=19ms threads=184
+2026-11-20 09:07:08.675  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginController              : traceId=83d482169b544900 POST /nb/login status=200 took=273ms
+2026-11-20 09:07:23.952  INFO 7 --- [nio-8080-exec-11] c.b.nb.account.AccountController         : traceId=1464c3513f5b5218 GET /nb/accounts status=200 took=168ms
+2026-11-20 09:07:44.983  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=c0a0cdb050909cd3 txnRef=TXN-NB-SUTENP debit posted amount=31855.77 acct=XXXX6674
+2026-11-20 09:07:45.491  INFO 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferController       : traceId=c0a0cdb050909cd3 txnRef=TXN-NB-SUTENP POST /nb/transfer/neft status=200 took=847ms
+2026-11-20 09:07:46.592  INFO 7 --- [nio-8080-exec-18] c.b.nb.account.AccountController         : traceId=b08a229d31c40ed3 GET /nb/accounts status=200 took=207ms
+2026-11-20 09:07:46.615  INFO 7 --- [nio-8080-exec-27] c.b.nb.payments.LedgerService            : traceId=54d841bdecd521bb txnRef=TXN-NB-7ZMS25 debit posted amount=2465.84 acct=XXXX7702
+2026-11-20 09:07:47.017  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=54d841bdecd521bb txnRef=TXN-NB-7ZMS25 POST /nb/transfer/imps status=200 took=670ms
+2026-11-20 09:07:53.154  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=1b4a3f65d6cf1457 txnRef=TXN-NB-W9WL9Y debit posted amount=1490.23 acct=XXXX2165
+2026-11-20 09:07:53.434  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=1b4a3f65d6cf1457 txnRef=TXN-NB-W9WL9Y POST /nb/transfer/neft status=200 took=468ms
+2026-11-20 09:08:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=784MiB heapMax=2048MiB gcPauseMax=45ms threads=219
+2026-11-20 09:08:01.500  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=a4ecbb3190fb92a4 txnRef=TXN-NB-7A3AJY debit posted amount=2201.75 acct=XXXX9336
+2026-11-20 09:08:02.130  INFO 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferController       : traceId=a4ecbb3190fb92a4 txnRef=TXN-NB-7A3AJY POST /nb/transfer/imps status=200 took=1051ms
+2026-11-20 09:08:09.675  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=af918a4729238a2a txnRef=TXN-NB-FGWCN5 debit posted amount=31846.67 acct=XXXX2420
+2026-11-20 09:08:10.280  INFO 7 --- [nio-8080-exec-40] c.b.nb.transfer.TransferController       : traceId=af918a4729238a2a txnRef=TXN-NB-FGWCN5 POST /nb/transfer/imps status=200 took=1009ms
+2026-11-20 09:08:12.150  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=332d8ff47735b718 txnRef=TXN-NB-UJ8W2T debit posted amount=33747.57 acct=XXXX7474
+2026-11-20 09:08:12.484  INFO 7 --- [nio-8080-exec-22] c.b.nb.transfer.TransferController       : traceId=332d8ff47735b718 txnRef=TXN-NB-UJ8W2T POST /nb/transfer/neft status=200 took=557ms
+2026-11-20 09:08:13.405  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=978accbf836a0086 txnRef=TXN-NB-5DBQDH debit posted amount=11292.14 acct=XXXX9573
+2026-11-20 09:08:14.042  INFO 7 --- [nio-8080-exec-38] c.b.nb.cards.CardPaymentController       : traceId=978accbf836a0086 txnRef=TXN-NB-5DBQDH POST /nb/cards/pay status=200 took=1062ms
+2026-11-20 09:08:29.394  INFO 7 --- [nio-8080-exec-23] c.b.nb.account.AccountController         : traceId=a56cccb9f5374170 GET /nb/accounts status=200 took=223ms
+2026-11-20 09:08:40.411  INFO 7 --- [nio-8080-exec-32] c.b.nb.payments.LedgerService            : traceId=463897707a9d41b0 txnRef=TXN-NB-C8L2K2 debit posted amount=4175.21 acct=XXXX3220
+2026-11-20 09:08:40.917  INFO 7 --- [nio-8080-exec-24] c.b.nb.transfer.TransferController       : traceId=463897707a9d41b0 txnRef=TXN-NB-C8L2K2 POST /nb/transfer/neft status=200 took=843ms
+2026-11-20 09:08:44.468  INFO 7 --- [nio-8080-exec-36] c.b.nb.account.AccountController         : traceId=af5edf373d0b2aaa GET /nb/accounts status=200 took=157ms
+2026-11-20 09:08:47.571  INFO 7 --- [nio-8080-exec-31] c.b.nb.payments.LedgerService            : traceId=f11ab61c3b504acc txnRef=TXN-NB-FBJVMH debit posted amount=21374.86 acct=XXXX1342
+2026-11-20 09:08:48.342  INFO 7 --- [nio-8080-exec-28] c.b.nb.cards.CardPaymentController       : traceId=f11ab61c3b504acc txnRef=TXN-NB-FBJVMH POST /nb/cards/pay status=200 took=1285ms
+2026-11-20 09:09:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=840MiB heapMax=2048MiB gcPauseMax=50ms threads=192
+2026-11-20 09:09:03.636  INFO 7 --- [nio-8080-exec-15] c.b.nb.statement.StatementController     : traceId=87570897c8c4505a GET /nb/statement/export status=200 took=3870ms
+2026-11-20 09:09:04.533  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=856471e8bce82b08 txnRef=TXN-NB-SLSURQ debit posted amount=36662.17 acct=XXXX3998
+2026-11-20 09:09:04.864  INFO 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferController       : traceId=856471e8bce82b08 txnRef=TXN-NB-SLSURQ POST /nb/transfer/neft status=200 took=551ms
+2026-11-20 09:09:34.083  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=39cfbf1f46f08371 txnRef=TXN-NB-ACLHTR debit posted amount=4836.15 acct=XXXX5534
+2026-11-20 09:09:34.508  INFO 7 --- [nio-8080-exec-20] c.b.nb.cards.CardPaymentController       : traceId=39cfbf1f46f08371 txnRef=TXN-NB-ACLHTR POST /nb/cards/pay status=200 took=708ms
+2026-11-20 09:09:36.471  INFO 7 --- [nio-8080-exec-26] c.b.nb.auth.LoginController              : traceId=b8dc4dea8b84b680 POST /nb/login status=200 took=285ms
+2026-11-20 09:09:48.331  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=8567dc6ef7d1d5f6 txnRef=TXN-NB-MPP5XA debit posted amount=1412.56 acct=XXXX3168
+2026-11-20 09:09:48.893  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=8567dc6ef7d1d5f6 txnRef=TXN-NB-MPP5XA POST /nb/transfer/imps status=200 took=936ms
+2026-11-20 09:09:51.888  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=f0f859ee069f6203 txnRef=TXN-NB-WR9NR4 debit posted amount=32889.40 acct=XXXX9391
+2026-11-20 09:09:52.294  INFO 7 --- [nio-8080-exec-28] c.b.nb.transfer.TransferController       : traceId=f0f859ee069f6203 txnRef=TXN-NB-WR9NR4 POST /nb/transfer/imps status=200 took=676ms
+2026-11-20 09:09:54.669  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=152ef97d88146b34 txnRef=TXN-NB-2GFL7C debit posted amount=16350.11 acct=XXXX7912
+2026-11-20 09:09:55.288  INFO 7 --- [nio-8080-exec-21] c.b.nb.transfer.TransferController       : traceId=152ef97d88146b34 txnRef=TXN-NB-2GFL7C POST /nb/transfer/imps status=200 took=1032ms
+2026-11-20 09:10:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=831MiB heapMax=2048MiB gcPauseMax=27ms threads=188
+2026-11-20 09:10:05.190  INFO 7 --- [nio-8080-exec-35] c.b.nb.account.AccountController         : traceId=bd1c631ab86ed070 GET /nb/accounts status=200 took=91ms
+2026-11-20 09:10:11.742  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=70911b7fb55a6849 txnRef=TXN-NB-XQQ5WZ debit posted amount=29618.96 acct=XXXX7145
+2026-11-20 09:10:11.995  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=70911b7fb55a6849 txnRef=TXN-NB-XQQ5WZ POST /nb/transfer/imps status=200 took=421ms
+2026-11-20 09:10:33.712  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=d4164c92eebbe3ac txnRef=TXN-NB-8W2U29 debit posted amount=16368.03 acct=XXXX5090
+2026-11-20 09:10:33.969  INFO 7 --- [nio-8080-exec-31] c.b.nb.transfer.TransferController       : traceId=d4164c92eebbe3ac txnRef=TXN-NB-8W2U29 POST /nb/transfer/neft status=200 took=430ms
+2026-11-20 09:10:38.749  INFO 7 --- [nio-8080-exec-22] c.b.nb.statement.StatementController     : traceId=8b48fba41f58e79d GET /nb/statement/export status=200 took=27191ms
+2026-11-20 09:10:39.065  INFO 7 --- [nio-8080-exec-35] c.b.nb.statement.StatementController     : traceId=b63926027042731c GET /nb/statement/export status=200 took=36674ms
+2026-11-20 09:10:45.173  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=e2ed6d05ba2b0cb5 txnRef=TXN-NB-UVX8DN debit posted amount=7718.21 acct=XXXX3070
+2026-11-20 09:10:45.733  INFO 7 --- [ nio-8080-exec-9] c.b.nb.billpay.BillPayController         : traceId=e2ed6d05ba2b0cb5 txnRef=TXN-NB-UVX8DN POST /nb/billpay status=200 took=934ms
+2026-11-20 09:10:47.692  INFO 7 --- [ nio-8080-exec-7] c.b.nb.account.AccountController         : traceId=254630a26fc041ef GET /nb/accounts status=200 took=118ms
+2026-11-20 09:11:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=788MiB heapMax=2048MiB gcPauseMax=50ms threads=189
+2026-11-20 09:11:06.872  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=44c317ecec78719c txnRef=TXN-NB-WXY9E7 debit posted amount=18218.51 acct=XXXX1178
+2026-11-20 09:11:07.173  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=44c317ecec78719c txnRef=TXN-NB-WXY9E7 POST /nb/transfer/neft status=200 took=503ms
+2026-11-20 09:11:13.191  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=eef80a01ea216321 txnRef=TXN-NB-3SJAY3 debit posted amount=5269.49 acct=XXXX1903
+2026-11-20 09:11:13.766  INFO 7 --- [ nio-8080-exec-1] c.b.nb.billpay.BillPayController         : traceId=eef80a01ea216321 txnRef=TXN-NB-3SJAY3 POST /nb/billpay status=200 took=958ms
+2026-11-20 09:11:16.618  INFO 7 --- [nio-8080-exec-31] c.b.nb.auth.OtpController                : traceId=66992b93bd7b0bb7 POST /nb/otp/verify status=200 took=129ms
+2026-11-20 09:11:35.051  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=e717b9a36596174e txnRef=TXN-NB-794LH7 debit posted amount=22352.13 acct=XXXX8669
+2026-11-20 09:11:35.317  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=e717b9a36596174e txnRef=TXN-NB-794LH7 POST /nb/transfer/neft status=200 took=444ms
+2026-11-20 09:11:49.950  INFO 7 --- [nio-8080-exec-14] c.b.nb.auth.LoginController              : traceId=466a99dd8edd1213 POST /nb/login status=200 took=191ms
+2026-11-20 09:11:57.113  INFO 7 --- [nio-8080-exec-24] c.b.nb.statement.StatementController     : traceId=e9529b285f485f04 GET /nb/statement/export status=200 took=35645ms
+2026-11-20 09:12:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=900MiB heapMax=2048MiB gcPauseMax=39ms threads=184
+2026-11-20 09:12:01.458  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=2ebdc7262f3cee1f txnRef=TXN-NB-LUYCJB debit posted amount=38994.88 acct=XXXX6360
+2026-11-20 09:12:02.422  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=2ebdc7262f3cee1f txnRef=TXN-NB-LUYCJB POST /nb/transfer/neft status=200 took=1607ms
+2026-11-20 09:12:10.039  INFO 7 --- [nio-8080-exec-22] c.b.nb.auth.LoginController              : traceId=54c371eb333f94dc POST /nb/login status=200 took=265ms
+2026-11-20 09:12:22.940  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=3e13f11477c139c2 txnRef=TXN-NB-XMH7TL debit posted amount=33254.55 acct=XXXX6905
+2026-11-20 09:12:24.294  INFO 7 --- [nio-8080-exec-24] c.b.nb.transfer.TransferController       : traceId=3e13f11477c139c2 txnRef=TXN-NB-XMH7TL POST /nb/transfer/neft status=200 took=2257ms
+2026-11-20 09:12:29.062  INFO 7 --- [nio-8080-exec-34] c.b.nb.account.AccountController         : traceId=cec993fc6aa2d71b GET /nb/accounts status=200 took=159ms
+2026-11-20 09:12:37.275 ERROR 7 --- [ nio-8080-exec-9] c.b.nb.transfer.TransferService          : traceId=973a40ba235c2b92 txnRef=TXN-NB-FN9AE4 POST /nb/transfer/neft failed status=500 took=30186ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:12:41.506  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=d916f4d1832c4ec5 txnRef=TXN-NB-R2GMFS debit posted amount=5152.49 acct=XXXX2435
+2026-11-20 09:12:43.325  INFO 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferController       : traceId=d916f4d1832c4ec5 txnRef=TXN-NB-R2GMFS POST /nb/transfer/neft status=200 took=3033ms
+2026-11-20 09:12:43.453 ERROR 7 --- [ nio-8080-exec-9] c.b.nb.transfer.TransferService          : traceId=fdc8d3f16c9ae416 txnRef=TXN-NB-97KT2H POST /nb/transfer/neft failed status=500 took=30032ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:12:47.535  INFO 7 --- [ nio-8080-exec-9] c.b.nb.auth.LoginController              : traceId=b9b2024e92080675 POST /nb/login status=200 took=366ms
+2026-11-20 09:12:49.903  INFO 7 --- [nio-8080-exec-28] c.b.nb.account.AccountController         : traceId=f69c776220c4dc0c GET /nb/accounts status=200 took=97ms
+2026-11-20 09:12:51.690  INFO 7 --- [nio-8080-exec-26] c.b.nb.statement.StatementController     : traceId=d7c944c54fa0ab6a GET /nb/statement/export status=200 took=32522ms
+2026-11-20 09:13:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=808MiB heapMax=2048MiB gcPauseMax=51ms threads=186
+2026-11-20 09:13:08.945  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=f89bc642654684c5 txnRef=TXN-NB-BYRGC6 debit posted amount=25020.77 acct=XXXX8557
+2026-11-20 09:13:12.730  INFO 7 --- [nio-8080-exec-38] c.b.nb.transfer.TransferController       : traceId=f89bc642654684c5 txnRef=TXN-NB-BYRGC6 POST /nb/transfer/imps status=200 took=6308ms
+2026-11-20 09:13:18.014  INFO 7 --- [nio-8080-exec-13] c.b.nb.auth.LoginController              : traceId=484e608ea7ce6272 POST /nb/login status=200 took=126ms
+2026-11-20 09:13:22.717 ERROR 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferService          : traceId=7cf89687812bd094 txnRef=TXN-NB-WNPE8J POST /nb/transfer/neft failed status=500 took=30058ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:13:23.930 ERROR 7 --- [ nio-8080-exec-7] c.b.nb.transfer.TransferService          : traceId=b249bb2a5c370756 txnRef=TXN-NB-VDR3ZD POST /nb/transfer/neft failed status=500 took=30358ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:13:33.756 ERROR 7 --- [ nio-8080-exec-5] c.b.nb.cards.CardPaymentService          : traceId=b924232e07be1302 txnRef=TXN-NB-NP64QF POST /nb/cards/pay failed status=500 took=30102ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:13:34.178  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=fd12c76d6006b2de txnRef=TXN-NB-2Y58MM debit posted amount=22484.20 acct=XXXX5812
+2026-11-20 09:13:38.106  INFO 7 --- [nio-8080-exec-20] c.b.nb.cards.CardPaymentController       : traceId=fd12c76d6006b2de txnRef=TXN-NB-2Y58MM POST /nb/cards/pay status=200 took=6546ms
+2026-11-20 09:13:41.236  INFO 7 --- [nio-8080-exec-32] c.b.nb.payments.LedgerService            : traceId=f6afc0c2300a0adf txnRef=TXN-NB-GUVZJC debit posted amount=14001.32 acct=XXXX7535
+2026-11-20 09:13:41.939  INFO 7 --- [nio-8080-exec-15] c.b.nb.account.AccountController         : traceId=12aa927c80f16444 GET /nb/accounts status=200 took=89ms
+2026-11-20 09:13:44.985  INFO 7 --- [nio-8080-exec-19] c.b.nb.billpay.BillPayController         : traceId=f6afc0c2300a0adf txnRef=TXN-NB-GUVZJC POST /nb/billpay status=200 took=6248ms
+2026-11-20 09:13:56.868  INFO 7 --- [ nio-8080-exec-7] c.b.nb.auth.LoginController              : traceId=b6a5411566abbd81 POST /nb/login status=200 took=212ms
+2026-11-20 09:14:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=862MiB heapMax=2048MiB gcPauseMax=29ms threads=206
+2026-11-20 09:14:05.937 ERROR 7 --- [nio-8080-exec-19] c.b.nb.account.AccountService            : traceId=c57cb473122922ec GET /nb/accounts failed status=500 took=30376ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:14:08.207 ERROR 7 --- [nio-8080-exec-40] c.b.nb.cards.CardPaymentService          : traceId=3d75016fa1628328 txnRef=TXN-NB-V8ZYXW POST /nb/cards/pay failed status=500 took=30210ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:14:09.450  INFO 7 --- [nio-8080-exec-39] c.b.nb.statement.StatementController     : traceId=04c66fe0417d92a0 GET /nb/statement/export status=200 took=40541ms
+2026-11-20 09:14:17.797  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=7a55893f91c19322 txnRef=TXN-NB-UE9VN9 debit posted amount=1930.58 acct=XXXX4846
+2026-11-20 09:14:20.141  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=7a55893f91c19322 txnRef=TXN-NB-UE9VN9 POST /nb/transfer/imps status=200 took=3907ms
+2026-11-20 09:14:22.131 ERROR 7 --- [nio-8080-exec-25] c.b.nb.transfer.TransferService          : traceId=624d3fa62f5bca6c txnRef=TXN-NB-6REYHK POST /nb/transfer/imps failed status=500 took=30244ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:14:23.198  INFO 7 --- [ nio-8080-exec-6] c.b.nb.account.AccountController         : traceId=f8c085235af5af9a GET /nb/accounts status=200 took=194ms
+2026-11-20 09:14:41.887  INFO 7 --- [nio-8080-exec-34] c.b.nb.statement.StatementController     : traceId=da16d1066b9dc3d3 GET /nb/statement/export status=200 took=40448ms
+2026-11-20 09:14:48.051  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=f39d0e1d739b14aa txnRef=TXN-NB-ZXXJZE debit posted amount=8637.17 acct=XXXX7563
+2026-11-20 09:14:50.228 ERROR 7 --- [ nio-8080-exec-2] c.b.nb.auth.LoginService                 : traceId=6494f4d3657e1944 POST /nb/login failed status=500 took=30090ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:14:51.531  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=f39d0e1d739b14aa txnRef=TXN-NB-ZXXJZE POST /nb/transfer/neft status=200 took=5799ms
+2026-11-20 09:14:52.199  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=75cf62209e808a43 txnRef=TXN-NB-4U2JGW debit posted amount=1141.61 acct=XXXX7642
+2026-11-20 09:14:55.202  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=75cf62209e808a43 txnRef=TXN-NB-4U2JGW POST /nb/transfer/imps status=200 took=5004ms
+2026-11-20 09:15:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=853MiB heapMax=2048MiB gcPauseMax=19ms threads=195
+2026-11-20 09:15:04.444  INFO 7 --- [nio-8080-exec-20] c.b.nb.auth.OtpController                : traceId=ce0443d29279107a POST /nb/otp/verify status=200 took=145ms
+2026-11-20 09:15:13.119  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=77fd9c4a8d00dfdb txnRef=TXN-NB-4YBDGZ debit posted amount=38146.36 acct=XXXX2948
+2026-11-20 09:15:16.390  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=77fd9c4a8d00dfdb txnRef=TXN-NB-4YBDGZ POST /nb/transfer/imps status=200 took=5453ms
+2026-11-20 09:15:22.588  INFO 7 --- [nio-8080-exec-20] c.b.nb.statement.StatementController     : traceId=94612d6c1faa0d80 GET /nb/statement/export status=200 took=28614ms
+2026-11-20 09:15:36.253 ERROR 7 --- [ nio-8080-exec-3] c.b.nb.account.AccountService            : traceId=5110e43630d60d2a GET /nb/accounts failed status=500 took=30158ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:15:38.484  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.OtpController                : traceId=75ae141272ad8c2b POST /nb/otp/verify status=200 took=129ms
+2026-11-20 09:15:58.159  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=846215704c9af2be txnRef=TXN-NB-3BDFGC debit posted amount=30991.18 acct=XXXX6799
+2026-11-20 09:16:00.517  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=846215704c9af2be txnRef=TXN-NB-3BDFGC POST /nb/transfer/imps status=200 took=3930ms
+2026-11-20 09:16:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=810MiB heapMax=2048MiB gcPauseMax=37ms threads=182
+2026-11-20 09:16:12.700 ERROR 7 --- [nio-8080-exec-23] c.b.nb.transfer.TransferService          : traceId=22463b13d51e37e0 txnRef=TXN-NB-BV9DKJ POST /nb/transfer/imps failed status=500 took=30257ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:16:14.248 ERROR 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferService          : traceId=fb8e7c00a81022ca txnRef=TXN-NB-2D7AH4 POST /nb/transfer/imps failed status=500 took=30005ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:16:18.015 ERROR 7 --- [nio-8080-exec-30] c.b.nb.account.AccountService            : traceId=d941472efddaaf5c GET /nb/accounts failed status=500 took=30101ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:16:25.052  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=5bbe6fef44821ab5 txnRef=TXN-NB-QY62T2 debit posted amount=27026.11 acct=XXXX6233
+2026-11-20 09:16:25.815 ERROR 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferService          : traceId=b206fcfe9209a6c4 txnRef=TXN-NB-VXGFLK POST /nb/transfer/imps failed status=500 took=30006ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:16:29.639  INFO 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferController       : traceId=5bbe6fef44821ab5 txnRef=TXN-NB-QY62T2 POST /nb/transfer/neft status=200 took=7645ms
+2026-11-20 09:16:38.976 ERROR 7 --- [nio-8080-exec-10] c.b.nb.cards.CardPaymentService          : traceId=7c7347ea37063ce6 txnRef=TXN-NB-8SJNTM POST /nb/cards/pay failed status=500 took=30370ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:16:43.051  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=f923ffdfdaaed4ba txnRef=TXN-NB-M4GHWZ debit posted amount=30723.73 acct=XXXX4376
+2026-11-20 09:16:47.018  INFO 7 --- [nio-8080-exec-22] c.b.nb.cards.CardPaymentController       : traceId=f923ffdfdaaed4ba txnRef=TXN-NB-M4GHWZ POST /nb/cards/pay status=200 took=6612ms
+2026-11-20 09:16:48.980  INFO 7 --- [ nio-8080-exec-8] c.b.nb.auth.OtpController                : traceId=5d25e1ef00d59aa2 POST /nb/otp/verify status=200 took=184ms
+2026-11-20 09:16:57.706 ERROR 7 --- [nio-8080-exec-25] c.b.nb.transfer.TransferService          : traceId=ab98d2f4124d8fd4 txnRef=TXN-NB-25WVJU POST /nb/transfer/neft failed status=500 took=30314ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:17:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=872MiB heapMax=2048MiB gcPauseMax=28ms threads=180
+2026-11-20 09:17:04.905  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.OtpController                : traceId=96ac9c0753eb108c POST /nb/otp/verify status=200 took=158ms
+2026-11-20 09:17:23.874 ERROR 7 --- [ nio-8080-exec-2] c.b.nb.auth.LoginService                 : traceId=599e2f3d242c809a POST /nb/login failed status=500 took=30071ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:17:32.034  INFO 7 --- [nio-8080-exec-38] c.b.nb.payments.LedgerService            : traceId=6f4e44ac5ca788bf txnRef=TXN-NB-DWAYCT debit posted amount=19251.11 acct=XXXX6221
+2026-11-20 09:17:35.284  INFO 7 --- [nio-8080-exec-19] c.b.nb.transfer.TransferController       : traceId=6f4e44ac5ca788bf txnRef=TXN-NB-DWAYCT POST /nb/transfer/neft status=200 took=5417ms
+2026-11-20 09:17:36.726 ERROR 7 --- [nio-8080-exec-12] c.b.nb.transfer.TransferService          : traceId=046e4faf79f87636 txnRef=TXN-NB-2XBDM4 POST /nb/transfer/neft failed status=500 took=30388ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:17:42.842  INFO 7 --- [nio-8080-exec-15] c.b.nb.statement.StatementController     : traceId=066bd078da22ff8d GET /nb/statement/export status=200 took=36890ms
+2026-11-20 09:17:46.636  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=4ab78105f89603b4 txnRef=TXN-NB-Q8TAZZ debit posted amount=36738.74 acct=XXXX3358
+2026-11-20 09:17:49.212  INFO 7 --- [nio-8080-exec-22] c.b.nb.transfer.TransferController       : traceId=4ab78105f89603b4 txnRef=TXN-NB-Q8TAZZ POST /nb/transfer/imps status=200 took=4293ms
+2026-11-20 09:17:52.546  INFO 7 --- [nio-8080-exec-28] c.b.nb.auth.OtpController                : traceId=7f5f789af7d76316 POST /nb/otp/verify status=200 took=104ms
+2026-11-20 09:17:53.691 ERROR 7 --- [nio-8080-exec-26] c.b.nb.cards.CardPaymentService          : traceId=ed8ac8c11b1ab6e7 txnRef=TXN-NB-B2PBKL POST /nb/cards/pay failed status=500 took=30307ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:17:55.070  INFO 7 --- [nio-8080-exec-14] c.b.nb.statement.StatementController     : traceId=33937419a74af473 GET /nb/statement/export status=200 took=36424ms
+2026-11-20 09:18:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=817MiB heapMax=2048MiB gcPauseMax=23ms threads=197
+2026-11-20 09:18:06.265  INFO 7 --- [nio-8080-exec-31] c.b.nb.account.AccountController         : traceId=25803d01c0217782 GET /nb/accounts status=200 took=160ms
+2026-11-20 09:18:07.394  INFO 7 --- [ nio-8080-exec-6] c.b.nb.payments.LedgerService            : traceId=79fa6d7f4f93e73b txnRef=TXN-NB-JYVJ5X debit posted amount=14483.98 acct=XXXX7072
+2026-11-20 09:18:09.712  INFO 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferController       : traceId=79fa6d7f4f93e73b txnRef=TXN-NB-JYVJ5X POST /nb/transfer/neft status=200 took=3863ms
+2026-11-20 09:18:18.301  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=e5e0740c80483e98 txnRef=TXN-NB-YEE799 debit posted amount=34377.95 acct=XXXX7687
+2026-11-20 09:18:20.900  INFO 7 --- [nio-8080-exec-10] c.b.nb.auth.LoginController              : traceId=a9378dd72de25c17 POST /nb/login status=200 took=310ms
+2026-11-20 09:18:23.027  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=e5e0740c80483e98 txnRef=TXN-NB-YEE799 POST /nb/transfer/imps status=200 took=7877ms
+2026-11-20 09:18:35.222  INFO 7 --- [ nio-8080-exec-6] c.b.nb.auth.OtpController                : traceId=6eda8540e6236628 POST /nb/otp/verify status=200 took=164ms
+2026-11-20 09:18:38.031 ERROR 7 --- [ nio-8080-exec-9] c.b.nb.transfer.TransferService          : traceId=c825e0d368c26143 txnRef=TXN-NB-3B3SMN POST /nb/transfer/neft failed status=500 took=30174ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:18:50.124  INFO 7 --- [nio-8080-exec-40] c.b.nb.auth.LoginController              : traceId=b5330cf2d0210e3e POST /nb/login status=200 took=287ms
+2026-11-20 09:18:55.801  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=d012368279219da8 txnRef=TXN-NB-BYMKW6 debit posted amount=17550.83 acct=XXXX8582
+2026-11-20 09:19:00.198  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=d012368279219da8 txnRef=TXN-NB-BYMKW6 POST /nb/transfer/imps status=200 took=7328ms
+2026-11-20 09:19:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=833MiB heapMax=2048MiB gcPauseMax=46ms threads=220
+2026-11-20 09:19:12.009 ERROR 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferService          : traceId=ec3112c69f8d2bdd txnRef=TXN-NB-CTZ6DD POST /nb/transfer/neft failed status=500 took=30299ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:19:31.640 ERROR 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferService          : traceId=12390a5e4d43a65d txnRef=TXN-NB-UDKPEA POST /nb/transfer/neft failed status=500 took=30107ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:19:35.552  INFO 7 --- [nio-8080-exec-20] c.b.nb.auth.OtpController                : traceId=e91c6dcbd7c2f800 POST /nb/otp/verify status=200 took=121ms
+2026-11-20 09:19:39.376  INFO 7 --- [nio-8080-exec-31] c.b.nb.statement.StatementController     : traceId=965046d16fd00082 GET /nb/statement/export status=200 took=25793ms
+2026-11-20 09:19:58.313  INFO 7 --- [nio-8080-exec-27] c.b.nb.auth.OtpController                : traceId=05dc654e1f2221ea POST /nb/otp/verify status=200 took=164ms
+2026-11-20 09:20:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=893MiB heapMax=2048MiB gcPauseMax=56ms threads=211
+2026-11-20 09:20:05.222  INFO 7 --- [ nio-8080-exec-4] c.b.nb.account.AccountController         : traceId=03bdb409bbae4e45 GET /nb/accounts status=200 took=119ms
+2026-11-20 09:20:17.446 ERROR 7 --- [nio-8080-exec-22] c.b.nb.transfer.TransferService          : traceId=0a521d401a1f2b06 txnRef=TXN-NB-P6R785 POST /nb/transfer/imps failed status=500 took=30165ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:20:21.161 ERROR 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferService          : traceId=5db0999c6084b279 txnRef=TXN-NB-8ZT8SK POST /nb/transfer/neft failed status=500 took=30279ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:20:30.209  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=ff2ae983ce86933c txnRef=TXN-NB-NSQAJB debit posted amount=15718.13 acct=XXXX7206
+2026-11-20 09:20:33.270  INFO 7 --- [ nio-8080-exec-9] c.b.nb.transfer.TransferController       : traceId=ff2ae983ce86933c txnRef=TXN-NB-NSQAJB POST /nb/transfer/neft status=200 took=5102ms
+2026-11-20 09:20:43.428  INFO 7 --- [ nio-8080-exec-2] c.b.nb.auth.LoginController              : traceId=9128aa62fc8859d5 POST /nb/login status=200 took=199ms
+2026-11-20 09:20:48.967  INFO 7 --- [nio-8080-exec-29] c.b.nb.statement.StatementController     : traceId=2fa5f0567c2c9af0 GET /nb/statement/export status=200 took=28275ms
+2026-11-20 09:20:53.156 ERROR 7 --- [nio-8080-exec-16] c.b.nb.transfer.TransferService          : traceId=00f61de8f4bedc48 txnRef=TXN-NB-ZJCMBD POST /nb/transfer/neft failed status=500 took=30282ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:21:00.580  INFO 7 --- [nio-8080-exec-32] c.b.nb.auth.OtpController                : traceId=78991635378733e3 POST /nb/otp/verify status=200 took=93ms
+2026-11-20 09:21:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=853MiB heapMax=2048MiB gcPauseMax=35ms threads=216
+2026-11-20 09:21:06.701 ERROR 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferService          : traceId=9bacb8d65fa96d5a txnRef=TXN-NB-PAUXC4 POST /nb/transfer/imps failed status=500 took=30133ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:21:08.877  INFO 7 --- [ nio-8080-exec-8] c.b.nb.statement.StatementController     : traceId=bd521680fd40a038 GET /nb/statement/export status=200 took=36205ms
+2026-11-20 09:21:10.582  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=59505ae2a45448ae txnRef=TXN-NB-595ZEV debit posted amount=37208.91 acct=XXXX5594
+2026-11-20 09:21:14.242  INFO 7 --- [nio-8080-exec-38] c.b.nb.transfer.TransferController       : traceId=59505ae2a45448ae txnRef=TXN-NB-595ZEV POST /nb/transfer/neft status=200 took=6100ms
+2026-11-20 09:21:17.687  INFO 7 --- [nio-8080-exec-13] c.b.nb.auth.LoginController              : traceId=892e53b181e294f6 POST /nb/login status=200 took=158ms
+2026-11-20 09:21:18.579  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementController     : traceId=951bf26ce6c94a4b GET /nb/statement/export status=200 took=32343ms
+2026-11-20 09:21:18.779  INFO 7 --- [ nio-8080-exec-2] c.b.nb.auth.OtpController                : traceId=7800da86e6ed7da4 POST /nb/otp/verify status=200 took=101ms
+2026-11-20 09:21:36.058 ERROR 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferService          : traceId=aaf295f19e212c0c txnRef=TXN-NB-Z538V3 POST /nb/transfer/neft failed status=500 took=30027ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:21:38.764  INFO 7 --- [nio-8080-exec-38] c.b.nb.statement.StatementController     : traceId=44af72c3e90b8645 GET /nb/statement/export status=200 took=33148ms
+2026-11-20 09:21:51.586  INFO 7 --- [nio-8080-exec-39] c.b.nb.auth.LoginController              : traceId=5b095ba9a1849220 POST /nb/login status=200 took=368ms
+2026-11-20 09:21:52.639 ERROR 7 --- [nio-8080-exec-30] c.b.nb.billpay.BillPayService            : traceId=c2b0b22655789ae4 txnRef=TXN-NB-36CRGU POST /nb/billpay failed status=500 took=30087ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:22:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=886MiB heapMax=2048MiB gcPauseMax=44ms threads=186
+2026-11-20 09:22:24.748 ERROR 7 --- [nio-8080-exec-35] c.b.nb.billpay.BillPayService            : traceId=f5594f752e05d037 txnRef=TXN-NB-84UVYQ POST /nb/billpay failed status=500 took=30392ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:22:30.560  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=0c2097f5d11d33b4 txnRef=TXN-NB-K9SFSS debit posted amount=25197.27 acct=XXXX1280
+2026-11-20 09:22:31.508  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=06feef8f109547f7 txnRef=TXN-NB-C4GD3R debit posted amount=23668.92 acct=XXXX8995
+2026-11-20 09:22:33.504  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=0c2097f5d11d33b4 txnRef=TXN-NB-K9SFSS POST /nb/transfer/neft status=200 took=4906ms
+2026-11-20 09:22:35.485  INFO 7 --- [nio-8080-exec-12] c.b.nb.billpay.BillPayController         : traceId=06feef8f109547f7 txnRef=TXN-NB-C4GD3R POST /nb/billpay status=200 took=6627ms
+2026-11-20 09:22:38.018 ERROR 7 --- [nio-8080-exec-35] c.b.nb.auth.LoginService                 : traceId=04f087ca094b0002 POST /nb/login failed status=500 took=30029ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:22:40.205  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=bb539f790636e2cf txnRef=TXN-NB-CCMLSN debit posted amount=23081.65 acct=XXXX8907
+2026-11-20 09:22:41.991  INFO 7 --- [nio-8080-exec-12] c.b.nb.account.AccountController         : traceId=1cf396af2933c0d7 GET /nb/accounts status=200 took=225ms
+2026-11-20 09:22:43.827  INFO 7 --- [ nio-8080-exec-2] c.b.nb.billpay.BillPayController         : traceId=bb539f790636e2cf txnRef=TXN-NB-CCMLSN POST /nb/billpay status=200 took=6036ms
+2026-11-20 09:22:44.941 ERROR 7 --- [nio-8080-exec-12] c.b.nb.transfer.TransferService          : traceId=2917b72afa75c717 txnRef=TXN-NB-V5BSBB POST /nb/transfer/neft failed status=500 took=30165ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:22:50.295  INFO 7 --- [nio-8080-exec-26] c.b.nb.auth.OtpController                : traceId=3b293198ca1b9462 POST /nb/otp/verify status=200 took=115ms
+2026-11-20 09:23:00.614  INFO 7 --- [nio-8080-exec-22] c.b.nb.statement.StatementController     : traceId=30a59c55130b44ab GET /nb/statement/export status=200 took=30018ms
+2026-11-20 09:23:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=883MiB heapMax=2048MiB gcPauseMax=40ms threads=218
+2026-11-20 09:23:02.072 ERROR 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginService                 : traceId=dd0e15cbbd8ad7ae POST /nb/login failed status=500 took=30373ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:23:02.347 ERROR 7 --- [nio-8080-exec-28] c.b.nb.billpay.BillPayService            : traceId=c7ae46d9e459140a txnRef=TXN-NB-B6ALRW POST /nb/billpay failed status=500 took=30279ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:23:08.607 ERROR 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferService          : traceId=61e74f42158a77ff txnRef=TXN-NB-4BQ3FW POST /nb/transfer/neft failed status=500 took=30377ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:23:16.037  INFO 7 --- [nio-8080-exec-34] c.b.nb.payments.LedgerService            : traceId=e823e6dc12fb0aa3 txnRef=TXN-NB-NSFQ76 debit posted amount=16528.10 acct=XXXX1407
+2026-11-20 09:23:21.216  INFO 7 --- [nio-8080-exec-37] c.b.nb.billpay.BillPayController         : traceId=e823e6dc12fb0aa3 txnRef=TXN-NB-NSFQ76 POST /nb/billpay status=200 took=8632ms
+2026-11-20 09:23:39.319  INFO 7 --- [nio-8080-exec-23] c.b.nb.auth.OtpController                : traceId=acfdef6daa36977f POST /nb/otp/verify status=200 took=79ms
+2026-11-20 09:23:44.177 ERROR 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferService          : traceId=f3f0beff34e44d75 txnRef=TXN-NB-9K73J7 POST /nb/transfer/imps failed status=500 took=30108ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:23:45.581 ERROR 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferService          : traceId=9406c49004d8a860 txnRef=TXN-NB-ALS938 POST /nb/transfer/imps failed status=500 took=30383ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:23:49.253 ERROR 7 --- [nio-8080-exec-40] c.b.nb.transfer.TransferService          : traceId=b8def7f4d83be90a txnRef=TXN-NB-8VKN9B POST /nb/transfer/neft failed status=500 took=30101ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:24:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=824MiB heapMax=2048MiB gcPauseMax=52ms threads=192
+2026-11-20 09:24:05.247  INFO 7 --- [ nio-8080-exec-5] c.b.nb.auth.LoginController              : traceId=03c1d4f3633bbbb0 POST /nb/login status=200 took=370ms
+2026-11-20 09:24:05.355  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=6f962f8ed24eb97d txnRef=TXN-NB-A5KUAJ debit posted amount=22075.59 acct=XXXX8244
+2026-11-20 09:24:06.046  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=6377f2cdde5ed533 txnRef=TXN-NB-MW27ZR debit posted amount=37362.28 acct=XXXX6206
+2026-11-20 09:24:09.245  INFO 7 --- [ nio-8080-exec-7] c.b.nb.billpay.BillPayController         : traceId=6f962f8ed24eb97d txnRef=TXN-NB-A5KUAJ POST /nb/billpay status=200 took=6483ms
+2026-11-20 09:24:10.300  INFO 7 --- [ nio-8080-exec-1] c.b.nb.cards.CardPaymentController       : traceId=6377f2cdde5ed533 txnRef=TXN-NB-MW27ZR POST /nb/cards/pay status=200 took=7090ms
+2026-11-20 09:24:20.399 ERROR 7 --- [nio-8080-exec-39] c.b.nb.transfer.TransferService          : traceId=27f9ea2efd77daf3 txnRef=TXN-NB-RNPGLJ POST /nb/transfer/neft failed status=500 took=30041ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:24:27.435  INFO 7 --- [nio-8080-exec-23] c.b.nb.statement.StatementController     : traceId=7a6a67ed66225ab1 GET /nb/statement/export status=200 took=37754ms
+2026-11-20 09:24:46.379 ERROR 7 --- [nio-8080-exec-27] c.b.nb.billpay.BillPayService            : traceId=951e6394b8631cbc txnRef=TXN-NB-MTTLAR POST /nb/billpay failed status=500 took=30298ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:24:52.253  INFO 7 --- [ nio-8080-exec-8] c.b.nb.auth.LoginController              : traceId=1869d2a7d24ae0cd POST /nb/login status=200 took=320ms
+2026-11-20 09:24:54.486 ERROR 7 --- [nio-8080-exec-39] c.b.nb.auth.LoginService                 : traceId=6be340b2d8674149 POST /nb/login failed status=500 took=30030ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:24:58.660 ERROR 7 --- [nio-8080-exec-21] c.b.nb.transfer.TransferService          : traceId=60d20229d6e729d5 txnRef=TXN-NB-GU5TTA POST /nb/transfer/imps failed status=500 took=30159ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=882MiB heapMax=2048MiB gcPauseMax=48ms threads=206
+2026-11-20 09:25:04.169 ERROR 7 --- [nio-8080-exec-29] c.b.nb.auth.LoginService                 : traceId=ad48ae7e173a3598 POST /nb/login failed status=500 took=30369ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:04.209 ERROR 7 --- [nio-8080-exec-30] c.b.nb.transfer.TransferService          : traceId=871165772e0052e7 txnRef=TXN-NB-A3DYL5 POST /nb/transfer/imps failed status=500 took=30288ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:09.701 ERROR 7 --- [ nio-8080-exec-7] c.b.nb.transfer.TransferService          : traceId=9bbdbcd4be6bdee6 txnRef=TXN-NB-69JTFL POST /nb/transfer/neft failed status=500 took=30102ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:30.849  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementController     : traceId=6aae0b572ffd7f09 GET /nb/statement/export status=200 took=41281ms
+2026-11-20 09:25:34.039 ERROR 7 --- [nio-8080-exec-29] c.b.nb.auth.LoginService                 : traceId=57a42589916bd640 POST /nb/login failed status=500 took=30384ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:34.663  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=b79ec0b29dfcc518 txnRef=TXN-NB-GHRLYM debit posted amount=20013.27 acct=XXXX2749
+2026-11-20 09:25:37.232  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=b79ec0b29dfcc518 txnRef=TXN-NB-GHRLYM POST /nb/transfer/neft status=200 took=4281ms
+2026-11-20 09:25:38.191  INFO 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginController              : traceId=228fc30a8df59531 POST /nb/login status=200 took=375ms
+2026-11-20 09:25:41.051 ERROR 7 --- [nio-8080-exec-32] c.b.nb.cards.CardPaymentService          : traceId=4d9d334ff6ffd7e3 txnRef=TXN-NB-9HQFYA POST /nb/cards/pay failed status=500 took=30155ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:49.343 ERROR 7 --- [nio-8080-exec-25] c.b.nb.account.AccountService            : traceId=245eac65ae47e782 GET /nb/accounts failed status=500 took=30061ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:25:52.927  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=8aac1ce5099d40a5 txnRef=TXN-NB-KF6ZYS debit posted amount=1637.26 acct=XXXX7398
+2026-11-20 09:25:58.050  INFO 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferController       : traceId=8aac1ce5099d40a5 txnRef=TXN-NB-KF6ZYS POST /nb/transfer/imps status=200 took=8539ms
+2026-11-20 09:26:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=900MiB heapMax=2048MiB gcPauseMax=52ms threads=187
+2026-11-20 09:26:06.592 ERROR 7 --- [nio-8080-exec-26] c.b.nb.transfer.TransferService          : traceId=f3572a5525ed59d6 txnRef=TXN-NB-W6WTEX POST /nb/transfer/neft failed status=500 took=30093ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:08.918 ERROR 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferService          : traceId=a4142c9098b5eb28 txnRef=TXN-NB-H373D7 POST /nb/transfer/neft failed status=500 took=30090ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:12.548  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=3617dd887f0a96e8 txnRef=TXN-NB-7UTXMC debit posted amount=35757.29 acct=XXXX8516
+2026-11-20 09:26:14.376  INFO 7 --- [nio-8080-exec-33] c.b.nb.statement.StatementController     : traceId=1bf78f19bc796b1d GET /nb/statement/export status=200 took=27508ms
+2026-11-20 09:26:15.725  INFO 7 --- [nio-8080-exec-16] c.b.nb.billpay.BillPayController         : traceId=3617dd887f0a96e8 txnRef=TXN-NB-7UTXMC POST /nb/billpay status=200 took=5295ms
+2026-11-20 09:26:19.102 ERROR 7 --- [nio-8080-exec-40] c.b.nb.transfer.TransferService          : traceId=6a4cc558ace5af59 txnRef=TXN-NB-377D3B POST /nb/transfer/imps failed status=500 took=30218ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:21.972  INFO 7 --- [nio-8080-exec-20] c.b.nb.payments.LedgerService            : traceId=196f90a6a4f7958b txnRef=TXN-NB-GKBAK9 debit posted amount=19323.67 acct=XXXX2301
+2026-11-20 09:26:24.210 ERROR 7 --- [ nio-8080-exec-7] c.b.nb.cards.CardPaymentService          : traceId=ab1d3a96bcf20539 txnRef=TXN-NB-J4JB5E POST /nb/cards/pay failed status=500 took=30309ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:24.720  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=196f90a6a4f7958b txnRef=TXN-NB-GKBAK9 POST /nb/transfer/imps status=200 took=4579ms
+2026-11-20 09:26:26.222  INFO 7 --- [ nio-8080-exec-2] c.b.nb.auth.OtpController                : traceId=02a670b60ed834cb POST /nb/otp/verify status=200 took=82ms
+2026-11-20 09:26:27.653 ERROR 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferService          : traceId=1b7d658fc538459f txnRef=TXN-NB-HM24AP POST /nb/transfer/neft failed status=500 took=30006ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:37.327  INFO 7 --- [nio-8080-exec-15] c.b.nb.payments.LedgerService            : traceId=3fb97d6d4e846356 txnRef=TXN-NB-KYQZ3Z debit posted amount=33301.34 acct=XXXX6543
+2026-11-20 09:26:38.679  INFO 7 --- [nio-8080-exec-37] c.b.nb.auth.LoginController              : traceId=0d689e3c49bf6267 POST /nb/login status=200 took=262ms
+2026-11-20 09:26:40.737  INFO 7 --- [nio-8080-exec-14] c.b.nb.billpay.BillPayController         : traceId=3fb97d6d4e846356 txnRef=TXN-NB-KYQZ3Z POST /nb/billpay status=200 took=5683ms
+2026-11-20 09:26:45.375 ERROR 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferService          : traceId=ca131c731e1e869a txnRef=TXN-NB-RPS8S6 POST /nb/transfer/imps failed status=500 took=30368ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:47.830 ERROR 7 --- [nio-8080-exec-15] c.b.nb.transfer.TransferService          : traceId=e03f310c4fe45847 txnRef=TXN-NB-2JNFTS POST /nb/transfer/imps failed status=500 took=30398ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:26:51.886 ERROR 7 --- [nio-8080-exec-28] c.b.nb.account.AccountService            : traceId=3888c7350b09c6b9 GET /nb/accounts failed status=500 took=30230ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:27:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=820MiB heapMax=2048MiB gcPauseMax=37ms threads=204
+2026-11-20 09:27:16.947 ERROR 7 --- [nio-8080-exec-25] c.b.nb.account.AccountService            : traceId=dfe6f0b14e3d8550 GET /nb/accounts failed status=500 took=30170ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:27:22.055  INFO 7 --- [nio-8080-exec-29] c.b.nb.statement.StatementController     : traceId=46c51c210bae5b1e GET /nb/statement/export status=200 took=41632ms
+2026-11-20 09:27:29.012  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.LoginController              : traceId=443b3e5eec072258 POST /nb/login status=200 took=132ms
+2026-11-20 09:27:38.485 ERROR 7 --- [nio-8080-exec-40] c.b.nb.auth.LoginService                 : traceId=5896ef0e00662ed3 POST /nb/login failed status=500 took=30180ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:27:40.521 ERROR 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferService          : traceId=bb1d68a22f32e926 txnRef=TXN-NB-BN3SZP POST /nb/transfer/imps failed status=500 took=30355ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:27:52.441  INFO 7 --- [nio-8080-exec-22] c.b.nb.auth.OtpController                : traceId=f0166d809a392c6e POST /nb/otp/verify status=200 took=132ms
+2026-11-20 09:28:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=851MiB heapMax=2048MiB gcPauseMax=29ms threads=204
+2026-11-20 09:28:05.631 ERROR 7 --- [ nio-8080-exec-4] c.b.nb.transfer.TransferService          : traceId=1030c8bef564cf8e txnRef=TXN-NB-K6AGV9 POST /nb/transfer/neft failed status=500 took=30128ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:28:11.429  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=c122b51a5b1ce9d9 txnRef=TXN-NB-L5UDX9 debit posted amount=29317.20 acct=XXXX8526
+2026-11-20 09:28:16.760  INFO 7 --- [nio-8080-exec-21] c.b.nb.cards.CardPaymentController       : traceId=c122b51a5b1ce9d9 txnRef=TXN-NB-L5UDX9 POST /nb/cards/pay status=200 took=8884ms
+2026-11-20 09:28:29.115  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=2c878b0217c017e8 txnRef=TXN-NB-9MPRCT debit posted amount=25687.97 acct=XXXX9258
+2026-11-20 09:28:31.294  INFO 7 --- [ nio-8080-exec-4] c.b.nb.transfer.TransferController       : traceId=2c878b0217c017e8 txnRef=TXN-NB-9MPRCT POST /nb/transfer/neft status=200 took=3631ms
+2026-11-20 09:28:32.719 ERROR 7 --- [nio-8080-exec-10] c.b.nb.cards.CardPaymentService          : traceId=8e1744c45086f981 txnRef=TXN-NB-YG87QP POST /nb/cards/pay failed status=500 took=30103ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:28:32.821 ERROR 7 --- [nio-8080-exec-32] c.b.nb.account.AccountService            : traceId=2043befe1a15266b GET /nb/accounts failed status=500 took=30284ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:28:35.871  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=78dbfb12cdf965cb txnRef=TXN-NB-Q2MN8H debit posted amount=10192.69 acct=XXXX3548
+2026-11-20 09:28:39.053  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=78dbfb12cdf965cb txnRef=TXN-NB-Q2MN8H POST /nb/transfer/imps status=200 took=5303ms
+2026-11-20 09:28:40.307  INFO 7 --- [nio-8080-exec-13] c.b.nb.statement.StatementController     : traceId=566c44b16cfb3bb7 GET /nb/statement/export status=200 took=41427ms
+2026-11-20 09:28:43.384 ERROR 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginService                 : traceId=d018a01ced5f186a POST /nb/login failed status=500 took=30172ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:28:48.097 ERROR 7 --- [nio-8080-exec-19] c.b.nb.cards.CardPaymentService          : traceId=c6e4f1a475c61202 txnRef=TXN-NB-4MHBA8 POST /nb/cards/pay failed status=500 took=30259ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:28:52.802 ERROR 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferService          : traceId=42884a93f41a695c txnRef=TXN-NB-8DC2W3 POST /nb/transfer/imps failed status=500 took=30230ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:28:56.509  INFO 7 --- [nio-8080-exec-34] c.b.nb.auth.OtpController                : traceId=6f57c3d0563eed19 POST /nb/otp/verify status=200 took=78ms
+2026-11-20 09:29:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=877MiB heapMax=2048MiB gcPauseMax=33ms threads=220
+2026-11-20 09:29:03.456  INFO 7 --- [nio-8080-exec-14] c.b.nb.account.AccountController         : traceId=210de8f19e0538e3 GET /nb/accounts status=200 took=210ms
+2026-11-20 09:29:08.848  INFO 7 --- [nio-8080-exec-32] c.b.nb.auth.LoginController              : traceId=4a72acfa16da9058 POST /nb/login status=200 took=146ms
+2026-11-20 09:29:15.950  INFO 7 --- [ nio-8080-exec-2] c.b.nb.auth.OtpController                : traceId=498d173891e6a3e9 POST /nb/otp/verify status=200 took=193ms
+2026-11-20 09:29:18.068  INFO 7 --- [nio-8080-exec-20] c.b.nb.statement.StatementController     : traceId=e93889feafc3ad14 GET /nb/statement/export status=200 took=31596ms
+2026-11-20 09:29:23.777 ERROR 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferService          : traceId=12e873bedfa4a9dd txnRef=TXN-NB-XHXFWN POST /nb/transfer/neft failed status=500 took=30284ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:29:34.806  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=8d6266d25b78bc47 txnRef=TXN-NB-CL4JSJ debit posted amount=17361.50 acct=XXXX3467
+2026-11-20 09:29:37.987  INFO 7 --- [nio-8080-exec-30] c.b.nb.payments.LedgerService            : traceId=c9d160dc29648997 txnRef=TXN-NB-YPMM53 debit posted amount=33890.50 acct=XXXX3113
+2026-11-20 09:29:39.170  INFO 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferController       : traceId=8d6266d25b78bc47 txnRef=TXN-NB-CL4JSJ POST /nb/transfer/imps status=200 took=7274ms
+2026-11-20 09:29:41.713  INFO 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferController       : traceId=c9d160dc29648997 txnRef=TXN-NB-YPMM53 POST /nb/transfer/imps status=200 took=6210ms
+2026-11-20 09:29:47.212 ERROR 7 --- [ nio-8080-exec-2] c.b.nb.account.AccountService            : traceId=438c34b4f9ddeb35 GET /nb/accounts failed status=500 took=30050ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:30:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=888MiB heapMax=2048MiB gcPauseMax=59ms threads=215
+2026-11-20 09:30:02.361 ERROR 7 --- [nio-8080-exec-33] c.b.nb.account.AccountService            : traceId=7f3a762917790b8c GET /nb/accounts failed status=500 took=30011ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:30:17.485 ERROR 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferService          : traceId=97df32341fee086d txnRef=TXN-NB-TG9URL POST /nb/transfer/neft failed status=500 took=30062ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:30:24.917 ERROR 7 --- [nio-8080-exec-32] c.b.nb.billpay.BillPayService            : traceId=c7b870f1c77e34be txnRef=TXN-NB-ZUCTCR POST /nb/billpay failed status=500 took=30383ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:30:39.410 ERROR 7 --- [nio-8080-exec-33] c.b.nb.account.AccountService            : traceId=fd85e772b38d031d GET /nb/accounts failed status=500 took=30138ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:30:51.242  INFO 7 --- [nio-8080-exec-10] c.b.nb.payments.LedgerService            : traceId=d3baaccf51679f3f txnRef=TXN-NB-UMMJ6P debit posted amount=16605.13 acct=XXXX7750
+2026-11-20 09:30:54.442  INFO 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferController       : traceId=d3baaccf51679f3f txnRef=TXN-NB-UMMJ6P POST /nb/transfer/neft status=200 took=5334ms
+2026-11-20 09:30:57.749  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=55224997a3abd6d1 txnRef=TXN-NB-KLJ5UV debit posted amount=8071.67 acct=XXXX7187
+2026-11-20 09:31:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=823MiB heapMax=2048MiB gcPauseMax=58ms threads=192
+2026-11-20 09:31:02.996  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=55224997a3abd6d1 txnRef=TXN-NB-KLJ5UV POST /nb/transfer/imps status=200 took=8745ms
+2026-11-20 09:31:07.853  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=eff70a1b82e11751 txnRef=TXN-NB-TU39K2 debit posted amount=15515.09 acct=XXXX3116
+2026-11-20 09:31:08.312 ERROR 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferService          : traceId=4f7f25e0d6946917 txnRef=TXN-NB-UKU6MY POST /nb/transfer/imps failed status=500 took=30115ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:31:11.391  INFO 7 --- [nio-8080-exec-31] c.b.nb.payments.LedgerService            : traceId=b07965236b38d365 txnRef=TXN-NB-9AVFL7 debit posted amount=19051.30 acct=XXXX6523
+2026-11-20 09:31:12.134  INFO 7 --- [nio-8080-exec-27] c.b.nb.account.AccountController         : traceId=8ecd0c055c1292ec GET /nb/accounts status=200 took=183ms
+2026-11-20 09:31:13.606  INFO 7 --- [nio-8080-exec-40] c.b.nb.statement.StatementController     : traceId=05a047188bafe8ab GET /nb/statement/export status=200 took=39704ms
+2026-11-20 09:31:14.146  INFO 7 --- [nio-8080-exec-32] c.b.nb.billpay.BillPayController         : traceId=eff70a1b82e11751 txnRef=TXN-NB-TU39K2 POST /nb/billpay status=200 took=10488ms
+2026-11-20 09:31:16.439  INFO 7 --- [nio-8080-exec-39] c.b.nb.billpay.BillPayController         : traceId=b07965236b38d365 txnRef=TXN-NB-9AVFL7 POST /nb/billpay status=200 took=8413ms
+2026-11-20 09:31:20.013 ERROR 7 --- [nio-8080-exec-35] c.b.nb.cards.CardPaymentService          : traceId=5d0b5dd3ced80a3a txnRef=TXN-NB-TFX22X POST /nb/cards/pay failed status=500 took=30118ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:31:20.145  INFO 7 --- [nio-8080-exec-32] c.b.nb.auth.OtpController                : traceId=26fb31935c2eb54e POST /nb/otp/verify status=200 took=166ms
+2026-11-20 09:31:20.831  INFO 7 --- [nio-8080-exec-12] c.b.nb.statement.StatementController     : traceId=79382773ba1bd3de GET /nb/statement/export status=200 took=26874ms
+2026-11-20 09:31:29.693 ERROR 7 --- [ nio-8080-exec-3] c.b.nb.transfer.TransferService          : traceId=27b805093f86f214 txnRef=TXN-NB-4CZCDE POST /nb/transfer/neft failed status=500 took=30009ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:31:29.861  INFO 7 --- [ nio-8080-exec-1] c.b.nb.auth.OtpController                : traceId=55cc6a2875307384 POST /nb/otp/verify status=200 took=93ms
+2026-11-20 09:31:30.480  INFO 7 --- [nio-8080-exec-14] c.b.nb.statement.StatementController     : traceId=537b2e759be95041 GET /nb/statement/export status=200 took=37727ms
+2026-11-20 09:31:51.925  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=3ebf1bc535ea001a txnRef=TXN-NB-ZRD69Z debit posted amount=6724.20 acct=XXXX6978
+2026-11-20 09:31:59.092  INFO 7 --- [nio-8080-exec-28] c.b.nb.cards.CardPaymentController       : traceId=3ebf1bc535ea001a txnRef=TXN-NB-ZRD69Z POST /nb/cards/pay status=200 took=11946ms
+2026-11-20 09:32:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=813MiB heapMax=2048MiB gcPauseMax=57ms threads=193
+2026-11-20 09:32:18.863  INFO 7 --- [ nio-8080-exec-8] c.b.nb.payments.LedgerService            : traceId=ea966148ce8dbf49 txnRef=TXN-NB-2K5SJ5 debit posted amount=3202.96 acct=XXXX2356
+2026-11-20 09:32:21.631  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=ea966148ce8dbf49 txnRef=TXN-NB-2K5SJ5 POST /nb/transfer/neft status=200 took=4613ms
+2026-11-20 09:32:42.365  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=91a1b73cf9472c72 txnRef=TXN-NB-35S93Z debit posted amount=21910.48 acct=XXXX4591
+2026-11-20 09:32:45.088  INFO 7 --- [nio-8080-exec-40] c.b.nb.billpay.BillPayController         : traceId=91a1b73cf9472c72 txnRef=TXN-NB-35S93Z POST /nb/billpay status=200 took=4537ms
+2026-11-20 09:32:47.365 ERROR 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferService          : traceId=0bf100599a7c7819 txnRef=TXN-NB-P74SLJ POST /nb/transfer/imps failed status=500 took=30384ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:33:00.328  INFO 7 --- [nio-8080-exec-25] c.b.nb.auth.OtpController                : traceId=0adde12116096d33 POST /nb/otp/verify status=200 took=137ms
+2026-11-20 09:33:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=893MiB heapMax=2048MiB gcPauseMax=44ms threads=184
+2026-11-20 09:33:07.442 ERROR 7 --- [nio-8080-exec-18] c.b.nb.transfer.TransferService          : traceId=07d3706f16636d9e txnRef=TXN-NB-2QG4WX POST /nb/transfer/imps failed status=500 took=30144ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:33:16.181  INFO 7 --- [nio-8080-exec-13] c.b.nb.auth.OtpController                : traceId=0cc1889d3b513d81 POST /nb/otp/verify status=200 took=177ms
+2026-11-20 09:33:20.016  INFO 7 --- [nio-8080-exec-10] c.b.nb.auth.LoginController              : traceId=bb16fe5863336aaa POST /nb/login status=200 took=293ms
+2026-11-20 09:33:20.398 ERROR 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferService          : traceId=4925108b78d62370 txnRef=TXN-NB-9HR4E4 POST /nb/transfer/neft failed status=500 took=30309ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:33:23.281 ERROR 7 --- [nio-8080-exec-33] c.b.nb.billpay.BillPayService            : traceId=d48bb0389c5ad748 txnRef=TXN-NB-23FXHW POST /nb/billpay failed status=500 took=30029ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:33:39.334  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=6481b0964a447792 txnRef=TXN-NB-F5ZY9T debit posted amount=37097.75 acct=XXXX8249
+2026-11-20 09:33:42.900  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=f307bd383a8e0ef2 txnRef=TXN-NB-5HMKKJ debit posted amount=32665.71 acct=XXXX1339
+2026-11-20 09:33:43.510  INFO 7 --- [nio-8080-exec-17] c.b.nb.transfer.TransferController       : traceId=6481b0964a447792 txnRef=TXN-NB-F5ZY9T POST /nb/transfer/neft status=200 took=6960ms
+2026-11-20 09:33:48.947  INFO 7 --- [nio-8080-exec-22] c.b.nb.billpay.BillPayController         : traceId=f307bd383a8e0ef2 txnRef=TXN-NB-5HMKKJ POST /nb/billpay status=200 took=10078ms
+2026-11-20 09:33:49.023 ERROR 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginService                 : traceId=210a88e79f74bb64 POST /nb/login failed status=500 took=30127ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:33:50.926 ERROR 7 --- [nio-8080-exec-11] c.b.nb.transfer.TransferService          : traceId=c926556388454de3 txnRef=TXN-NB-D42XH2 POST /nb/transfer/imps failed status=500 took=30073ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:33:53.358 ERROR 7 --- [nio-8080-exec-26] c.b.nb.billpay.BillPayService            : traceId=d6e8dff82108aa91 txnRef=TXN-NB-6KR4LH POST /nb/billpay failed status=500 took=30370ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:34:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=807MiB heapMax=2048MiB gcPauseMax=19ms threads=196
+2026-11-20 09:34:02.880 ERROR 7 --- [nio-8080-exec-27] c.b.nb.auth.LoginService                 : traceId=dc039708466e338f POST /nb/login failed status=500 took=30197ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:34:06.285  INFO 7 --- [nio-8080-exec-18] c.b.nb.account.AccountController         : traceId=0260f66ab31c1bbb GET /nb/accounts status=200 took=250ms
+2026-11-20 09:34:11.502 ERROR 7 --- [nio-8080-exec-29] c.b.nb.auth.LoginService                 : traceId=dda23a0dd15b863a POST /nb/login failed status=500 took=30271ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:34:18.523  INFO 7 --- [nio-8080-exec-31] c.b.nb.auth.OtpController                : traceId=4db9a3d26adeab1c POST /nb/otp/verify status=200 took=151ms
+2026-11-20 09:34:23.353 ERROR 7 --- [nio-8080-exec-31] c.b.nb.auth.LoginService                 : traceId=f3c18a78b3b88121 POST /nb/login failed status=500 took=30328ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:34:23.372 ERROR 7 --- [ nio-8080-exec-1] c.b.nb.transfer.TransferService          : traceId=da5a5c08aa6c88d3 txnRef=TXN-NB-CYYGBZ POST /nb/transfer/imps failed status=500 took=30115ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:34:32.940 ERROR 7 --- [nio-8080-exec-34] c.b.nb.account.AccountService            : traceId=843b4d2fe9e88615 GET /nb/accounts failed status=500 took=30329ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:34:51.810  INFO 7 --- [nio-8080-exec-37] c.b.nb.statement.StatementController     : traceId=e7b851ffeaf352f7 GET /nb/statement/export status=200 took=33348ms
+2026-11-20 09:35:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=898MiB heapMax=2048MiB gcPauseMax=27ms threads=197
+2026-11-20 09:35:02.876  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementController     : traceId=ef9db640a77a37f8 GET /nb/statement/export status=200 took=42634ms
+2026-11-20 09:35:05.834 ERROR 7 --- [nio-8080-exec-10] c.b.nb.transfer.TransferService          : traceId=7cb191e5e2e30f4e txnRef=TXN-NB-3TLXDY POST /nb/transfer/neft failed status=500 took=30340ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:35:26.406 ERROR 7 --- [nio-8080-exec-17] c.b.nb.transfer.TransferService          : traceId=0b87914cf864dfaf txnRef=TXN-NB-W2S98T POST /nb/transfer/neft failed status=500 took=30302ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:35:26.452  INFO 7 --- [nio-8080-exec-28] c.b.nb.auth.LoginController              : traceId=4f9bbc2654ccc955 POST /nb/login status=200 took=359ms
+2026-11-20 09:35:44.115 ERROR 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferService          : traceId=60df84e30313ca0a txnRef=TXN-NB-WBD93P POST /nb/transfer/imps failed status=500 took=30252ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:35:45.000  INFO 7 --- [    flag-watcher] c.b.nb.config.FeatureFlags               : flag statement.export.enabled changed true -> false by ops
+2026-11-20 09:35:59.792 ERROR 7 --- [nio-8080-exec-24] c.b.nb.billpay.BillPayService            : traceId=17f6b78cd2b6b678 txnRef=TXN-NB-P6ZG9T POST /nb/billpay failed status=500 took=30393ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=850MiB heapMax=2048MiB gcPauseMax=49ms threads=209
+2026-11-20 09:36:02.874  INFO 7 --- [nio-8080-exec-35] c.b.nb.payments.LedgerService            : traceId=8a208d6b7d4ac20b txnRef=TXN-NB-XVUY2N debit posted amount=31051.35 acct=XXXX1125
+2026-11-20 09:36:06.901  INFO 7 --- [nio-8080-exec-18] c.b.nb.cards.CardPaymentController       : traceId=8a208d6b7d4ac20b txnRef=TXN-NB-XVUY2N POST /nb/cards/pay status=200 took=6712ms
+2026-11-20 09:36:14.014 ERROR 7 --- [ nio-8080-exec-8] c.b.nb.transfer.TransferService          : traceId=227f411a72f087f9 txnRef=TXN-NB-SC8EFK POST /nb/transfer/neft failed status=500 took=30147ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:15.958  INFO 7 --- [nio-8080-exec-34] c.b.nb.account.AccountController         : traceId=d6e5f0776932f604 GET /nb/accounts status=200 took=235ms
+2026-11-20 09:36:15.983  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.LoginController              : traceId=46fe0b370a2d75f2 POST /nb/login status=200 took=322ms
+2026-11-20 09:36:16.472 ERROR 7 --- [ nio-8080-exec-4] c.b.nb.transfer.TransferService          : traceId=6fc3109a248899f7 txnRef=TXN-NB-NVPKCH POST /nb/transfer/imps failed status=500 took=30250ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:21.925 ERROR 7 --- [ nio-8080-exec-6] c.b.nb.transfer.TransferService          : traceId=225ff79065d096f7 txnRef=TXN-NB-GH6ZM7 POST /nb/transfer/imps failed status=500 took=30096ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:36.812 ERROR 7 --- [ nio-8080-exec-5] c.b.nb.transfer.TransferService          : traceId=29f22c97ae398bba txnRef=TXN-NB-VMSUPN POST /nb/transfer/imps failed status=500 took=30077ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:38.948 ERROR 7 --- [nio-8080-exec-17] c.b.nb.transfer.TransferService          : traceId=e5e06a1d6878060d txnRef=TXN-NB-WT7WHU POST /nb/transfer/imps failed status=500 took=30314ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:45.377 ERROR 7 --- [nio-8080-exec-10] c.b.nb.account.AccountService            : traceId=b2b2689af71494b1 GET /nb/accounts failed status=500 took=30222ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:36:51.402 ERROR 7 --- [ nio-8080-exec-2] c.b.nb.transfer.TransferService          : traceId=ba03998e6339d754 txnRef=TXN-NB-PARB2N POST /nb/transfer/imps failed status=500 took=30128ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:37:00.717 ERROR 7 --- [ nio-8080-exec-9] c.b.nb.transfer.TransferService          : traceId=ef472f9f1562b8a7 txnRef=TXN-NB-APW54R POST /nb/transfer/neft failed status=500 took=30232ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:37:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=806MiB heapMax=2048MiB gcPauseMax=44ms threads=185
+2026-11-20 09:37:04.603  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.OtpController                : traceId=3b6d39279240c1f2 POST /nb/otp/verify status=200 took=68ms
+2026-11-20 09:37:05.166 ERROR 7 --- [nio-8080-exec-31] c.b.nb.account.AccountService            : traceId=289745a4111923de GET /nb/accounts failed status=500 took=30107ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:37:10.303 ERROR 7 --- [nio-8080-exec-12] c.b.nb.account.AccountService            : traceId=363c0010592841f7 GET /nb/accounts failed status=500 took=30215ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:37:20.067 ERROR 7 --- [nio-8080-exec-24] c.b.nb.auth.LoginService                 : traceId=24615df1a06129fd POST /nb/login failed status=500 took=30168ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:37:20.505  INFO 7 --- [ nio-8080-exec-1] c.b.nb.payments.LedgerService            : traceId=b4053c228bec3061 txnRef=TXN-NB-ECXDN8 debit posted amount=14476.02 acct=XXXX7066
+2026-11-20 09:37:24.447  INFO 7 --- [nio-8080-exec-33] c.b.nb.account.AccountController         : traceId=f95bbfb599cd93b9 GET /nb/accounts status=200 took=152ms
+2026-11-20 09:37:25.228  INFO 7 --- [nio-8080-exec-38] c.b.nb.transfer.TransferController       : traceId=b4053c228bec3061 txnRef=TXN-NB-ECXDN8 POST /nb/transfer/neft status=200 took=7872ms
+2026-11-20 09:37:50.343  INFO 7 --- [nio-8080-exec-10] c.b.nb.auth.OtpController                : traceId=43a903e1a98299f4 POST /nb/otp/verify status=200 took=63ms
+2026-11-20 09:37:54.657  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=46742f4f50f8dbeb txnRef=TXN-NB-R3SCPH debit posted amount=34626.55 acct=XXXX1680
+2026-11-20 09:37:57.641  INFO 7 --- [nio-8080-exec-18] c.b.nb.billpay.BillPayController         : traceId=46742f4f50f8dbeb txnRef=TXN-NB-R3SCPH POST /nb/billpay status=200 took=4973ms
+2026-11-20 09:38:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=850MiB heapMax=2048MiB gcPauseMax=36ms threads=184
+2026-11-20 09:38:03.519 ERROR 7 --- [nio-8080-exec-16] c.b.nb.account.AccountService            : traceId=088b37d2f4900e87 GET /nb/accounts failed status=500 took=30054ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:38:04.467 ERROR 7 --- [nio-8080-exec-34] c.b.nb.transfer.TransferService          : traceId=eee8c29c4bb82ddb txnRef=TXN-NB-9JKP3W POST /nb/transfer/neft failed status=500 took=30080ms: could not execute statement; SQL [n/a]; query timeout
+org.springframework.dao.QueryTimeoutException: PreparedStatementCallback; SQL [UPDATE accounts SET ...]; ERROR: canceling statement due to statement timeout
+	at com.bank.nb.payments.LedgerRepository.debit(LedgerRepository.java:88)
+	at com.bank.nb.payments.LedgerService.post(LedgerService.java:142)
+	at com.bank.nb.transfer.TransferService.execute(TransferService.java:97)
+	at com.bank.nb.transfer.TransferController.transfer(TransferController.java:54)
+Caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to statement timeout
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	... 24 common frames omitted
+2026-11-20 09:38:15.938  INFO 7 --- [nio-8080-exec-12] c.b.nb.payments.LedgerService            : traceId=30441f343cd6ae54 txnRef=TXN-NB-VYBAGD debit posted amount=30507.39 acct=XXXX5523
+2026-11-20 09:38:16.214  INFO 7 --- [nio-8080-exec-39] c.b.nb.billpay.BillPayController         : traceId=30441f343cd6ae54 txnRef=TXN-NB-VYBAGD POST /nb/billpay status=200 took=461ms
+2026-11-20 09:38:27.762  INFO 7 --- [nio-8080-exec-11] c.b.nb.statement.StatementController     : traceId=f7f21b7677e333b3 GET /nb/statement/export status=200 took=2795ms
+2026-11-20 09:38:30.078  INFO 7 --- [ nio-8080-exec-4] c.b.nb.auth.OtpController                : traceId=0844029359ebda1a POST /nb/otp/verify status=200 took=74ms
+2026-11-20 09:38:31.242  INFO 7 --- [nio-8080-exec-18] c.b.nb.payments.LedgerService            : traceId=4dc8307678c477a5 txnRef=TXN-NB-UBTEL7 debit posted amount=5927.28 acct=XXXX9222
+2026-11-20 09:38:31.721  INFO 7 --- [nio-8080-exec-35] c.b.nb.transfer.TransferController       : traceId=4dc8307678c477a5 txnRef=TXN-NB-UBTEL7 POST /nb/transfer/imps status=200 took=799ms
+2026-11-20 09:38:38.791  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=318d99a2982a4176 txnRef=TXN-NB-QHEUSM debit posted amount=36833.92 acct=XXXX5461
+2026-11-20 09:38:39.040  INFO 7 --- [nio-8080-exec-36] c.b.nb.transfer.TransferController       : traceId=318d99a2982a4176 txnRef=TXN-NB-QHEUSM POST /nb/transfer/imps status=200 took=415ms
+2026-11-20 09:38:40.138  INFO 7 --- [nio-8080-exec-23] c.b.nb.auth.LoginController              : traceId=fddfb285a893b336 POST /nb/login status=200 took=269ms
+2026-11-20 09:38:43.126  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=5a106092cf324351 txnRef=TXN-NB-MWTQKS debit posted amount=34167.36 acct=XXXX6413
+2026-11-20 09:38:43.885  INFO 7 --- [nio-8080-exec-35] c.b.nb.cards.CardPaymentController       : traceId=5a106092cf324351 txnRef=TXN-NB-MWTQKS POST /nb/cards/pay status=200 took=1266ms
+2026-11-20 09:38:44.909  INFO 7 --- [nio-8080-exec-17] c.b.nb.payments.LedgerService            : traceId=d6ef0800b8a6bb27 txnRef=TXN-NB-7NWRPE debit posted amount=6114.21 acct=XXXX8860
+2026-11-20 09:38:45.329  INFO 7 --- [nio-8080-exec-26] c.b.nb.cards.CardPaymentController       : traceId=d6ef0800b8a6bb27 txnRef=TXN-NB-7NWRPE POST /nb/cards/pay status=200 took=699ms
+2026-11-20 09:39:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=875MiB heapMax=2048MiB gcPauseMax=23ms threads=189
+2026-11-20 09:39:04.737  INFO 7 --- [nio-8080-exec-27] c.b.nb.payments.LedgerService            : traceId=1010474a2a7c7c6d txnRef=TXN-NB-U393DW debit posted amount=15477.05 acct=XXXX5897
+2026-11-20 09:39:05.134  INFO 7 --- [nio-8080-exec-17] c.b.nb.transfer.TransferController       : traceId=1010474a2a7c7c6d txnRef=TXN-NB-U393DW POST /nb/transfer/imps status=200 took=663ms
+2026-11-20 09:39:25.525  INFO 7 --- [nio-8080-exec-19] c.b.nb.payments.LedgerService            : traceId=9e0c33f8a2f57c7d txnRef=TXN-NB-W383PZ debit posted amount=9283.96 acct=XXXX1124
+2026-11-20 09:39:26.185  INFO 7 --- [nio-8080-exec-19] c.b.nb.transfer.TransferController       : traceId=9e0c33f8a2f57c7d txnRef=TXN-NB-W383PZ POST /nb/transfer/imps status=200 took=1099ms
+2026-11-20 09:39:27.967  INFO 7 --- [nio-8080-exec-34] c.b.nb.auth.OtpController                : traceId=e8d14d656ad640f3 POST /nb/otp/verify status=200 took=76ms
+2026-11-20 09:39:33.826  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=fab43d8a6ad1fbca txnRef=TXN-NB-FJ3KUF debit posted amount=29021.31 acct=XXXX8934
+2026-11-20 09:39:34.148  INFO 7 --- [nio-8080-exec-14] c.b.nb.transfer.TransferController       : traceId=fab43d8a6ad1fbca txnRef=TXN-NB-FJ3KUF POST /nb/transfer/neft status=200 took=536ms
+2026-11-20 09:39:40.377  INFO 7 --- [nio-8080-exec-21] c.b.nb.auth.LoginController              : traceId=167c79ccf4f14126 POST /nb/login status=200 took=318ms
+2026-11-20 09:39:40.935  INFO 7 --- [nio-8080-exec-16] c.b.nb.payments.LedgerService            : traceId=fe0276e579c151bc txnRef=TXN-NB-X92DHC debit posted amount=22718.46 acct=XXXX4640
+2026-11-20 09:39:41.612  INFO 7 --- [nio-8080-exec-30] c.b.nb.billpay.BillPayController         : traceId=fe0276e579c151bc txnRef=TXN-NB-X92DHC POST /nb/billpay status=200 took=1129ms
+2026-11-20 09:39:42.565  INFO 7 --- [nio-8080-exec-15] c.b.nb.auth.OtpController                : traceId=918d60135f08cbfe POST /nb/otp/verify status=200 took=169ms
+2026-11-20 09:39:46.095  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=f1ff9e9d844765e1 txnRef=TXN-NB-9SEML8 debit posted amount=17148.50 acct=XXXX3488
+2026-11-20 09:39:46.492  INFO 7 --- [nio-8080-exec-17] c.b.nb.transfer.TransferController       : traceId=f1ff9e9d844765e1 txnRef=TXN-NB-9SEML8 POST /nb/transfer/neft status=200 took=662ms
+2026-11-20 09:39:58.184  INFO 7 --- [nio-8080-exec-12] c.b.nb.payments.LedgerService            : traceId=454b3be0112685c5 txnRef=TXN-NB-3GHRW3 debit posted amount=25085.76 acct=XXXX7374
+2026-11-20 09:39:58.416  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=454b3be0112685c5 txnRef=TXN-NB-3GHRW3 POST /nb/transfer/neft status=200 took=386ms
+2026-11-20 09:40:00.708  INFO 7 --- [ nio-8080-exec-8] c.b.nb.payments.LedgerService            : traceId=a1fe60a24d98c5f7 txnRef=TXN-NB-CVFUUL debit posted amount=19514.63 acct=XXXX1694
+2026-11-20 09:40:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=842MiB heapMax=2048MiB gcPauseMax=35ms threads=190
+2026-11-20 09:40:01.071  INFO 7 --- [nio-8080-exec-15] c.b.nb.transfer.TransferController       : traceId=a1fe60a24d98c5f7 txnRef=TXN-NB-CVFUUL POST /nb/transfer/neft status=200 took=606ms
+2026-11-20 09:40:08.547  INFO 7 --- [nio-8080-exec-28] c.b.nb.auth.LoginController              : traceId=eeca115706cc1127 POST /nb/login status=200 took=308ms
+2026-11-20 09:40:12.004  INFO 7 --- [nio-8080-exec-32] c.b.nb.auth.OtpController                : traceId=615be25363289220 POST /nb/otp/verify status=200 took=61ms
+2026-11-20 09:40:17.099  INFO 7 --- [nio-8080-exec-30] c.b.nb.auth.OtpController                : traceId=90c8fb04f8468f59 POST /nb/otp/verify status=200 took=197ms
+2026-11-20 09:40:37.149  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementController     : traceId=d5f37fa9c560287c GET /nb/statement/export status=200 took=2290ms
+2026-11-20 09:40:40.095  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.OtpController                : traceId=e4af835612b70caa POST /nb/otp/verify status=200 took=88ms
+2026-11-20 09:40:43.230  INFO 7 --- [nio-8080-exec-14] c.b.nb.statement.StatementController     : traceId=06ba18f4b99a4e13 GET /nb/statement/export status=200 took=2899ms
+2026-11-20 09:40:45.886  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=2bd2caf2fd16eb1c txnRef=TXN-NB-VLUSXL debit posted amount=15748.22 acct=XXXX6067
+2026-11-20 09:40:46.053  INFO 7 --- [nio-8080-exec-18] c.b.nb.statement.StatementController     : traceId=4f2a28f8be9ef7e0 GET /nb/statement/export status=200 took=1972ms
+2026-11-20 09:40:46.131  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=2bd2caf2fd16eb1c txnRef=TXN-NB-VLUSXL POST /nb/transfer/neft status=200 took=408ms
+2026-11-20 09:40:58.220  INFO 7 --- [nio-8080-exec-21] c.b.nb.payments.LedgerService            : traceId=5e0d2e7a637a312b txnRef=TXN-NB-WMWDHX debit posted amount=10793.00 acct=XXXX1967
+2026-11-20 09:40:58.690  INFO 7 --- [nio-8080-exec-40] c.b.nb.billpay.BillPayController         : traceId=5e0d2e7a637a312b txnRef=TXN-NB-WMWDHX POST /nb/billpay status=200 took=783ms
+2026-11-20 09:41:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=795MiB heapMax=2048MiB gcPauseMax=34ms threads=209
+2026-11-20 09:41:08.726  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=f2ad15085e52d16b txnRef=TXN-NB-ZRAMH9 debit posted amount=25422.86 acct=XXXX4484
+2026-11-20 09:41:09.076  INFO 7 --- [nio-8080-exec-29] c.b.nb.transfer.TransferController       : traceId=f2ad15085e52d16b txnRef=TXN-NB-ZRAMH9 POST /nb/transfer/neft status=200 took=583ms
+2026-11-20 09:41:09.904  INFO 7 --- [nio-8080-exec-11] c.b.nb.payments.LedgerService            : traceId=756bafc9b5ad9c38 txnRef=TXN-NB-T6RTBY debit posted amount=12359.72 acct=XXXX4446
+2026-11-20 09:41:10.116  INFO 7 --- [nio-8080-exec-35] c.b.nb.auth.OtpController                : traceId=57df9767d8f2c0a2 POST /nb/otp/verify status=200 took=133ms
+2026-11-20 09:41:10.362  INFO 7 --- [nio-8080-exec-13] c.b.nb.cards.CardPaymentController       : traceId=756bafc9b5ad9c38 txnRef=TXN-NB-T6RTBY POST /nb/cards/pay status=200 took=764ms
+2026-11-20 09:41:18.563  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=29d1ea2c42cb5368 txnRef=TXN-NB-NW4SQL debit posted amount=16743.60 acct=XXXX3412
+2026-11-20 09:41:18.936  INFO 7 --- [nio-8080-exec-15] c.b.nb.transfer.TransferController       : traceId=29d1ea2c42cb5368 txnRef=TXN-NB-NW4SQL POST /nb/transfer/imps status=200 took=623ms
+2026-11-20 09:41:20.795  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=ec7083bfa552739a txnRef=TXN-NB-CWYCU9 debit posted amount=20681.90 acct=XXXX5638
+2026-11-20 09:41:21.109  INFO 7 --- [nio-8080-exec-22] c.b.nb.transfer.TransferController       : traceId=ec7083bfa552739a txnRef=TXN-NB-CWYCU9 POST /nb/transfer/neft status=200 took=522ms
+2026-11-20 09:41:25.644  INFO 7 --- [nio-8080-exec-31] c.b.nb.payments.LedgerService            : traceId=d3c099e882d620ef txnRef=TXN-NB-KEA5G4 debit posted amount=31003.82 acct=XXXX7386
+2026-11-20 09:41:25.850  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=0a8d517c1bfedfc0 txnRef=TXN-NB-CZUK5Z debit posted amount=31365.31 acct=XXXX8074
+2026-11-20 09:41:26.115  INFO 7 --- [nio-8080-exec-18] c.b.nb.billpay.BillPayController         : traceId=d3c099e882d620ef txnRef=TXN-NB-KEA5G4 POST /nb/billpay status=200 took=786ms
+2026-11-20 09:41:26.390  INFO 7 --- [nio-8080-exec-32] c.b.nb.transfer.TransferController       : traceId=0a8d517c1bfedfc0 txnRef=TXN-NB-CZUK5Z POST /nb/transfer/imps status=200 took=900ms
+2026-11-20 09:41:35.358  INFO 7 --- [nio-8080-exec-36] c.b.nb.account.AccountController         : traceId=81d4fdd98efed391 GET /nb/accounts status=200 took=139ms
+2026-11-20 09:41:41.867  INFO 7 --- [nio-8080-exec-27] c.b.nb.auth.LoginController              : traceId=3f02c20bcbf9d21f POST /nb/login status=200 took=269ms
+2026-11-20 09:41:46.644  INFO 7 --- [nio-8080-exec-11] c.b.nb.auth.LoginController              : traceId=b3e167acb17754cd POST /nb/login status=200 took=363ms
+2026-11-20 09:42:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=875MiB heapMax=2048MiB gcPauseMax=36ms threads=212
+2026-11-20 09:42:04.416  INFO 7 --- [nio-8080-exec-23] c.b.nb.payments.LedgerService            : traceId=52bbefc57f441f81 txnRef=TXN-NB-J9HKDW debit posted amount=32842.14 acct=XXXX5152
+2026-11-20 09:42:04.781  INFO 7 --- [nio-8080-exec-21] c.b.nb.billpay.BillPayController         : traceId=52bbefc57f441f81 txnRef=TXN-NB-J9HKDW POST /nb/billpay status=200 took=608ms
+2026-11-20 09:42:07.558  INFO 7 --- [nio-8080-exec-40] c.b.nb.payments.LedgerService            : traceId=1499fbcaeba4c611 txnRef=TXN-NB-9EVT9H debit posted amount=19388.85 acct=XXXX2608
+2026-11-20 09:42:07.970  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=1499fbcaeba4c611 txnRef=TXN-NB-9EVT9H POST /nb/transfer/imps status=200 took=687ms
+2026-11-20 09:42:12.456  INFO 7 --- [nio-8080-exec-14] c.b.nb.payments.LedgerService            : traceId=0ece4834a1ca82c2 txnRef=TXN-NB-75P7VC debit posted amount=14473.34 acct=XXXX7477
+2026-11-20 09:42:12.932  INFO 7 --- [nio-8080-exec-21] c.b.nb.transfer.TransferController       : traceId=0ece4834a1ca82c2 txnRef=TXN-NB-75P7VC POST /nb/transfer/neft status=200 took=794ms
+2026-11-20 09:42:25.379  INFO 7 --- [nio-8080-exec-38] c.b.nb.statement.StatementController     : traceId=13f688e41b14ffdf GET /nb/statement/export status=200 took=1736ms
+2026-11-20 09:42:25.844  INFO 7 --- [nio-8080-exec-18] c.b.nb.auth.OtpController                : traceId=688e34211cac103c POST /nb/otp/verify status=200 took=90ms
+2026-11-20 09:42:34.221  INFO 7 --- [nio-8080-exec-38] c.b.nb.auth.LoginController              : traceId=77d77bbc03ab5a0e POST /nb/login status=200 took=339ms
+2026-11-20 09:42:39.037  INFO 7 --- [ nio-8080-exec-7] c.b.nb.auth.LoginController              : traceId=c180b517279dcea1 POST /nb/login status=200 took=136ms
+2026-11-20 09:42:39.530  INFO 7 --- [nio-8080-exec-23] c.b.nb.account.AccountController         : traceId=782ace803c16c8de GET /nb/accounts status=200 took=139ms
+2026-11-20 09:42:44.640  INFO 7 --- [ nio-8080-exec-7] c.b.nb.auth.LoginController              : traceId=1a458eb8e66181d6 POST /nb/login status=200 took=186ms
+2026-11-20 09:43:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=782MiB heapMax=2048MiB gcPauseMax=37ms threads=191
+2026-11-20 09:43:04.656  INFO 7 --- [nio-8080-exec-35] c.b.nb.statement.StatementController     : traceId=d04576b24500d36c GET /nb/statement/export status=200 took=3856ms
+2026-11-20 09:43:08.309  INFO 7 --- [nio-8080-exec-35] c.b.nb.payments.LedgerService            : traceId=7fb55cac629f2cca txnRef=TXN-NB-BYNC8E debit posted amount=29536.36 acct=XXXX3457
+2026-11-20 09:43:08.832  INFO 7 --- [nio-8080-exec-10] c.b.nb.transfer.TransferController       : traceId=7fb55cac629f2cca txnRef=TXN-NB-BYNC8E POST /nb/transfer/neft status=200 took=872ms
+2026-11-20 09:43:09.756  INFO 7 --- [ nio-8080-exec-4] c.b.nb.payments.LedgerService            : traceId=36765fd11fd658aa txnRef=TXN-NB-MRB24C debit posted amount=31914.66 acct=XXXX7369
+2026-11-20 09:43:10.475  INFO 7 --- [nio-8080-exec-13] c.b.nb.cards.CardPaymentController       : traceId=36765fd11fd658aa txnRef=TXN-NB-MRB24C POST /nb/cards/pay status=200 took=1198ms
+2026-11-20 09:43:20.863  INFO 7 --- [nio-8080-exec-31] c.b.nb.account.AccountController         : traceId=96b026bcd024bb96 GET /nb/accounts status=200 took=173ms
+2026-11-20 09:43:22.423  INFO 7 --- [nio-8080-exec-31] c.b.nb.auth.LoginController              : traceId=f60936a45ea9e94e POST /nb/login status=200 took=338ms
+2026-11-20 09:43:46.946  INFO 7 --- [nio-8080-exec-22] c.b.nb.payments.LedgerService            : traceId=61b8a958c8eaf4f3 txnRef=TXN-NB-4P3YG2 debit posted amount=5716.36 acct=XXXX9222
+2026-11-20 09:43:47.451  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=61b8a958c8eaf4f3 txnRef=TXN-NB-4P3YG2 POST /nb/transfer/imps status=200 took=841ms
+2026-11-20 09:43:48.871  INFO 7 --- [ nio-8080-exec-3] c.b.nb.payments.LedgerService            : traceId=ad873428629024de txnRef=TXN-NB-JJ7F3F debit posted amount=11114.98 acct=XXXX7854
+2026-11-20 09:43:49.509  INFO 7 --- [ nio-8080-exec-1] c.b.nb.cards.CardPaymentController       : traceId=ad873428629024de txnRef=TXN-NB-JJ7F3F POST /nb/cards/pay status=200 took=1063ms
+2026-11-20 09:43:58.182  INFO 7 --- [nio-8080-exec-10] c.b.nb.statement.StatementController     : traceId=8d0024aab03cc92b GET /nb/statement/export status=200 took=2560ms
+2026-11-20 09:44:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=847MiB heapMax=2048MiB gcPauseMax=27ms threads=205
+2026-11-20 09:44:02.650  INFO 7 --- [nio-8080-exec-27] c.b.nb.auth.OtpController                : traceId=811eeeced1c953c0 POST /nb/otp/verify status=200 took=123ms
+2026-11-20 09:44:29.961  INFO 7 --- [nio-8080-exec-19] c.b.nb.auth.OtpController                : traceId=46467e3a43468b47 POST /nb/otp/verify status=200 took=73ms
+2026-11-20 09:44:36.447  INFO 7 --- [nio-8080-exec-28] c.b.nb.payments.LedgerService            : traceId=c9bab06a0608b5ba txnRef=TXN-NB-JAX3RK debit posted amount=8605.60 acct=XXXX5061
+2026-11-20 09:44:37.005  INFO 7 --- [ nio-8080-exec-9] c.b.nb.billpay.BillPayController         : traceId=c9bab06a0608b5ba txnRef=TXN-NB-JAX3RK POST /nb/billpay status=200 took=931ms
+2026-11-20 09:44:39.511  INFO 7 --- [ nio-8080-exec-9] c.b.nb.payments.LedgerService            : traceId=abaf5a6bf7cac3b8 txnRef=TXN-NB-MKWS8M debit posted amount=33549.70 acct=XXXX6081
+2026-11-20 09:44:39.923  INFO 7 --- [ nio-8080-exec-6] c.b.nb.billpay.BillPayController         : traceId=abaf5a6bf7cac3b8 txnRef=TXN-NB-MKWS8M POST /nb/billpay status=200 took=687ms
+2026-11-20 09:44:40.447  INFO 7 --- [ nio-8080-exec-2] c.b.nb.payments.LedgerService            : traceId=b9e49b458e27aea4 txnRef=TXN-NB-A832CX debit posted amount=13351.26 acct=XXXX8735
+2026-11-20 09:44:40.829  INFO 7 --- [nio-8080-exec-13] c.b.nb.transfer.TransferController       : traceId=b9e49b458e27aea4 txnRef=TXN-NB-A832CX POST /nb/transfer/imps status=200 took=636ms
+2026-11-20 09:44:41.408  INFO 7 --- [nio-8080-exec-36] c.b.nb.account.AccountController         : traceId=78d18fdc98c0a291 GET /nb/accounts status=200 took=138ms
+2026-11-20 09:44:50.101  INFO 7 --- [ nio-8080-exec-9] c.b.nb.auth.LoginController              : traceId=926ac89103c66dd4 POST /nb/login status=200 took=157ms
+2026-11-20 09:44:52.992  INFO 7 --- [nio-8080-exec-32] c.b.nb.payments.LedgerService            : traceId=8d8fa55186f0bf5d txnRef=TXN-NB-3GXVLM debit posted amount=17144.04 acct=XXXX2961
+2026-11-20 09:44:53.475  INFO 7 --- [nio-8080-exec-27] c.b.nb.transfer.TransferController       : traceId=8d8fa55186f0bf5d txnRef=TXN-NB-3GXVLM POST /nb/transfer/neft status=200 took=805ms
+2026-11-20 09:44:56.654  INFO 7 --- [ nio-8080-exec-7] c.b.nb.payments.LedgerService            : traceId=e1c771b8b2857772 txnRef=TXN-NB-VF4KQ5 debit posted amount=9685.30 acct=XXXX6279
+2026-11-20 09:44:57.365  INFO 7 --- [nio-8080-exec-37] c.b.nb.billpay.BillPayController         : traceId=e1c771b8b2857772 txnRef=TXN-NB-VF4KQ5 POST /nb/billpay status=200 took=1184ms
+2026-11-20 09:45:01.000  INFO 7 --- [     jvm-monitor] c.b.nb.ops.JvmMonitor                    : heapUsed=787MiB heapMax=2048MiB gcPauseMax=32ms threads=207
+2026-11-20 09:45:01.680  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=6df7a0daf0f5d3c8 txnRef=TXN-NB-L72L6B debit posted amount=30665.13 acct=XXXX1653
+2026-11-20 09:45:02.007  INFO 7 --- [nio-8080-exec-28] c.b.nb.transfer.TransferController       : traceId=6df7a0daf0f5d3c8 txnRef=TXN-NB-L72L6B POST /nb/transfer/imps status=200 took=545ms
+2026-11-20 09:45:05.837  INFO 7 --- [nio-8080-exec-28] c.b.nb.auth.LoginController              : traceId=d9d101c4a7826066 POST /nb/login status=200 took=128ms
+2026-11-20 09:45:08.337  INFO 7 --- [ nio-8080-exec-1] c.b.nb.payments.LedgerService            : traceId=b9324874a6abba4d txnRef=TXN-NB-8RD4FY debit posted amount=36522.92 acct=XXXX9614
+2026-11-20 09:45:08.573  INFO 7 --- [nio-8080-exec-33] c.b.nb.transfer.TransferController       : traceId=b9324874a6abba4d txnRef=TXN-NB-8RD4FY POST /nb/transfer/neft status=200 took=393ms
+2026-11-20 09:45:10.423  INFO 7 --- [nio-8080-exec-33] c.b.nb.payments.LedgerService            : traceId=1efec1641428ccda txnRef=TXN-NB-Y2TGAY debit posted amount=22318.49 acct=XXXX3321
+2026-11-20 09:45:11.017  INFO 7 --- [ nio-8080-exec-6] c.b.nb.billpay.BillPayController         : traceId=1efec1641428ccda txnRef=TXN-NB-Y2TGAY POST /nb/billpay status=200 took=990ms
+2026-11-20 09:45:27.177  INFO 7 --- [ nio-8080-exec-5] c.b.nb.payments.LedgerService            : traceId=77917acac78d2f65 txnRef=TXN-NB-BSN48X debit posted amount=17229.82 acct=XXXX4993
+2026-11-20 09:45:27.423  INFO 7 --- [nio-8080-exec-20] c.b.nb.transfer.TransferController       : traceId=77917acac78d2f65 txnRef=TXN-NB-BSN48X POST /nb/transfer/neft status=200 took=410ms
+2026-11-20 09:45:29.890  INFO 7 --- [nio-8080-exec-28] c.b.nb.payments.LedgerService            : traceId=b5cc4ce8663142f7 txnRef=TXN-NB-KQ5AMM debit posted amount=16540.43 acct=XXXX5471
+2026-11-20 09:45:30.373  INFO 7 --- [nio-8080-exec-37] c.b.nb.transfer.TransferController       : traceId=b5cc4ce8663142f7 txnRef=TXN-NB-KQ5AMM POST /nb/transfer/neft status=200 took=804ms
+2026-11-20 09:45:41.290  INFO 7 --- [nio-8080-exec-24] c.b.nb.auth.LoginController              : traceId=1865ca98b3d876c7 POST /nb/login status=200 took=180ms
+2026-11-20 09:45:43.678  INFO 7 --- [nio-8080-exec-13] c.b.nb.payments.LedgerService            : traceId=48b1d7c2c5cf65ef txnRef=TXN-NB-BVEL8N debit posted amount=10994.78 acct=XXXX7117
+2026-11-20 09:45:43.999  INFO 7 --- [nio-8080-exec-19] c.b.nb.billpay.BillPayController         : traceId=48b1d7c2c5cf65ef txnRef=TXN-NB-BVEL8N POST /nb/billpay status=200 took=535ms
+2026-11-20 09:45:47.682  INFO 7 --- [nio-8080-exec-16] c.b.nb.statement.StatementController     : traceId=ed41d379c87af514 GET /nb/statement/export status=200 took=2818ms
+2026-11-20 09:45:50.480  INFO 7 --- [nio-8080-exec-29] c.b.nb.payments.LedgerService            : traceId=94881f3b5fb4a2bb txnRef=TXN-NB-2DXCL3 debit posted amount=8149.85 acct=XXXX1209
+2026-11-20 09:45:50.972  INFO 7 --- [nio-8080-exec-30] c.b.nb.cards.CardPaymentController       : traceId=94881f3b5fb4a2bb txnRef=TXN-NB-2DXCL3 POST /nb/cards/pay status=200 took=819ms
+2026-11-20 09:45:52.716  INFO 7 --- [nio-8080-exec-14] c.b.nb.statement.StatementController     : traceId=d4d8aed186731e16 GET /nb/statement/export status=200 took=3701ms

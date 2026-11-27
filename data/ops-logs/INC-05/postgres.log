@@ -1,0 +1,32 @@
+2026-11-20 14:03:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:03:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1599 buffers (2.8%); write=22.840 s
+2026-11-20 14:08:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:08:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3455 buffers (1.4%); write=26.641 s
+2026-11-20 14:13:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:13:07.145 IST [44307] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1753.448 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:13:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3515 buffers (3.4%); write=26.695 s
+2026-11-20 14:15:50.690 IST [54770] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1753.125 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:18:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:18:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1646 buffers (2.7%); write=28.649 s
+2026-11-20 14:19:28.742 IST [45655] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 14:19:28.742 IST [45655] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 54217 waits for ShareLock on transaction 919956.
+2026-11-20 14:19:28.742 IST [45655] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 14:19:30.444 IST [46592] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1498.521 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:21:49.349 IST [46693] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1493.923 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:22:41.277 IST [55356] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1198.669 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:23:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:23:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3021 buffers (1.5%); write=21.370 s
+2026-11-20 14:25:46.686 IST [50464] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1470.586 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:28:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:28:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 989 buffers (3.8%); write=27.663 s
+2026-11-20 14:32:02.246 IST [56540] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1298.065 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:33:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:33:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1975 buffers (2.3%); write=23.540 s
+2026-11-20 14:38:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:38:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3217 buffers (2.1%); write=20.452 s
+2026-11-20 14:40:21.565 IST [44775] user=nb_app,db=corebank,app=netbanking LOG:  duration: 2270.136 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 14:41:07.852 IST [49627] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 14:41:07.852 IST [49627] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 40580 waits for ShareLock on transaction 906877.
+2026-11-20 14:41:07.852 IST [49627] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 14:43:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 14:43:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3527 buffers (2.8%); write=28.107 s

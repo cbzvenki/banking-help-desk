@@ -1,0 +1,373 @@
+[
+ {
+  "id": "g501",
+  "title": "Transfer timed out or is slow during a service disruption",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-01"
+ },
+ {
+  "id": "g502",
+  "title": "Transfer failed with 'please try again later'",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-02"
+ },
+ {
+  "id": "g503",
+  "title": "App shows errors or logs you out repeatedly",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-03"
+ },
+ {
+  "id": "g504",
+  "title": "Mobile app cannot connect but Netbanking works",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-04"
+ },
+ {
+  "id": "g505",
+  "title": "OTP rejected or you were logged out unexpectedly",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-05"
+ },
+ {
+  "id": "g506",
+  "title": "UPI payment pending or failed but money debited",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-06"
+ },
+ {
+  "id": "g507",
+  "title": "Error 'too many requests' or 'service unavailable'",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-07"
+ },
+ {
+  "id": "g508",
+  "title": "Login or transfer fails with a technical error",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-08"
+ },
+ {
+  "id": "g509",
+  "title": "Card or bill payment fails at the payment step",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-09"
+ },
+ {
+  "id": "g510",
+  "title": "Debited twice for one transfer",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "INC-10"
+ },
+ {
+  "id": "g511",
+  "title": "Money debited but transaction failed: reversal timelines",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "general"
+ },
+ {
+  "id": "g512",
+  "title": "Check whether a bank service is down",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "general"
+ },
+ {
+  "id": "g513",
+  "title": "Find your transaction reference number",
+  "topic": "Transaction failures and outages",
+  "audience": "customer",
+  "scenario": "general"
+ },
+ {
+  "id": "g514",
+  "title": "Runbook: shared PostgreSQL saturated by a heavy query",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-01"
+ },
+ {
+  "id": "g515",
+  "title": "Runbook: lock contention and deadlocks on the accounts table",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-02"
+ },
+ {
+  "id": "g516",
+  "title": "Runbook: Netbanking memory leak and node memory pressure",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-03"
+ },
+ {
+  "id": "g517",
+  "title": "Runbook: Mobile Banking pods in CrashLoopBackOff after a release",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-04"
+ },
+ {
+  "id": "g518",
+  "title": "Runbook: Redis maxmemory and key eviction",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-05"
+ },
+ {
+  "id": "g519",
+  "title": "Runbook: NAT gateway SNAT port exhaustion to payment switches",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-06"
+ },
+ {
+  "id": "g520",
+  "title": "Runbook: ingress rejecting traffic (429/503) after a config change",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-07"
+ },
+ {
+  "id": "g521",
+  "title": "Runbook: database connection pool exhaustion",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-08"
+ },
+ {
+  "id": "g522",
+  "title": "Runbook: expired TLS certificate for the card switch",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-09"
+ },
+ {
+  "id": "g523",
+  "title": "Runbook: duplicate debits from client retries",
+  "topic": "Incident runbooks",
+  "audience": "internal",
+  "scenario": "INC-10"
+ },
+ {
+  "id": "g524",
+  "title": "Postmortem INC-01: statement export query starved Mobile Banking",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-01"
+ },
+ {
+  "id": "g525",
+  "title": "Postmortem INC-02: interest batch locked accounts during business hours",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-02"
+ },
+ {
+  "id": "g526",
+  "title": "Postmortem INC-03: Netbanking memory leak evicted Mobile Banking pods",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-03"
+ },
+ {
+  "id": "g527",
+  "title": "Postmortem INC-04: release 4.13.0 crash-looped the Mobile Banking BFF",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-04"
+ },
+ {
+  "id": "g528",
+  "title": "Postmortem INC-05: statement cache filled Redis and evicted OTPs",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-05"
+ },
+ {
+  "id": "g529",
+  "title": "Postmortem INC-06: NAT port exhaustion delayed UPI and IMPS",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-06"
+ },
+ {
+  "id": "g530",
+  "title": "Postmortem INC-07: ingress rate limit set to 5 requests per second",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-07"
+ },
+ {
+  "id": "g531",
+  "title": "Postmortem INC-08: Netbanking connection leak exhausted PostgreSQL",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-08"
+ },
+ {
+  "id": "g532",
+  "title": "Postmortem INC-09: card-switch certificate expired",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-09"
+ },
+ {
+  "id": "g533",
+  "title": "Postmortem INC-10: retries without idempotency caused double debits",
+  "topic": "Incident postmortems",
+  "audience": "internal",
+  "scenario": "INC-10"
+ },
+ {
+  "id": "g534",
+  "title": "Platform map: Netbanking, Mobile Banking and shared services",
+  "topic": "Platform operations",
+  "audience": "internal",
+  "scenario": "general"
+ },
+ {
+  "id": "g535",
+  "title": "Correlating Spring Boot and Node.js logs",
+  "topic": "Platform operations",
+  "audience": "internal",
+  "scenario": "general"
+ },
+ {
+  "id": "g536",
+  "title": "Incident severity and customer communication",
+  "topic": "Platform operations",
+  "audience": "internal",
+  "scenario": "general"
+ },
+ {
+  "id": "g537",
+  "title": "Documents needed to open a savings account",
+  "topic": "Account opening and maintenance",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g538",
+  "title": "Link Aadhaar and PAN to your bank account",
+  "topic": "Account opening and maintenance",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g539",
+  "title": "Update KYC details when the bank asks for re-KYC",
+  "topic": "Account opening and maintenance",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g540",
+  "title": "Branch timings, working hours and bank holidays",
+  "topic": "Customer service and accessibility",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g541",
+  "title": "Contact customer care and escalate a complaint",
+  "topic": "Customer service and accessibility",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g542",
+  "title": "Minimum balance requirement and charges",
+  "topic": "Fees, overdrafts, and payroll",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g543",
+  "title": "Find your branch IFSC and MICR code",
+  "topic": "Domestic transfers",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g544",
+  "title": "Open a fixed deposit online",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g545",
+  "title": "Open a recurring deposit",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g546",
+  "title": "Download an interest or TDS certificate for income tax",
+  "topic": "Balances and statements",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g547",
+  "title": "Close your savings account (account closure)",
+  "topic": "Account opening and maintenance",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g548",
+  "title": "Fixed deposit, recurring deposit and savings interest rates (illustrative demo rates)",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g549",
+  "title": "Home, personal, car and education loan interest rates (illustrative demo rates)",
+  "topic": "Personal and vehicle loans",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g550",
+  "title": "NEFT, RTGS and IMPS timings, limits and charges",
+  "topic": "Domestic transfers",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g551",
+  "title": "Debit card annual fee, ATM, cheque bounce and locker charges (illustrative demo charges)",
+  "topic": "Fees, overdrafts, and payroll",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g552",
+  "title": "Take a loan or overdraft against your fixed deposit",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g553",
+  "title": "TDS on fixed deposit interest and Form 15G or 15H",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ }
+]

@@ -1,0 +1,40 @@
+2026-11-20 20:18:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:18:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1157 buffers (1.7%); write=22.581 s
+2026-11-20 20:22:44.123 IST [54548] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1362.683 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:23:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:23:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1310 buffers (1.9%); write=26.446 s
+2026-11-20 20:28:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:28:05.763 IST [49030] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 1464.607 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:28:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 2719 buffers (3.8%); write=26.479 s
+2026-11-20 20:31:35.944 IST [42321] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12209.291 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:33:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:33:14.688 IST [47374] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12547.047 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:33:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3743 buffers (3.3%); write=21.507 s
+2026-11-20 20:34:38.634 IST [44432] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1039.275 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:35:05.540 IST [46295] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12771.295 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:36:19.113 IST [52508] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12343.391 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:38:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:38:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3223 buffers (2.2%); write=22.540 s
+2026-11-20 20:41:25.430 IST [54148] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 10798.788 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:42:56.167 IST [49867] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12854.750 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:43:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:43:24.457 IST [57031] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12484.659 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:43:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1062 buffers (3.1%); write=26.988 s
+2026-11-20 20:43:53.452 IST [45209] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1786.600 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:44:35.662 IST [58771] user=nb_app,db=corebank,app=netbanking ERROR:  deadlock detected
+2026-11-20 20:44:35.662 IST [58771] user=nb_app,db=corebank,app=netbanking DETAIL:  Process 53838 waits for ShareLock on transaction 933851.
+2026-11-20 20:44:35.662 IST [58771] user=nb_app,db=corebank,app=netbanking HINT:  See server log for query details.
+2026-11-20 20:44:58.033 IST [46083] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 11795.507 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:45:39.369 IST [52706] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 10695.782 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:46:18.645 IST [57341] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2145.693 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:46:34.425 IST [46585] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 10523.817 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:48:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:48:28.310 IST [42312] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 10822.739 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:48:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 3072 buffers (2.2%); write=28.834 s
+2026-11-20 20:49:10.113 IST [41920] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 12978.039 ms  statement: INSERT INTO ledger_entries (txn_ref, account_id, amount, kind) VALUES ($1, $2, $3, 'DEBIT')
+2026-11-20 20:53:02.098 IST [53083] user=mb_app,db=corebank,app=mobile-bff LOG:  duration: 2353.849 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:53:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:53:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1122 buffers (1.2%); write=23.249 s
+2026-11-20 20:54:25.421 IST [41426] user=nb_app,db=corebank,app=netbanking LOG:  duration: 1904.924 ms  statement: SELECT * FROM beneficiaries WHERE customer_id = $1
+2026-11-20 20:58:05.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint starting: time
+2026-11-20 20:58:35.000 IST [112] user=postgres,db=corebank,app= LOG:  checkpoint complete: wrote 1468 buffers (3.8%); write=20.499 s

@@ -1,0 +1,46 @@
+{
+ "root_service": "card-switch-tls",
+ "category": "tls_certificate_expiry",
+ "origin": "platform",
+ "summary": "The mTLS client certificate for the card switch expired at 19:15; every card and bill payment failed the TLS handshake on both channels.",
+ "id": "INC-09",
+ "start": "2026-11-20T19:15:00",
+ "end": "2026-11-20T19:36:00",
+ "channels": [
+  "mobile",
+  "netbanking"
+ ],
+ "journeys": [
+  "Card payment",
+  "Bill payment"
+ ],
+ "refs": {
+  "TXN-NB-PYKJ9X": {
+   "channel": "netbanking",
+   "journey": "Card payment",
+   "time": "19:23:09",
+   "status": 502,
+   "debits": 0,
+   "pending": false,
+   "amount": 9073.21
+  },
+  "TXN-MB-QYNJJC": {
+   "channel": "mobile",
+   "journey": "Card payment",
+   "time": "19:17:55",
+   "status": 502,
+   "debits": 0,
+   "pending": false,
+   "amount": 33864.17
+  },
+  "TXN-MB-W8PVC7": {
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "19:03:16",
+   "status": 200,
+   "debits": 1,
+   "pending": false,
+   "amount": 27346.78
+  }
+ }
+}

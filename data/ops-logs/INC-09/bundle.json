@@ -1,0 +1,38 @@
+{
+ "id": "INC-09",
+ "reported": "Card payments and bill payments failing on both channels",
+ "day": "2026-11-20",
+ "window": {
+  "start": "2026-11-20T19:03:00",
+  "end": "2026-11-20T19:46:00"
+ },
+ "sources": [
+  "netbanking.log",
+  "mobile.jsonl",
+  "ingress.log",
+  "k8s-events.log",
+  "nat-gateway.log",
+  "postgres.log",
+  "redis.log"
+ ],
+ "featured_refs": [
+  {
+   "ref": "TXN-NB-PYKJ9X",
+   "channel": "netbanking",
+   "journey": "Card payment",
+   "time": "19:23:09"
+  },
+  {
+   "ref": "TXN-MB-QYNJJC",
+   "channel": "mobile",
+   "journey": "Card payment",
+   "time": "19:17:55"
+  },
+  {
+   "ref": "TXN-MB-W8PVC7",
+   "channel": "mobile",
+   "journey": "UPI",
+   "time": "19:03:16"
+  }
+ ]
+}

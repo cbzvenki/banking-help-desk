@@ -1,0 +1,9 @@
+2026-11-20T17:51:00+05:30 Normal  ScalingReplicaSet      deployment/netbanking Scaled up replica set netbanking-84c1d to 3 (image netbanking:3.8.1)
+2026-11-20T17:51:30+05:30 Normal  Pulled                 pod/mobile-bff-5d9c7-wcgn7 Container image already present on machine
+2026-11-20T17:58:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-pwy5p Container image already present on machine
+2026-11-20T18:05:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-x2si2 Container image already present on machine
+2026-11-20T18:12:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-8lare Container image already present on machine
+2026-11-20T18:19:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-8lare Container image already present on machine
+2026-11-20T18:23:30+05:30 Normal  Killing                deployment/netbanking rolling restart by ops to release leaked connections
+2026-11-20T18:26:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-8lare Container image already present on machine
+2026-11-20T18:33:30+05:30 Normal  Pulled                 pod/netbanking-6f8d9c-pwy5p Container image already present on machine
