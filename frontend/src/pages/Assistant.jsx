@@ -238,7 +238,7 @@ function BotMessage({ m, selected, onSelect, onCite, openTrace, onGuide, live })
     )
   }
   const r = m.result
-  const [tone, label] = INTENT[r.intent] || ['muted', r.intent]
+  const [tone, label] = r.relayed ? ['info', 'Sent to engineer'] : INTENT[r.intent] || ['muted', r.intent]
   return (
     <div className="msg-bot" style={selected ? { borderColor: 'var(--brand-line)' } : null} onClick={onSelect}>
       <div className="top">
@@ -252,7 +252,7 @@ function BotMessage({ m, selected, onSelect, onCite, openTrace, onGuide, live })
         {r.tool_results?.filter(t => t.tool === 'check_service_status').map((t, i) => <span key={i} className={`badge ${t.result.status === 'operational' ? 'good' : 'bad'}`}>{t.result.service} at {t.result.time.slice(11)}: {t.result.status}</span>)}
         {r.tool_results?.filter(t => t.tool === 'analyze_incident').map((t, i) => <span key={i} className="badge bad">{t.result.incident}: {t.result.root_cause.root} · {Math.round(t.result.root_cause.confidence * 100)}%</span>)}
       </div>
-      <div className="body"><Answer text={onCite ? r.answer : r.answer.replace(/ ?\[\d+\]/g, '')} onCite={onCite} /></div>
+      <div className="body"><Answer text={r.relayed && !r.answer ? `Sent to ${r.agent || 'the support engineer'}, who has this chat now.` : onCite ? r.answer : r.answer.replace(/ ?\[\d+\]/g, '')} onCite={onCite} /></div>
       {r.handoff_reason === 'no_agent' && (
         <div className="ticket rejected">
           <div className="t-head"><b>No support agent on duty</b><span className="badge muted">not handed over</span></div>

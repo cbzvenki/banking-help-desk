@@ -121,6 +121,7 @@
 .bubble.typing span:nth-child(2) { animation-delay: .2s; } .bubble.typing span:nth-child(3) { animation-delay: .4s; }
 .bubble.typing small { margin-left: 8px; color: var(--inb-muted); }
 @keyframes inbblink { 0%, 80%, 100% { opacity: .3 } 40% { opacity: 1 } }
+.chat-delivered { align-self: flex-end; margin-top: -6px; font-size: 11.5px; color: var(--inb-muted); }
 .chat-note { align-self: center; font-size: 12px; color: #116a43; background: #e2f5ea; border-radius: 999px; padding: 4px 12px; }
 .chat-sources { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .chat-sources button { border: 1px solid var(--inb-line); background: var(--inb-bg); border-radius: 8px; font-size: 12px; padding: 3px 8px; color: var(--inb-navy-2); text-align: left; }

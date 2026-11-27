@@ -326,3 +326,35 @@ def test_an_accepted_chat_is_not_cancelled(status_client, monkeypatch):
     assert status_client.post(f"/api/handoffs/{hid}/accept", headers=eng).json()["status"] == "accepted"
     time.sleep(0.8)
     assert status_client.get(f"/api/chat/{session}/agent").json()["handoff"]["status"] == "accepted"
+
+
+def test_messages_after_hand_over_go_to_the_engineer(client):
+    """Once a chat is handed over, the customer's messages (even "Ok") reach the engineer, never the off-topic decline."""
+    sid = "p-relay-" + uuid.uuid4().hex[:6]
+    first = client.post("/api/chat", json={"question": "Connect me to an agent", "session_id": sid, "role": "customer"}).json()
+    assert first["handoff"] and first["handoff"]["status"] == "waiting_for_agent"
+    hid = first["handoff"]["id"]
+
+    waiting = client.post("/api/chat", json={"question": "Ok", "session_id": sid, "role": "customer"}).json()
+    assert waiting["relayed"] and waiting["intent"] != "refuse" and "support agent" in waiting["answer"]
+    assert "I can only help with banking" not in waiting["answer"]
+
+    token = login(client, "eng.arjun", "Engineer@123", "engineer").json()["token"]
+    staff = {"Authorization": f"Bearer {token}"}
+    assert client.post(f"/api/handoffs/{hid}/accept", headers=staff).status_code == 200
+    joined = client.post("/api/chat", json={"question": "Ok, my card is still blocked", "session_id": sid, "role": "customer"}).json()
+    assert joined["relayed"] and joined["answer"] == "" and joined["agent"]
+
+    convo = client.get("/api/handoffs", headers=staff).json()["items"]
+    texts = [m["text"] for h in convo if h["id"] == hid for m in h["conversation"] if m["sender"] == "customer"]
+    assert "Ok" in texts and "Ok, my card is still blocked" in texts
+
+    client.post(f"/api/handoffs/{hid}/resolve", headers=staff)
+    after = client.post("/api/chat", json={"question": "How do I block a lost debit card?", "session_id": sid, "role": "customer"}).json()
+    assert not after.get("relayed") and after["sources"]   # a closed chat goes back to the help desk
+
+
+@pytest.mark.parametrize("text", ["Ok", "okay", "Got it", "fine", "ok sure", "Alright!"])
+def test_acknowledgements_are_never_declined(text):
+    r = services().agent.run(text, session_id="p-ack-" + uuid.uuid4().hex[:6], role="customer")
+    assert r["intent"] == "answer" and r.get("small_talk") and "anything else" in r["answer"]

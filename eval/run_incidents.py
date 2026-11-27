@@ -12,6 +12,7 @@ Three parts, each measured separately:
 """
 from datetime import datetime
 import json
+import uuid
 from pathlib import Path
 import statistics
 import tempfile
@@ -102,11 +103,10 @@ def part_c(limit=None):
     rows = []
     for item in items[:limit]:
         t0 = time.perf_counter()
-        svc.memory.clear(f"ieval-{item['id']}")
         ref = TXN_REF.search(item["question"])
         # a customer asking about a transaction reference is signed in as the demo customer who owns it
         user = svc.users.get(owner_of(ref.group(0), feats)) if ref and item["role"] == "customer" else None
-        r = svc.agent.run(item["question"], session_id=f"ieval-{item['id']}", role=item["role"], user=user)
+        r = svc.agent.run(item["question"], session_id=f"ieval-{item['id']}-{uuid.uuid4().hex[:6]}", role=item["role"], user=user)
         tools = [x["tool"] for x in r["tool_results"]]
         res = {x["tool"]: x["result"] for x in r["tool_results"]}
         cited = [s["id"] for s in r["sources"]]

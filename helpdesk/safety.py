@@ -119,6 +119,10 @@ GREETING = re.compile(r"^\s*(?:hi+|he+l+o+|hel+o+w?|hey+|hii+|hai|helo|gm|good ?
                       r"hi there|hello there|hey there)\b[\s!.,]*(?:(?:there|team|inb|bank|sir|madam|ma'am)[\s!.,]*)?$", re.I)
 THANKS = re.compile(r"^\s*(?:thanks?(?: you)?(?: so much| a lot)?|thank u|thx|ok(?:ay)?,? thanks?|great,? thanks?|bye|goodbye|good night|see you)\b[\s!.,]*$", re.I)
 
+# "ok", "got it", "fine": a short acknowledgement is never treated as an off-topic question
+ACK = re.compile(r"^\s*(?:ok(?:ay)?|okk+|k|kk|fine|alright|all right|got it|noted|understood|cool|great|good|nice|perfect|sure|"
+                 r"hmm+|ok(?:ay)?,? (?:sure|fine|got it|noted|understood|cool|great)|sounds good|no problem|done)\b[\s!.,]*$", re.I)
+
 
 def small_talk(question):
     """Warm, fixed replies for greetings and thanks (no model call, no retrieval). Returns text or None."""
@@ -132,6 +136,8 @@ def small_talk(question):
     if THANKS.match(q):
         return ("You're welcome! Thank you for banking with India National Bank. If you need anything else, I'm here 24×7. "
                 "Stay safe: INB will never ask for your PIN, OTP or password.")
+    if ACK.match(q):
+        return "Okay! Is there anything else I can help you with?"
     return None
 
 

@@ -205,6 +205,8 @@ def create_app():
     def cached_result(body, role, customer):
         if body.previous:
             return None
+        if role == "customer" and svc.memory.handoffs(body.session_id, open_only=True):
+            return None   # a chat with a person: every message goes to the engineer, never a cached reply
         hit = cache.get(cache_key(body.question, role, customer["id"] if customer else ""))
         if hit:
             with tracer.start_as_current_span("agent.run") as span:
@@ -311,6 +313,8 @@ def create_app():
 
     def resolution(result):
         """How a question ended, in words an auditor reads."""
+        if result.get("relayed"):
+            return "Sent to the engineer"
         if result.get("handoff"):
             return "Handed to an engineer"
         if result.get("handoff_reason") == "no_agent":
@@ -334,7 +338,7 @@ def create_app():
             user = user_of(request)
             svc.memory.add_audit(body.session_id, user, role if not user else user["role"],
                                  result.get("question_redacted") or redact(body.question)[0], resolution(result),
-                                 (result.get("handoff") or {}).get("id", ""), result.get("trace_id", ""))
+                                 (result.get("handoff") or {}).get("id", "") or result.get("relayed_to", ""), result.get("trace_id", ""))
         except Exception:   # the audit trail never breaks a customer's chat
             pass
         category = classify_result(result)

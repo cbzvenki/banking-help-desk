@@ -148,6 +148,8 @@ HANDOFF_NO_GUIDE = ("I don't have a guide that answers this, so let me connect y
                     "conversation and will reply right here.")
 HANDOFF_REQUESTED = ("Sure, I'm connecting you to an INB support agent now. They can see this conversation and will reply right here. "
                      "Nothing has been changed on your account yet.")
+RELAY_WAITING = ("Thanks, I've passed your message on. An INB support agent will see it and reply right here as soon as "
+                 "they accept your chat.")
 NO_AGENT = ("I'm sorry, no INB support agent is available right now, so I can't connect you. Please try again in a little while, "
             "call us on 1800-000-0000 (demo number), or raise a complaint through Grievance redressal on our website. "
             "Nothing has been changed on your account. I can still help with anything the help guides cover: accounts, cards, UPI, "
@@ -273,6 +275,15 @@ class Agent:
                 return event
 
             send("start", trace_id=trace_id)
+            relay = self._open_handoff(state, session_id)
+            if relay:
+                # the chat is with a person now: the customer's message goes to the engineer, not to the help desk pipeline
+                result = self._relay(state, question, relay, send)
+                result.update(self._metrics(state), trace_id=trace_id)
+                span.set_attribute("agent.intent", "relay")
+                span.set_attribute("handoff.id", relay["id"])
+                send("final", result=result)
+                return result
             result = self._run(state, question, session_id, previous, send)
             result.update(self._metrics(state), trace_id=trace_id)
             span.set_attribute("question", result["question_redacted"][:300])
@@ -283,6 +294,33 @@ class Agent:
                                  [s["id"] for s in result["sources"]], trace_id)
             send("final", result=result)
             return result
+
+    def _open_handoff(self, state, session_id):
+        """The customer's open hand-over in this chat (waiting, accepted or answered by an engineer), or None."""
+        if state.role != "customer":
+            return None
+        try:
+            open_ = self.memory.handoffs(session_id, open_only=True)
+        except Exception:
+            return None
+        return open_[0] if open_ else None
+
+    def _relay(self, state, question, handoff, send):
+        """Pass a customer's message to the support engineer of the open hand-over. No model call, no retrieval."""
+        clean, pii = redact(question)
+        state.question = clean
+        send("guard", pii=pii, category="sent_to_agent", redacted=clean if pii else None)
+        self.memory.add_handoff_message(handoff["id"], "customer", clean)
+        agent = handoff.get("agent") or ""
+        if agent:
+            answer = ""   # the engineer is in the chat: no automatic reply, the message is simply delivered
+        else:
+            answer = RELAY_WAITING
+        if pii:
+            answer = ("I removed the sensitive details you shared from this message before passing it on. " + answer).strip()
+        return {"question_redacted": clean, "intent": "answer", "status": "relayed", "answer": answer, "live_status": False,
+                "sources": [], "evidence": [], "tools_used": [], "retrieved": [], "tool_results": [], "handoff": None,
+                "sub_questions": [], "critique": None, "relayed": True, "relayed_to": handoff["id"], "agent": agent}
 
     def _metrics(self, state):
         u = state.usage

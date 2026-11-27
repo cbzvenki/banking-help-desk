@@ -4,6 +4,7 @@ IFSC, branch timings ...), polite replies to non-banking questions, and the logi
     python -m eval.run_portal         # writes eval/eval_set_portal.jsonl and eval/results/portal.json
 """
 import json
+import uuid
 import statistics
 import time
 
@@ -77,7 +78,7 @@ def main():
     svc = services()
     rows = []
     for item in build(svc):
-        sid = f"peval-{item['id']}"
+        sid = f"peval-{item['id']}-{uuid.uuid4().hex[:6]}"
         svc.memory.clear(sid)
         t0 = time.perf_counter()
         r = svc.agent.run(item["question"], session_id=sid, role=item["role"], user=svc.users.get(item["user"]) if item.get("user") else None)

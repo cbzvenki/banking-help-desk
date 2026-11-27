@@ -140,6 +140,8 @@ export default function ChatWidget({ auth, accounts, ask, onLogin }) {
               if (m.pending) return <div key={i} className="bubble bot typing"><span /><span /><span /><small>{m.progress}</small></div>
               if (m.error) return <div key={i} className="bubble bot err">Sorry, something went wrong: {m.error}</div>
               const r = m.result
+              // a message sent while an engineer has the chat: it goes to them, so there is no automatic reply
+              if (r.relayed && !r.answer) return <div key={i} className="chat-delivered">✓ Sent to {r.agent || 'INB support'}</div>
               return (
                 <div key={i} className={`bubble bot ${r.intent === 'refuse' || r.handoff_reason === 'no_agent' ? 'declined' : ''}`}>
                   <Answer text={r.answer} hideCites />
