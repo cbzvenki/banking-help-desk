@@ -354,7 +354,7 @@ def test_messages_after_hand_over_go_to_the_engineer(client):
     assert not after.get("relayed") and after["sources"]   # a closed chat goes back to the help desk
 
 
-@pytest.mark.parametrize("text", ["Ok", "okay", "Got it", "fine", "ok sure", "Alright!"])
+@pytest.mark.parametrize("text", ["Ok", "okay", "Got it", "fine", "ok sure", "Alright!", "ok I will wait", "Ok, waiting for the agent", "ok thank you"])
 def test_acknowledgements_are_never_declined(text):
     r = services().agent.run(text, session_id="p-ack-" + uuid.uuid4().hex[:6], role="customer")
-    assert r["intent"] == "answer" and r.get("small_talk") and "anything else" in r["answer"]
+    assert r["intent"] == "answer" and r.get("small_talk") and ("anything else" in r["answer"] or "welcome" in r["answer"])

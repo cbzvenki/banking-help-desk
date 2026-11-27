@@ -123,6 +123,21 @@ THANKS = re.compile(r"^\s*(?:thanks?(?: you)?(?: so much| a lot)?|thank u|thx|ok
 ACK = re.compile(r"^\s*(?:ok(?:ay)?|okk+|k|kk|fine|alright|all right|got it|noted|understood|cool|great|good|nice|perfect|sure|"
                  r"hmm+|ok(?:ay)?,? (?:sure|fine|got it|noted|understood|cool|great)|sounds good|no problem|done)\b[\s!.,]*$", re.I)
 
+# "ok thank you", "ok I will wait", "alright, waiting for the agent": a short reply made only of these words is an acknowledgement
+ACK_START = {"ok", "okay", "okk", "okkk", "k", "kk", "fine", "alright", "sure", "noted", "cool", "great", "good", "nice", "perfect",
+             "understood", "got", "thanks", "thank", "thx", "ty", "hmm", "accha", "theek"}
+ACK_WORDS = ACK_START | {"i", "i'll", "will", "wait", "waiting", "for", "the", "an", "a", "agent", "you", "u", "so", "much", "lot", "it",
+                         "then", "please", "pls", "ji", "sir", "madam", "no", "problem", "let", "me", "know", "am", "okay", "and",
+                         "very", "that's", "thats", "all", "right", "sounds", "done", "will", "do", "yes", "sure", "hai", "is", "fine"}
+
+
+def short_ack(q):
+    """'thanks' / 'ok' style replies of up to eight words that ask nothing: 'ok thank you', 'ok I will wait'."""
+    w = re.findall(r"[a-z']+", q.lower())
+    if not w or len(w) > 8 or "?" in q or w[0] not in ACK_START or not all(x in ACK_WORDS for x in w):
+        return None
+    return "thanks" if {"thanks", "thank", "thx", "ty"} & set(w) else "ack"
+
 
 def small_talk(question):
     """Warm, fixed replies for greetings and thanks (no model call, no retrieval). Returns text or None."""
@@ -136,7 +151,11 @@ def small_talk(question):
     if THANKS.match(q):
         return ("You're welcome! Thank you for banking with India National Bank. If you need anything else, I'm here 24×7. "
                 "Stay safe: INB will never ask for your PIN, OTP or password.")
-    if ACK.match(q):
+    kind = "ack" if ACK.match(q) else short_ack(q)
+    if kind == "thanks":
+        return ("You're welcome! Thank you for banking with India National Bank. If you need anything else, I'm here 24×7. "
+                "Stay safe: INB will never ask for your PIN, OTP or password.")
+    if kind == "ack":
         return "Okay! Is there anything else I can help you with?"
     return None
 
