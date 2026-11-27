@@ -25,7 +25,7 @@ question ─► GUARD ─► PLANNER ─► EXECUTOR ─► WRITER ─► CRITIC
 | `browse_topic(topic)` | list guides in a topic | fuzzy topic match |
 | `emi_calculator(principal, annual_rate, months)` | loan EMI and interest | amounts like "5,00,000" or "20 lakh", ranges checked |
 | `deposit_calculator(principal, annual_rate, months, compounding)` | FD maturity | ranges checked |
-| `check_service_status(service, time?)` | is a service disrupted now or at a given time, from the incidents detected in the logs | known services; times like 15:40, 3:40 pm, now |
+| `check_service_status(service, time?, date?)` | is a service disrupted now (the real time, or `DEMO_NOW`) or at the time and day the customer names, from the incidents detected in the logs; no named time means right now, and past incidents are not mentioned | known services; times like 15:40, 3:40 pm, now; days like 20 Nov, yesterday, 2026-11-20 (read from the customer's own words) |
 | `check_transaction(reference)` | traces a `TXN-…` reference across all logs: outcome, whether money left the account, linked incident | reference format checked |
 | `analyze_incident(incident_id?, time?)` | **engineer only**: root cause, confidence, competing hypotheses with evidence, timeline, impact | INC-01…INC-10 or a time |
 | `search_logs(query, incident_id?, source?, limit?)` | **engineer only**: regex search of the raw logs, PII-masked | valid regex, known source |

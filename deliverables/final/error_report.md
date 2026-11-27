@@ -1,6 +1,6 @@
 # Banking Help Desk: error log and error classification
 
-_Generated 27 Nov 2026 16:08. Application errors come from this machine's error log; the evaluation failures come from the latest evaluation run._
+_Generated 27 Nov 2026 22:15. Application errors come from this machine's error log; the evaluation failures come from the latest evaluation run._
 
 ## 1. How errors are logged
 
@@ -47,80 +47,15 @@ Severity: **critical** means a request failed; **high** means a dependency faile
 
 ## 3. Overview
 
-| Measure | Value |
-|---|---|
-| Period covered | 27 Nov 2026 15:57 to 27 Nov 2026 16:02 |
-| Errors logged | 6 |
-| By severity | 0 critical, 0 high, 0 medium, 6 low |
-| Categories seen | 1 of 11 |
-| Components reporting errors | 1 |
-| Chat sessions with at least one error | 1 |
-| Questions asked in the same period (audit trail) | 12 |
-| Share of chat sessions with an error | 100.0% |
-| Critical or high errors (need action) | 0 |
-
-## 4. Errors by category
-
-Sorted by severity, then by count. Share is of all logged errors.
-
-| Category | Severity | Count | Share | Sessions | First seen | Last seen |
-|---|---|---|---|---|---|---|
-| Blocked by a guard rail | low | 6 | 100.0% | 1 | 27 Nov 2026 15:57 | 27 Nov 2026 16:02 |
-
-## 5. Errors by component
-
-Where the error was raised: `llm` is the model client, `retrieval` the search layer, `agent` the planner and tools, `chat:<portal>` the chat API of that portal, `handoff` the hand-over queue.
-
-| Component | critical | high | medium | low | Total | Main category |
-|---|---|---|---|---|---|---|
-| chat:customer | 0 | 0 | 0 | 6 | 6 | Blocked by a guard rail |
-
-## 6. Trend over time
-
-Errors per hour. The busiest hour was 27 Nov 16:00 with 5 errors.
-
-| Hour | critical | high | medium | low | Total |
-|---|---|---|---|---|---|
-| 27 Nov 15:00 | 0 | 0 | 0 | 1 | 1 |
-| 27 Nov 16:00 | 0 | 0 | 0 | 5 | 5 |
-
-## 7. Top recurring errors
-
-Messages grouped after removing numbers, ids and the customer's question; the sample is the latest real message, already PII-redacted.
-
-| # | Category | Times | Last seen | Pattern | Latest sample |
-|---|---|---|---|---|---|
-| 1 | Blocked by a guard rail | 6 | 27 Nov 2026 16:02 | Declined: <question> | Declined: yes |
-
-## 8. Model endpoint retries
-
-No model endpoint retries or failures were logged: every model call succeeded the first time.
+No application errors have been logged on this machine yet. Run the app (`python app.py`), use it, and run this report again. The sections below fill in from the same log.
 
 ## 9. Hand-over response times
 
-Time to resolution (MTTR) runs from the hand-over request to the engineer marking the chat resolved.
+No chats have been handed to an engineer on this machine yet.
 
-| Measure | Value |
-|---|---|
-| Hand-overs requested | 1 |
-| Resolved / accepted (open) / waiting / cancelled | 0 / 0 / 0 / 0 |
-| Cancellation rate | 0.0% |
-| Mean time to resolution (MTTR) | – |
-| Median / longest time to resolution | – / – |
-| Median wait before a cancellation | – |
+## 10. Most recent errors
 
-## 10. Most recent errors (last 6 of 6)
-
-The trace id links an error to the full request in the admin **Traces** page (search by id) or in Jaeger (`docker compose up`, http://localhost:16686). It is filled in when the error belongs to a chat question.
-
-| When | Category | Severity | Where | Message | Trace |
-|---|---|---|---|---|---|
-| 27 Nov 2026 16:02 | Blocked by a guard rail | low | chat:customer | Declined: yes | acf0b06d7e81cf59 |
-| 27 Nov 2026 16:02 | Blocked by a guard rail | low | chat:customer | Declined: ok | 2eae39bb45c6afaa |
-| 27 Nov 2026 16:02 | Blocked by a guard rail | low | chat:customer | Declined: 'No | 14d7a6af7facfe00 |
-| 27 Nov 2026 16:01 | Blocked by a guard rail | low | chat:customer | Declined: 'No | 21d80a2825bfc563 |
-| 27 Nov 2026 16:01 | Blocked by a guard rail | low | chat:customer | Declined: No thanks | 05bb222fba32a78b |
-| 27 Nov 2026 15:57 | Blocked by a guard rail | low | chat:customer | Declined: connect to agent | 1105a07bf5b71b98 |
+None.
 
 ## 11. Evaluation failure classification
 
@@ -167,7 +102,5 @@ Run of 2026-11-26 17:13 on Qwen/Qwen3-8B: 79 of 88 queries correct (89.8%), 9 fa
 
 ## 12. Recommended actions
 
-Most severe and most frequent first.
-
-1. **Blocked by a guard rail** (6, low): Expected behaviour; review only if a genuine banking question is blocked (over-refusal).
+None from the application log. Review the evaluation failures above.
 

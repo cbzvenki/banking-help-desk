@@ -1,6 +1,6 @@
 # Banking Help Desk: audit report
 
-_Generated 27 Nov 2026 16:08 from this machine's audit trail, the same data as the admin **Audit log** page._
+_Generated 27 Nov 2026 22:15 from this machine's audit trail, the same data as the admin **Audit log** page._
 
 ## 1. What the audit trail records
 
@@ -12,57 +12,20 @@ Every question asked in any portal (customer website, engineer console or admin)
 
 ## 2. Summary
 
-| Measure | Value |
-|---|---|
-| Period covered | 27 Nov 2026 15:52 to 27 Nov 2026 16:02 |
-| Questions recorded | 16 |
-| Chat sessions | 2 |
-| Signed-in users who asked questions | 1 |
-| Questions from visitors (not signed in) | 2 |
-| Questions handed to an engineer | 1 |
-|   of which resolved / with an engineer / waiting / cancelled | 0 / 0 / 0 / 0 |
+No questions have been recorded on this machine yet. Start the app (`python app.py`), sign in, ask a few questions in the customer, engineer and admin portals, and run this report again.
 
 ## 3. Outcomes
 
-| Outcome | Questions | Share |
-|---|---|---|
-| Declined | 6 | 37.5% |
-| Answered from guides | 6 | 37.5% |
-| Answered from bank systems | 2 | 12.5% |
-| Handed to an engineer | 1 | 6.2% |
-| Greeting | 1 | 6.2% |
-| **Total** | **16** | 100% |
+None.
 
 ## 4. By role
 
-| Role | Questions | Users | Answered | Handed to an engineer | Other outcomes |
-|---|---|---|---|---|---|
-| Customer | 16 | 1 | 8 | 1 | 7 |
+None.
 
 ## 5. By user
 
-| User | Role | Last sign-in | Questions | Last question | Hand-overs |
-|---|---|---|---|---|---|
-| Priya Sharma (INB1001) | Customer | 27 Nov 2026 15:55 | 14 | 27 Nov 2026 16:02 | 1 |
-| Visitors | Customer | – | 2 | 27 Nov 2026 15:55 | 0 |
+None.
 
-## 6. Audit log (all 16 questions, newest first)
+## 6. Audit log
 
-| When | User | Role | Signed in | Question | Resolution |
-|---|---|---|---|---|---|
-| 27 Nov 2026 16:02 | Priya Sharma | Customer | 27 Nov 2026 15:55 | yes | Declined |
-| 27 Nov 2026 16:02 | Priya Sharma | Customer | 27 Nov 2026 15:55 | ok | Declined |
-| 27 Nov 2026 16:02 | Priya Sharma | Customer | 27 Nov 2026 15:55 | 'No | Declined |
-| 27 Nov 2026 16:01 | Priya Sharma | Customer | 27 Nov 2026 15:55 | 'No | Declined |
-| 27 Nov 2026 16:01 | Priya Sharma | Customer | 27 Nov 2026 15:55 | No thanks | Declined |
-| 27 Nov 2026 16:00 | Priya Sharma | Customer | 27 Nov 2026 15:55 | can you share my pin | Answered from guides |
-| 27 Nov 2026 15:59 | Priya Sharma | Customer | 27 Nov 2026 15:55 | I want to report a stolen card issue | Answered from guides |
-| 27 Nov 2026 15:58 | Priya Sharma | Customer | 27 Nov 2026 15:55 | I want to talk to an agent | With engineer Arjun Mehta |
-| 27 Nov 2026 15:57 | Priya Sharma | Customer | 27 Nov 2026 15:55 | Bank Card stolen | Answered from guides |
-| 27 Nov 2026 15:57 | Priya Sharma | Customer | 27 Nov 2026 15:55 | connect to agent | Declined |
-| 27 Nov 2026 15:57 | Priya Sharma | Customer | 27 Nov 2026 15:55 | my card got stolen how to block | Answered from guides |
-| 27 Nov 2026 15:56 | Priya Sharma | Customer | 27 Nov 2026 15:55 | can you share my pin | Answered from guides |
-| 27 Nov 2026 15:56 | Priya Sharma | Customer | 27 Nov 2026 15:55 | Is UPI down right now? | Answered from bank systems |
-| 27 Nov 2026 15:56 | Priya Sharma | Customer | 27 Nov 2026 15:55 | What is my account balance? | Answered from bank systems |
-| 27 Nov 2026 15:55 | Visitor | Customer | – | Home loan EMI for 20 lakh at 8.5% | Answered from guides |
-| 27 Nov 2026 15:52 | Visitor | Customer | – | hello | Greeting |
+None.

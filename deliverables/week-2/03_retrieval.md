@@ -1,15 +1,15 @@
 # 3. RAG over a real corpus (Week 2)
 
-**Corpus.** 500 PDF help guides in 20 topics (`data/guides`), extended to 547 guides in 24 topics: the transaction-failure extension added 13 customer articles plus 23 internal runbooks, postmortems and references in `data/ops-kb` (only retrieved for the support-engineer role), and the customer portal added 11 standard FAQs (account opening and closure, KYC, IFSC, branch timings, deposits, tax certificates). Each guide has a title, two action steps and a "what to check next" section. Text is extracted with pypdf and cached in `.state/corpus.json`.
+**Corpus.** 500 PDF help guides in 20 topics (`data/guides`), extended to 553 guides in 24 topics: the transaction-failure extension added 13 customer articles plus 23 internal runbooks, postmortems and references in `data/ops-kb` (only retrieved for the support-engineer role), the customer portal added 11 standard FAQs (account opening and closure, KYC, IFSC, branch timings, deposits, tax certificates), and six more (g548–g553) cover questions that used to go to an engineer: deposit and loan rates, NEFT/RTGS/IMPS timings and charges, service charges, loans against a deposit and TDS. India National Bank is fictional, so every rate and charge in g548–g553 is an illustrative demo value; the guide text says so and the agent adds a notice to any answer that cites one. Each guide has a title, two action steps and a "what to check next" section. Text is extracted with pypdf and cached in `.state/corpus.json`.
 
 ## Chunking experiments (`helpdesk/corpus.py`, `chunk_guides`)
 
 | Strategy | Chunks | Idea |
 |---|---|---|
-| `doc` | 547 | whole guide as one chunk |
-| `section` (default) | 1,608 | one chunk per section, prefixed with the guide title |
-| `section_bare` | 1,608 | ablation: sections without the title |
-| `window` | ~1,590 | 24-word sliding window, 12-word overlap, no structure |
+| `doc` | 553 | whole guide as one chunk |
+| `section` (default) | 1,659 | one chunk per section, prefixed with the guide title |
+| `section_bare` | 1,659 | ablation: sections without the title |
+| `window` | ~1,706 | 24-word sliding window, 12-word overlap, no structure |
 
 Chunk scores are aggregated to guide level (max), because answers cite guides.
 
@@ -21,7 +21,8 @@ Chunk scores are aggregated to guide level (max), because answers cite guides.
 4. **Reranker**: a query-guide cross-feature scorer over the fused top 20:
    `0.34·title coverage + 0.20·body coverage + 0.14·bigram match + 0.20·dense cosine + 0.12·fusion score`.
    The top score doubles as the **answerability signal**: below 0.30, the agent says no guide covers the question.
-   In the report, discuss why a feature reranker was chosen over a cross-encoder: no GPU, no model download, and every score can be explained (see the Retrieval lab). Also note the option to swap in an LLM listwise reranker on the endpoint.
+   The feature reranker needs no GPU and no model download, and every score can be explained (see the Retrieval lab).
+5. **Cross-encoder reranker (optional, mode `hybrid_ce`)**: `helpdesk/crossencoder.py` rescores the fused top 20 with `ms-marco-MiniLM-L-6-v2`, which reads the question and each guide together. It runs on the CPU through ONNX Runtime (`pip install -r requirements-rerank.txt`, no torch needed) or through sentence-transformers if that is installed. The model is downloaded from Hugging Face on first use, or read from `RERANK_MODEL_DIR` on a machine without internet. The cross-encoder decides the order; the feature score is still the answerability signal, so the agent's thresholds mean the same in every mode. If the model cannot be loaded, `hybrid_ce` falls back to the feature reranker and the search trace says so. It is measured in the retrieval grid below; the deployed mode stays `dense` unless the cross-encoder measurably beats it with the bge embeddings.
 
 ## Citation grounding
 
@@ -29,7 +30,7 @@ The writer only sees guides the executor read, numbered `[1]…[n]`. The critic 
 
 ## Retrieval measured separately (`python -m eval.run_retrieval`)
 
-recall@1/3/5/10, MRR and nDCG@5 over the 67 eval items with gold guides, for every chunking × mode pair (16 configs), measured with the real bge-small-en-v1.5 embeddings on the 547-guide corpus (`eval/results/retrieval.json`):
+recall@1/3/5/10, MRR and nDCG@5 over the 67 eval items with gold guides, for every chunking × mode pair (16 configs, 20 with the cross-encoder), measured with the real bge-small-en-v1.5 embeddings on the 547-guide corpus (`eval/results/retrieval.json`):
 
 | Finding | Evidence (section chunks unless noted) |
 |---|---|
@@ -42,3 +43,12 @@ recall@1/3/5/10, MRR and nDCG@5 over the 67 eval items with gold guides, for eve
 With the offline LSA vectors the order was the reverse (fusion and reranking won), so these real numbers changed the conclusion. The agent still uses hybrid + rerank, because BM25 protects exact terms and the reranker score is the answerability signal; switching the agent to dense retrieval is the first thing to test next.
 
 **Why measure separately?** With a weak generator, a wrong answer can come from a retrieval miss or from a reasoning error. The failure taxonomy uses the agent's own search results to tell them apart (see `05_evaluation_report.md`).
+
+## Cross-encoder: how to measure it
+
+The cross-encoder rows need the model, which the course servers do not provide. In the Codespace (which can reach Hugging Face):
+
+    pip install -r requirements-rerank.txt
+    python -m eval.run_retrieval
+
+The grid then has a `hybrid_ce` row for each chunking. When the model cannot be loaded, those rows are recorded as skipped with the reason, never filled with the feature-reranker numbers. Switch the live app to it with `RETRIEVAL_MODE=hybrid_ce` only if it beats `dense` on recall@5 and MRR.

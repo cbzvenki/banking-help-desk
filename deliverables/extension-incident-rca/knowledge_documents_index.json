@@ -327,5 +327,47 @@
   "topic": "Account opening and maintenance",
   "audience": "customer",
   "scenario": "faq"
+ },
+ {
+  "id": "g548",
+  "title": "Fixed deposit, recurring deposit and savings interest rates (illustrative demo rates)",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g549",
+  "title": "Home, personal, car and education loan interest rates (illustrative demo rates)",
+  "topic": "Personal and vehicle loans",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g550",
+  "title": "NEFT, RTGS and IMPS timings, limits and charges",
+  "topic": "Domestic transfers",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g551",
+  "title": "Debit card annual fee, ATM, cheque bounce and locker charges (illustrative demo charges)",
+  "topic": "Fees, overdrafts, and payroll",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g552",
+  "title": "Take a loan or overdraft against your fixed deposit",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
+ },
+ {
+  "id": "g553",
+  "title": "TDS on fixed deposit interest and Form 15G or 15H",
+  "topic": "Savings and term deposits",
+  "audience": "customer",
+  "scenario": "faq"
  }
 ]

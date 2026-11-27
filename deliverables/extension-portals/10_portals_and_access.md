@@ -42,7 +42,7 @@ These are demo credentials for a local demonstration. Each portal accepts only i
 | Question | Behaviour |
 |---|---|
 | "hello", "heloo", "Good morning", "thank you" | Standard welcome or thanks, no model call |
-| Everyday banking: open or close an account, documents, KYC, Aadhaar/PAN, IFSC, branch timings, customer care, minimum balance, FD/RD, interest certificate, cards, UPI, loans … | Answered from the guides with citations. 11 standard FAQs (g537–g547) were added for this |
+| Everyday banking: open or close an account, documents, KYC, Aadhaar/PAN, IFSC, branch timings, customer care, minimum balance, FD/RD, interest certificate, cards, UPI, loans … | Answered from the guides with citations. 11 standard FAQs (g537–g547) were added for this, and g548–g553 cover deposit and loan rates, transfer timings and charges, service charges, loans against a deposit and TDS. Their rates and charges are illustrative demo values for the fictional bank, and every answer that cites them says so |
 | Not about banking (weather, recipes, sport, general knowledge) | Polite reply: "Sorry, I don't have an answer for that. I'm the India National Bank help desk…" |
 | About the customer's own accounts or a `TXN-…` reference, not logged in | "Please log in" with a login button. No tool is called |
 | Same, logged in | `account_summary` (masked numbers, balances, recent transactions) or `check_transaction` for references the customer owns |
